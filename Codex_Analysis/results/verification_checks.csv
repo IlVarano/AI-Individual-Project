@@ -1,0 +1,8 @@
+check,status,evidence
+Raw integrity,PASS,Both SHA-256 digests match the independent pre-analysis fingerprints in raw_hashes.csv.
+"CPI merge, keys and arithmetic",PASS,"Matched all 15,131 in-scope IDs and release years. Decimal arithmetic from raw inputs reproduced every eligible price and ratio. Ineligible outcomes were empty. See independent_examples.csv."
+Sample construction and annual medians,PASS,All 20 annual denominators and four median series match independent raw-data groupings. All main selection counts reconcile.
+Sensitivity selections,PASS,"Rebuilt every endpoint sample, including Normal products, pooled percentile bounds and three-year windows. Counts, medians and percent changes match comparisons.csv."
+Adjusted trend,PASS,Within-theme demeaning and NumPy least squares independently reproduce the adjusted year coefficient in models.csv.
+Presentation content and export,PASS,"Parsed all PowerPoint XML, matched every slide title, statement and source to the table-driven manifest, and matched embedded chart bytes to the result PNGs. All six slide previews opened."
+Deliverable inventory,PASS,"Required result tables, text files, images, slide manifest, derived data and PowerPoint opened. Independent numerical checks are reported above."

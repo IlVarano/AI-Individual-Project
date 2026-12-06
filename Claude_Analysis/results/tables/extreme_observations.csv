@@ -1,0 +1,81 @@
+list,setID,number,name,year,theme,category,pieces,US_retailPrice,real_price_2025,real_ppp_2025
+primary: highest real_price_2025,26725,75192,Millennium Falcon,2017,Star Wars,Normal,7541.0,849.99,1116.3851606152089,0.1480420581640643
+primary: highest real_price_2025,23136,2000430,Identity and Landscape Kit,2013,Serious Play,Normal,2631.0,789.99,1091.7540600625866,0.4149578335471633
+primary: highest real_price_2025,23137,2000431,Connections Kit,2013,Serious Play,Normal,2455.0,754.99,1043.384597028636,0.42500390917663383
+primary: highest real_price_2025,31235,75313,AT-AT,2021,Star Wars,Normal,6785.0,849.99,1009.8842328302024,0.14884071228153314
+primary: highest real_price_2025,51002,75419,Death Star,2025,Star Wars,Normal,9023.0,999.99,999.99,0.11082677601684585
+primary: highest real_price_2025,28594,75252,Imperial Star Destroyer,2019,Star Wars,Normal,4784.0,699.99,881.4813620202067,0.18425613754602982
+primary: highest real_price_2025,31845,10294,Titanic,2021,Icons,Normal,9090.0,679.99,807.9050100380115,0.08887843894807607
+primary: highest real_price_2025,5860,10179,Ultimate Collector's Millennium Falcon,2007,Star Wars,Normal,5197.0,499.99,776.3418919948683,0.14938270001825443
+primary: highest real_price_2025,45539,42146,Liebherr Crawler Crane LR 13000,2023,Technic,Normal,2883.0,699.99,739.597641531726,0.2565375100699709
+primary: highest real_price_2025,8692,2000409,Window Exploration - 100 bags,2010,Serious Play,Normal,4900.0,484.99,716.0506272241992,0.1461327810661631
+primary: lowest real_price_2025,27896,30541,Animal Free Builds - Make It Yours,2018,Miscellaneous,Normal,10.0,1.99,2.5513688188700434,0.25513688188700434
+primary: lowest real_price_2025,8002,8683,Tribal Hunter,2010,Collectable Minifigures,Normal,9.0,1.99,2.938082740213523,0.32645363780150255
+primary: lowest real_price_2025,8003,8683,Cheerleader,2010,Collectable Minifigures,Normal,7.0,1.99,2.938082740213523,0.419726105744789
+primary: lowest real_price_2025,8004,8683,Caveman,2010,Collectable Minifigures,Normal,6.0,1.99,2.938082740213523,0.48968045670225385
+primary: lowest real_price_2025,8005,8683,Circus Clown,2010,Collectable Minifigures,Normal,6.0,1.99,2.938082740213523,0.48968045670225385
+primary: lowest real_price_2025,8006,8683,Zombie,2010,Collectable Minifigures,Normal,6.0,1.99,2.938082740213523,0.48968045670225385
+primary: lowest real_price_2025,8007,8683,Skater,2010,Collectable Minifigures,Normal,8.0,1.99,2.938082740213523,0.3672603425266904
+primary: lowest real_price_2025,8008,8683,Robot,2010,Collectable Minifigures,Normal,6.0,1.99,2.938082740213523,0.48968045670225385
+primary: lowest real_price_2025,8009,8683,Demolition Dummy,2010,Collectable Minifigures,Normal,6.0,1.99,2.938082740213523,0.48968045670225385
+primary: lowest real_price_2025,8010,8683,Magician,2010,Collectable Minifigures,Normal,6.0,1.99,2.938082740213523,0.48968045670225385
+primary: highest real_ppp_2025,22855,45500,EV3 Intelligent Brick,2013,Mindstorms,Normal,1.0,224.95,310.8774488424902,310.8774488424902
+primary: highest real_ppp_2025,5513,9841,NXT Intelligent Brick,2006,Mindstorms,Normal,1.0,169.99,271.4745157049883,271.4745157049883
+primary: highest real_ppp_2025,7029,10287,Intelligent NXT Brick (Black),2009,Mindstorms,Normal,1.0,169.99,255.0939491556235,255.0939491556235
+primary: highest real_ppp_2025,32017,88016,Large Hub,2021,Powered Up,Normal,2.0,249.99,297.0163876812931,148.50819384064656
+primary: highest real_ppp_2025,31812,45609,Small Hub,2021,Education,Normal,2.0,244.95,291.0282977820422,145.5141488910211
+primary: highest real_ppp_2025,22856,45501,DC Rechargeable Battery,2013,Education,Normal,1.0,99.95,138.12936657838142,138.12936657838142
+primary: highest real_ppp_2025,7891,9693,NXT DC Rechargeable Battery,2010,Education,Normal,1.0,79.99,118.09911476868325,118.09911476868325
+primary: highest real_ppp_2025,30307,88012,Technic Hub,2020,Powered Up,Normal,1.0,89.99,111.9413416354019,111.9413416354019
+primary: highest real_ppp_2025,28573,88006,Boost Hub,2019,Powered Up,Normal,1.0,79.99,100.72957349104463,100.72957349104463
+primary: highest real_ppp_2025,31813,45612,Small Hub Battery,2021,Education,Normal,1.0,79.95,94.98964036609217,94.98964036609217
+primary: lowest real_ppp_2025,31457,41935,Lots of DOTS,2021,Dots,Normal,1040.0,19.99,23.750380374211165,0.022836904205972276
+primary: lowest real_ppp_2025,26831,40179,Personalised Mosaic Portrait,2016,Miscellaneous,Normal,4502.0,79.99,107.29778952280557,0.023833360622568984
+primary: lowest real_ppp_2025,31027,31203,World Map,2021,Art,Normal,11695.0,249.99,297.0163876812931,0.025396869404129382
+primary: lowest real_ppp_2025,32340,41950,Lots of DOTS - Lettering,2022,Dots,Normal,722.0,19.99,21.990536877893767,0.03045780731010217
+primary: lowest real_ppp_2025,33693,31207,Floral Art,2022,Art,Normal,2870.0,79.99,87.99514981804514,0.030660330947054053
+primary: lowest real_ppp_2025,31029,31205,Jim Lee Batman Collection,2022,Art,Normal,4167.0,119.99,131.9982251114794,0.03167703986356597
+primary: lowest real_ppp_2025,30793,31201,Harry Potter Hogwarts Crests,2021,Art,Normal,4249.0,119.99,142.5616878990294,0.03355182111062118
+primary: lowest real_ppp_2025,32081,21226,Art Project - Create Together,2021,Art,Normal,4138.0,119.99,142.5616878990294,0.03445183371170358
+primary: lowest real_ppp_2025,48464,40725,Cherry Blossoms,2024,Botanicals,Normal,438.0,14.99,15.384427155558528,0.03512426291223408
+primary: lowest real_ppp_2025,34363,41803,Extra DOTS Series 8 - Glitter and Shine,2023,Dots,Normal,115.0,3.99,4.215766781970581,0.03665884158235288
+plan_ppp: highest real_price_2025,26725,75192,Millennium Falcon,2017,Star Wars,Normal,7541.0,849.99,1116.3851606152089,0.1480420581640643
+plan_ppp: highest real_price_2025,23136,2000430,Identity and Landscape Kit,2013,Serious Play,Normal,2631.0,789.99,1091.7540600625866,0.4149578335471633
+plan_ppp: highest real_price_2025,23137,2000431,Connections Kit,2013,Serious Play,Normal,2455.0,754.99,1043.384597028636,0.42500390917663383
+plan_ppp: highest real_price_2025,31235,75313,AT-AT,2021,Star Wars,Normal,6785.0,849.99,1009.8842328302024,0.14884071228153314
+plan_ppp: highest real_price_2025,51002,75419,Death Star,2025,Star Wars,Normal,9023.0,999.99,999.99,0.11082677601684585
+plan_ppp: highest real_price_2025,28594,75252,Imperial Star Destroyer,2019,Star Wars,Normal,4784.0,699.99,881.4813620202067,0.18425613754602982
+plan_ppp: highest real_price_2025,31845,10294,Titanic,2021,Icons,Normal,9090.0,679.99,807.9050100380115,0.08887843894807607
+plan_ppp: highest real_price_2025,5860,10179,Ultimate Collector's Millennium Falcon,2007,Star Wars,Normal,5197.0,499.99,776.3418919948683,0.14938270001825443
+plan_ppp: highest real_price_2025,45539,42146,Liebherr Crawler Crane LR 13000,2023,Technic,Normal,2883.0,699.99,739.597641531726,0.2565375100699709
+plan_ppp: highest real_price_2025,8692,2000409,Window Exploration - 100 bags,2010,Serious Play,Normal,4900.0,484.99,716.0506272241992,0.1461327810661631
+plan_ppp: lowest real_price_2025,27896,30541,Animal Free Builds - Make It Yours,2018,Miscellaneous,Normal,10.0,1.99,2.5513688188700434,0.25513688188700434
+plan_ppp: lowest real_price_2025,8002,8683,Tribal Hunter,2010,Collectable Minifigures,Normal,9.0,1.99,2.938082740213523,0.32645363780150255
+plan_ppp: lowest real_price_2025,8003,8683,Cheerleader,2010,Collectable Minifigures,Normal,7.0,1.99,2.938082740213523,0.419726105744789
+plan_ppp: lowest real_price_2025,8004,8683,Caveman,2010,Collectable Minifigures,Normal,6.0,1.99,2.938082740213523,0.48968045670225385
+plan_ppp: lowest real_price_2025,8005,8683,Circus Clown,2010,Collectable Minifigures,Normal,6.0,1.99,2.938082740213523,0.48968045670225385
+plan_ppp: lowest real_price_2025,8006,8683,Zombie,2010,Collectable Minifigures,Normal,6.0,1.99,2.938082740213523,0.48968045670225385
+plan_ppp: lowest real_price_2025,8007,8683,Skater,2010,Collectable Minifigures,Normal,8.0,1.99,2.938082740213523,0.3672603425266904
+plan_ppp: lowest real_price_2025,8008,8683,Robot,2010,Collectable Minifigures,Normal,6.0,1.99,2.938082740213523,0.48968045670225385
+plan_ppp: lowest real_price_2025,8009,8683,Demolition Dummy,2010,Collectable Minifigures,Normal,6.0,1.99,2.938082740213523,0.48968045670225385
+plan_ppp: lowest real_price_2025,8010,8683,Magician,2010,Collectable Minifigures,Normal,6.0,1.99,2.938082740213523,0.48968045670225385
+plan_ppp: highest real_ppp_2025,22855,45500,EV3 Intelligent Brick,2013,Mindstorms,Normal,1.0,224.95,310.8774488424902,310.8774488424902
+plan_ppp: highest real_ppp_2025,5513,9841,NXT Intelligent Brick,2006,Mindstorms,Normal,1.0,169.99,271.4745157049883,271.4745157049883
+plan_ppp: highest real_ppp_2025,7029,10287,Intelligent NXT Brick (Black),2009,Mindstorms,Normal,1.0,169.99,255.0939491556235,255.0939491556235
+plan_ppp: highest real_ppp_2025,32017,88016,Large Hub,2021,Powered Up,Normal,2.0,249.99,297.0163876812931,148.50819384064656
+plan_ppp: highest real_ppp_2025,31812,45609,Small Hub,2021,Education,Normal,2.0,244.95,291.0282977820422,145.5141488910211
+plan_ppp: highest real_ppp_2025,22856,45501,DC Rechargeable Battery,2013,Education,Normal,1.0,99.95,138.12936657838142,138.12936657838142
+plan_ppp: highest real_ppp_2025,7891,9693,NXT DC Rechargeable Battery,2010,Education,Normal,1.0,79.99,118.09911476868325,118.09911476868325
+plan_ppp: highest real_ppp_2025,30307,88012,Technic Hub,2020,Powered Up,Normal,1.0,89.99,111.9413416354019,111.9413416354019
+plan_ppp: highest real_ppp_2025,28573,88006,Boost Hub,2019,Powered Up,Normal,1.0,79.99,100.72957349104463,100.72957349104463
+plan_ppp: highest real_ppp_2025,31813,45612,Small Hub Battery,2021,Education,Normal,1.0,79.95,94.98964036609217,94.98964036609217
+plan_ppp: lowest real_ppp_2025,31457,41935,Lots of DOTS,2021,Dots,Normal,1040.0,19.99,23.750380374211165,0.022836904205972276
+plan_ppp: lowest real_ppp_2025,26831,40179,Personalised Mosaic Portrait,2016,Miscellaneous,Normal,4502.0,79.99,107.29778952280557,0.023833360622568984
+plan_ppp: lowest real_ppp_2025,31027,31203,World Map,2021,Art,Normal,11695.0,249.99,297.0163876812931,0.025396869404129382
+plan_ppp: lowest real_ppp_2025,31742,71394,Character Pack Series 3 - Complete,2021,Super Mario,Collection,230.0,4.99,5.92868424548843,0.02577688802386274
+plan_ppp: lowest real_ppp_2025,32340,41950,Lots of DOTS - Lettering,2022,Dots,Normal,722.0,19.99,21.990536877893767,0.03045780731010217
+plan_ppp: lowest real_ppp_2025,33693,31207,Floral Art,2022,Art,Normal,2870.0,79.99,87.99514981804514,0.030660330947054053
+plan_ppp: lowest real_ppp_2025,31029,31205,Jim Lee Batman Collection,2022,Art,Normal,4167.0,119.99,131.9982251114794,0.03167703986356597
+plan_ppp: lowest real_ppp_2025,30793,31201,Harry Potter Hogwarts Crests,2021,Art,Normal,4249.0,119.99,142.5616878990294,0.03355182111062118
+plan_ppp: lowest real_ppp_2025,32081,21226,Art Project - Create Together,2021,Art,Normal,4138.0,119.99,142.5616878990294,0.03445183371170358
+plan_ppp: lowest real_ppp_2025,48464,40725,Cherry Blossoms,2024,Botanicals,Normal,438.0,14.99,15.384427155558528,0.03512426291223408

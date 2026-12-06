@@ -1,0 +1,2 @@
+Models require positive real price and pieces [filter]: 15,131 -> 6,540
+Normal models [filter]: 6,540 -> 6,351

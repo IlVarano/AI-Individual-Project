@@ -1,0 +1,17 @@
+[project]
+name = "lego-final-analysis"
+version = "1.0.0"
+description = "US LEGO launch prices in constant 2025 dollars"
+requires-python = ">=3.14,<3.15"
+dependencies = [
+    "matplotlib==3.11.2",
+    "numpy==2.5.4",
+    "pandas==3.1.1",
+    "pillow==13.0.0",
+    "python-pptx==1.0.2",
+    "scipy==1.18.1",
+    "statsmodels==0.15.0",
+]
+
+[tool.uv]
+package = false

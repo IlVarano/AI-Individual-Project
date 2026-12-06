@@ -1,0 +1,31 @@
+measure,tail,setID,year,name,category,pieces,US_retailPrice,real_price,real_ppp
+real_price,low,6887,2008,Gift Tag Stickers,Gear,,1.49,2.2279999349753603,
+real_price,low,27896,2018,Animal Free Builds - Make It Yours,Normal,10.0,1.99,2.5513688188700434,0.25513688188700434
+real_price,low,7646,2010,LEGO Minifigures - Series 1 {Random bag},Random,,1.99,2.938082740213523,
+real_price,low,8002,2010,Tribal Hunter,Normal,9.0,1.99,2.938082740213523,0.32645363780150255
+real_price,low,8003,2010,Cheerleader,Normal,7.0,1.99,2.938082740213523,0.419726105744789
+real_price,high,26725,2017,Millennium Falcon,Normal,7541.0,849.99,1116.3851606152089,0.1480420581640643
+real_price,high,23136,2013,Identity and Landscape Kit,Normal,2631.0,789.99,1091.7540600625866,0.4149578335471633
+real_price,high,23137,2013,Connections Kit,Normal,2455.0,754.99,1043.384597028636,0.42500390917663383
+real_price,high,31235,2021,AT-AT,Normal,6785.0,849.99,1009.8842328302024,0.14884071228153314
+real_price,high,51002,2025,Death Star,Normal,9023.0,999.99,999.99,0.11082677601684585
+real_ppp,low,31457,2021,Lots of DOTS,Normal,1040.0,19.99,23.750380374211165,0.022836904205972276
+real_ppp,low,26831,2016,Personalised Mosaic Portrait,Normal,4502.0,79.99,107.29778952280557,0.023833360622568984
+real_ppp,low,31027,2021,World Map,Normal,11695.0,249.99,297.0163876812931,0.025396869404129382
+real_ppp,low,31742,2021,Character Pack Series 3 - Complete,Collection,230.0,4.99,5.92868424548843,0.02577688802386274
+real_ppp,low,32340,2022,Lots of DOTS - Lettering,Normal,722.0,19.99,21.990536877893767,0.03045780731010217
+real_ppp,high,22855,2013,EV3 Intelligent Brick,Normal,1.0,224.95,310.8774488424902,310.8774488424902
+real_ppp,high,5513,2006,NXT Intelligent Brick,Normal,1.0,169.99,271.4745157049883,271.4745157049883
+real_ppp,high,7029,2009,Intelligent NXT Brick (Black),Normal,1.0,169.99,255.0939491556235,255.0939491556235
+real_ppp,high,32017,2021,Large Hub,Normal,2.0,249.99,297.0163876812931,148.50819384064656
+real_ppp,high,31812,2021,Small Hub,Normal,2.0,244.95,291.0282977820422,145.5141488910211
+pieces,low,30914,2020,The LEGO Games Book parts,Collection,0.0,,,
+pieces,low,30904,2020,Halloween Ideas parts,Collection,0.0,,,
+pieces,low,29748,2020,City Build Your Own Adventure: Police Chase,Book,0.0,,,
+pieces,low,31945,2021,LEGO Minifigures - Marvel Studios Series {Box of 6 random bags},Random,0.0,29.94,35.57210547293058,
+pieces,low,32383,2022,LEGO Minifigures - Series 22 {Box of 6 random bags},Random,0.0,29.94,32.93630185713554,
+pieces,high,31027,2021,World Map,Normal,11695.0,249.99,297.0163876812931,0.025396869404129382
+pieces,high,32136,2022,Eiffel Tower,Normal,10001.0,629.99,693.0374351027662,0.06929681382889373
+pieces,high,31845,2021,Titanic,Normal,9090.0,679.99,807.9050100380115,0.08887843894807607
+pieces,high,30318,2020,Colosseum,Normal,9036.0,549.99,684.1495553512023,0.07571376221239512
+pieces,high,26817,2015,The ultimate battle for CHIMA,Other,9030.0,,,

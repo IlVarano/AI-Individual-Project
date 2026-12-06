@@ -1,0 +1,9 @@
+script,sample,step,rows_before,rows_after,rows_removed,reason
+01_clean.py,,Drop exact duplicate rows,21546,21546,0,Identical records would double count; none found.
+01_clean.py,,Keep years 2006-2025,21546,15131,6415,Analysis period defined in plan.md.
+01_clean.py,,Left-merge annual CPI by year,15131,15131,0,Many-to-one merge on release year; every record matched (row count unchanged).
+01_clean.py,plan_price,Plan-literal price sample: valid positive US price,15131,8578,6553,plan.md: use all records with a valid positive US price; missing price is not zero.
+01_clean.py,plan_ppp,Plan-literal PPP sample: also pieces > 0,8578,6540,2038,Price per piece only defined when pieces is recorded and strictly positive.
+01_clean.py,primary,Primary: valid positive US price,15131,8578,6553,Total-price analysis needs a recorded positive US price.
+01_clean.py,primary,Primary: category == Normal,8578,6351,2227,"Gear (merchandise, video games, clothing), Book, Collection (bundles of other sets), Extended (parts/accessories), Random and Other are not standard LEGO building sets."
+01_clean.py,primary,Primary PPP: pieces > 0,6351,6351,0,Price per piece requires a positive piece count (all Normal priced sets have one).

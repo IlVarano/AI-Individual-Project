@@ -1,0 +1,19 @@
+reason,before,after,kind
+Catalogue release year in study scope,21546,15131,filter
+Join CPI by release year,15131,15131,merge
+all catalogue,15131,15131,filter
+all positive US price,15131,8578,filter
+all also positive pieces,8578,6540,filter
+normal catalogue,15131,8768,filter
+normal positive US price,8768,6351,filter
+normal also positive pieces,6351,6351,filter
+excl_gear catalogue,15131,12067,filter
+excl_gear positive US price,12067,6605,filter
+excl_gear also positive pieces,6605,6540,filter
+Inspect near-duplicate keys among priced,15131,8578,inspection
+Inspect low real_price values,15131,5,inspection
+Inspect high real_price values,15131,5,inspection
+Inspect low real_ppp values,15131,5,inspection
+Inspect high real_ppp values,15131,5,inspection
+Inspect low pieces values,15131,5,inspection
+Inspect high pieces values,15131,5,inspection

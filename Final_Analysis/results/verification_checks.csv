@@ -1,0 +1,10 @@
+check,result,evidence
+CPI years,PASS,Parsed raw year labels independently; 20 years and supplied final-year index.
+Primary keys,PASS,One joined row per in-scope raw ID.
+CPI merge and arithmetic,PASS,"Every CPI match, eligible price and ratio and every ineligible missing outcome checked against raw Decimal arithmetic for 15,131 records."
+Annual tables,PASS,"Each year and all three populations reconciled for coverage counts, eligible counts and both medians."
+Endpoint medians,PASS,"Independent pooled-window and single-year medians, sample counts and point changes match every headline row."
+Adjusted model point estimates,PASS,Within-theme least squares independently recovers both main year contrasts and both linear slopes.
+Filter logs,PASS,"Four row-accounting tables reconcile allowable counts, provide reasons and mark each row as filter, merge or inspection."
+PowerPoint,PASS,All six slides reopen; text matches the table-driven manifest and both chart images match the PNG results.
+Results inventory,PASS,"All current CSV and chart files open, report links resolve, required authored records exist."

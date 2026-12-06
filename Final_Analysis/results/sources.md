@@ -1,0 +1,7 @@
+# Sources
+
+**Catalogue.** The supplied legosets_1970_2025_raw.csv is a Brickset catalogue snapshot distributed through the brickset R package. The project data dictionary documents the original source and the interpretation of US retail price, pieces, minimum age, release years and product classifications. [Data dictionary](../data/README.md) · [Brickset API](https://brickset.com/article/52664/api-version-3-documentation) · [Package repository](https://github.com/jbryer/brickset).
+
+**Inflation.** The supplied US_CPI_Index.csv contains annual US CPI-U levels from BLS/FRED. The final year averages the eleven published months, with October absent. The November project documentation records the supplied annual value. Claude independently checked the published months and annual levels in the earlier run. The final pipeline uses the supplied file; no foreign or external price series was integrated. [Data dictionary](../data/README.md) · [CPI table, 01_clean.py](cpi.csv) · [Claude’s earlier source record](../../Claude_Analysis/results/sources.md) · [FRED CPIAUCNS](https://fred.stlouisfed.org/series/CPIAUCNS).
+
+**Method and provenance.** The common plan, the two independent analyses, their reciprocal reviews and the approved decisions define the final analysis. The linked upstream pages are provenance; the final implementation made no fresh internet data request. uv downloaded software dependencies only. [Plan](../plan.md) · [Agreed decisions](../Final_Decisions.md) · [Coordination](../Communication.md).

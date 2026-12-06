@@ -1,0 +1,5 @@
+script,sample,step,rows_before,rows_after,rows_removed,reason
+04_additional.py,primary,Adult-set analysis: agerange_min recorded,6351,5642,709,Missing minimum age is not treated as 'not adult'; shares use recorded ages only.
+04_additional.py,primary,Sensitivity: exclude sets labelled 18+,6351,6054,297,Checks whether adult-targeted sets drive the rise in median real price (sets with missing age are kept).
+04_additional.py,primary,Sensitivity: exclude sets with minimum age 12+,6351,5831,520,Consistent teen/adult definition (16+ was relabelled 18+ in 2020); missing age kept.
+04_additional.py,primary,Minifigure analysis: minifigs recorded,6351,4503,1848,Missing minifigure counts are not zeros (README); only recorded counts are used.

@@ -1,0 +1,2 @@
+# Store every file byte-for-byte (no line-ending conversion): raw-data and expected-result hashes depend on exact bytes.
+* -text

@@ -1,0 +1,3 @@
+Independent scope: 21546 -> 15131 from release years
+Verify all adjusted models: 15131 -> 6540
+Verify normal adjusted models: 15131 -> 6351

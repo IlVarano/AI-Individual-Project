@@ -1,0 +1,2 @@
+model,n,n_licensed,licensed_premium_pct,ci_low,ci_high,p_value,median_ppp_licensed,median_ppp_unlicensed,median_price_licensed,median_price_unlicensed
+log real PPP ~ licensed + year dummies + log pieces (theme-clustered SE),6351,2084,-5.9068,-23.5258,15.7716,0.5649,0.1387,0.1508,40.7841,33.5213

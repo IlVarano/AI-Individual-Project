@@ -1,0 +1,105 @@
+table,key,field,claude,codex,result
+trimmed,all real_price pooled,n,8465.0,8465.0,PASS
+trimmed,all real_price pooled,n_early,704.0,704.0,PASS
+trimmed,all real_price pooled,n_late,1646.0,1646.0,PASS
+trimmed,all real_price pooled,change_pct,30.43894902830788,30.43894902830788,PASS
+trimmed,all real_price single,n,8465.0,8465.0,PASS
+trimmed,all real_price single,n_early,137.0,137.0,PASS
+trimmed,all real_price single,n_late,621.0,621.0,PASS
+trimmed,all real_price single,change_pct,25.265915526416684,25.265915526416684,PASS
+trimmed,all real_ppp pooled,n,6403.0,6403.0,PASS
+trimmed,all real_ppp pooled,n_early,472.0,472.0,PASS
+trimmed,all real_ppp pooled,n_late,1269.0,1269.0,PASS
+trimmed,all real_ppp pooled,change_pct,-35.8849472468042,-35.8849472468042,PASS
+trimmed,all real_ppp single,n,6403.0,6403.0,PASS
+trimmed,all real_ppp single,n_early,96.0,96.0,PASS
+trimmed,all real_ppp single,n_late,456.0,456.0,PASS
+trimmed,all real_ppp single,change_pct,-43.123380016857524,-43.123380016857524,PASS
+trimmed,normal real_price pooled,n,6261.0,6261.0,PASS
+trimmed,normal real_price pooled,n_early,456.0,456.0,PASS
+trimmed,normal real_price pooled,n_late,1250.0,1250.0,PASS
+trimmed,normal real_price pooled,change_pct,18.997470740254265,18.997470740254265,PASS
+trimmed,normal real_price single,n,6261.0,6261.0,PASS
+trimmed,normal real_price single,n_early,91.0,91.0,PASS
+trimmed,normal real_price single,n_late,440.0,440.0,PASS
+trimmed,normal real_price single,change_pct,4.376078941492412,4.376078941492412,PASS
+trimmed,normal real_ppp pooled,n,6213.0,6213.0,PASS
+trimmed,normal real_ppp pooled,n_early,453.0,453.0,PASS
+trimmed,normal real_ppp pooled,n_late,1238.0,1238.0,PASS
+trimmed,normal real_ppp pooled,change_pct,-35.33086032813664,-35.33086032813664,PASS
+trimmed,normal real_ppp single,n,6213.0,6213.0,PASS
+trimmed,normal real_ppp single,n_early,90.0,90.0,PASS
+trimmed,normal real_ppp single,n_late,435.0,435.0,PASS
+trimmed,normal real_ppp single,change_pct,-46.02343964895227,-46.02343964895227,PASS
+trimmed,excl_gear real_price pooled,n,6504.0,6504.0,PASS
+trimmed,excl_gear real_price pooled,n_early,472.0,472.0,PASS
+trimmed,excl_gear real_price pooled,n_late,1308.0,1308.0,PASS
+trimmed,excl_gear real_price pooled,change_pct,18.997470740254265,18.997470740254265,PASS
+trimmed,excl_gear real_price single,n,6504.0,6504.0,PASS
+trimmed,excl_gear real_price single,n_early,96.0,96.0,PASS
+trimmed,excl_gear real_price single,n_late,465.0,465.0,PASS
+trimmed,excl_gear real_price single,change_pct,4.376078941492412,4.376078941492412,PASS
+trimmed,excl_gear real_ppp pooled,n,6403.0,6403.0,PASS
+trimmed,excl_gear real_ppp pooled,n_early,472.0,472.0,PASS
+trimmed,excl_gear real_ppp pooled,n_late,1269.0,1269.0,PASS
+trimmed,excl_gear real_ppp pooled,change_pct,-35.8849472468042,-35.8849472468042,PASS
+trimmed,excl_gear real_ppp single,n,6403.0,6403.0,PASS
+trimmed,excl_gear real_ppp single,n_early,96.0,96.0,PASS
+trimmed,excl_gear real_ppp single,n_late,456.0,456.0,PASS
+trimmed,excl_gear real_ppp single,change_pct,-43.123380016857524,-43.123380016857524,PASS
+age,all 12 retain_missing,n_early,704.0,704.0,PASS
+age,all 12 retain_missing,n_late,1424.0,1424.0,PASS
+age,all 12 retain_missing,missing_early,535.0,535.0,PASS
+age,all 12 retain_missing,change_pct,6.00795291016738,6.00795291016738,PASS
+age,all 12 known_only,n_early,169.0,169.0,PASS
+age,all 12 known_only,n_late,1040.0,1040.0,PASS
+age,all 12 known_only,missing_early,535.0,535.0,PASS
+age,all 12 known_only,change_pct,-17.559189437702017,-17.559189437702017,PASS
+age,all 18 retain_missing,n_early,716.0,716.0,PASS
+age,all 18 retain_missing,n_late,1460.0,1460.0,PASS
+age,all 18 retain_missing,missing_early,535.0,535.0,PASS
+age,all 18 retain_missing,change_pct,10.367350269842701,10.367350269842701,PASS
+age,all 18 known_only,n_early,181.0,181.0,PASS
+age,all 18 known_only,n_late,1076.0,1076.0,PASS
+age,all 18 known_only,missing_early,535.0,535.0,PASS
+age,all 18 known_only,change_pct,-13.05519869703653,-13.05519869703653,PASS
+age,normal 12 retain_missing,n_early,453.0,453.0,PASS
+age,normal 12 retain_missing,n_late,1047.0,1047.0,PASS
+age,normal 12 retain_missing,missing_early,297.0,297.0,PASS
+age,normal 12 retain_missing,change_pct,4.340719931007397,4.340719931007397,PASS
+age,normal 12 known_only,n_early,156.0,156.0,PASS
+age,normal 12 known_only,n_late,930.0,930.0,PASS
+age,normal 12 known_only,missing_early,297.0,297.0,PASS
+age,normal 12 known_only,change_pct,-8.477951984587806,-8.477951984587806,PASS
+age,normal 18 retain_missing,n_early,465.0,465.0,PASS
+age,normal 18 retain_missing,n_late,1083.0,1083.0,PASS
+age,normal 18 retain_missing,missing_early,297.0,297.0,PASS
+age,normal 18 retain_missing,change_pct,3.0607846708259556,3.0607846708259556,PASS
+age,normal 18 known_only,n_early,168.0,168.0,PASS
+age,normal 18 known_only,n_late,966.0,966.0,PASS
+age,normal 18 known_only,missing_early,297.0,297.0,PASS
+age,normal 18 known_only,change_pct,-13.115637676040349,-13.115637676040349,PASS
+age,excl_gear 12 retain_missing,n_early,469.0,469.0,PASS
+age,excl_gear 12 retain_missing,n_late,1086.0,1086.0,PASS
+age,excl_gear 12 retain_missing,missing_early,311.0,311.0,PASS
+age,excl_gear 12 retain_missing,change_pct,-1.064429421235824,-1.064429421235824,PASS
+age,excl_gear 12 known_only,n_early,158.0,158.0,PASS
+age,excl_gear 12 known_only,n_late,959.0,959.0,PASS
+age,excl_gear 12 known_only,missing_early,311.0,311.0,PASS
+age,excl_gear 12 known_only,change_pct,-10.82440146266066,-10.82440146266066,PASS
+age,excl_gear 18 retain_missing,n_early,481.0,481.0,PASS
+age,excl_gear 18 retain_missing,n_late,1122.0,1122.0,PASS
+age,excl_gear 18 retain_missing,missing_early,311.0,311.0,PASS
+age,excl_gear 18 retain_missing,change_pct,-2.1200061613701138,-2.1200061613701138,PASS
+age,excl_gear 18 known_only,n_early,170.0,170.0,PASS
+age,excl_gear 18 known_only,n_late,995.0,995.0,PASS
+age,excl_gear 18 known_only,missing_early,311.0,311.0,PASS
+age,excl_gear 18 known_only,change_pct,-11.876744750471547,-11.876744750471547,PASS
+licensed,"all year + log pieces + licensed, theme-clustered",n,6540.0,6540.0,PASS
+licensed,"all year + log pieces + licensed, theme-clustered",effect_pct,-5.7587323964332615,-5.758732396432917,PASS
+licensed,"all year + log pieces + licensed, theme-clustered",low_pct,-23.1420475825702,-23.14204758256941,PASS
+licensed,"all year + log pieces + licensed, theme-clustered",high_pct,15.556246818682565,15.556246818682215,PASS
+licensed,"normal year + log pieces + licensed, theme-clustered",n,6351.0,6351.0,PASS
+licensed,"normal year + log pieces + licensed, theme-clustered",effect_pct,-5.906761604577126,-5.906761604576897,PASS
+licensed,"normal year + log pieces + licensed, theme-clustered",low_pct,-23.696944729000037,-23.696944729000137,PASS
+licensed,"normal year + log pieces + licensed, theme-clustered",high_pct,16.03123204298205,16.03123204298277,PASS

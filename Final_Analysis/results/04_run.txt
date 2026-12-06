@@ -1,0 +1,203 @@
+Normal population [filter]: 15,131 -> 8,768
+Exclude Gear only [filter]: 15,131 -> 12,067
+all priced [filter]: 15,131 -> 8,578
+all priced with positive pieces [filter]: 8,578 -> 6,540
+Early 2006-2008 [filter]: 8,578 -> 716
+Late 2023-2025 [filter]: 8,578 -> 1,671
+Early 2006-2008 [filter]: 8,578 -> 716
+Late 2023-2025 [filter]: 8,578 -> 1,671
+Early 2006-2008 [filter]: 6,540 -> 481
+Late 2023-2025 [filter]: 6,540 -> 1,299
+Early 2006-2008 [filter]: 6,540 -> 481
+Late 2023-2025 [filter]: 6,540 -> 1,299
+Early common band support [filter]: 481 -> 481
+Late common band support [filter]: 1,299 -> 1,299
+Early 2006-2006 [filter]: 8,578 -> 139
+Late 2025-2025 [filter]: 8,578 -> 631
+Early 2006-2006 [filter]: 6,540 -> 97
+Late 2025-2025 [filter]: 6,540 -> 466
+Early 2006-2006 [filter]: 6,540 -> 97
+Late 2025-2025 [filter]: 6,540 -> 466
+Early common band support [filter]: 97 -> 97
+Late common band support [filter]: 466 -> 466
+Early 2006-2008 [filter]: 8,578 -> 716
+Late 2023-2025 [filter]: 8,578 -> 1,671
+Early common theme support [filter]: 716 -> 448
+Late common theme support [filter]: 1,671 -> 790
+Early 2006-2008 [filter]: 8,578 -> 716
+Late 2023-2025 [filter]: 8,578 -> 1,671
+Early 2006-2008 [filter]: 6,540 -> 481
+Late 2023-2025 [filter]: 6,540 -> 1,299
+Early 2006-2008 [filter]: 6,540 -> 481
+Late 2023-2025 [filter]: 6,540 -> 1,299
+Early common band support [filter]: 481 -> 481
+Late common band support [filter]: 1,299 -> 1,299
+Early 2006-2006 [filter]: 8,578 -> 139
+Late 2025-2025 [filter]: 8,578 -> 631
+Early 2006-2006 [filter]: 6,540 -> 97
+Late 2025-2025 [filter]: 6,540 -> 466
+Early 2006-2006 [filter]: 6,540 -> 97
+Late 2025-2025 [filter]: 6,540 -> 466
+Early common band support [filter]: 97 -> 97
+Late common band support [filter]: 466 -> 466
+Early 2006-2008 [filter]: 6,540 -> 481
+Late 2023-2025 [filter]: 6,540 -> 1,299
+Early common theme support [filter]: 481 -> 213
+Late common theme support [filter]: 1,299 -> 449
+Early 2006-2008 [filter]: 6,540 -> 481
+Late 2023-2025 [filter]: 6,540 -> 1,299
+Early 2006-2006 [filter]: 6,540 -> 97
+Late 2025-2025 [filter]: 6,540 -> 466
+Join continuing theme summaries [merge]: 32 -> 10
+all minimum age below 12, retain_missing [filter]: 8,578 -> 8,023
+Early 2006-2008 [filter]: 8,023 -> 704
+Late 2023-2025 [filter]: 8,023 -> 1,424
+all minimum age below 12, known_only [filter]: 8,578 -> 5,669
+Early 2006-2008 [filter]: 5,669 -> 169
+Late 2023-2025 [filter]: 5,669 -> 1,040
+all minimum age below 18, retain_missing [filter]: 8,578 -> 8,253
+Early 2006-2008 [filter]: 8,253 -> 716
+Late 2023-2025 [filter]: 8,253 -> 1,460
+all minimum age below 18, known_only [filter]: 8,578 -> 5,899
+Early 2006-2008 [filter]: 5,899 -> 181
+Late 2023-2025 [filter]: 5,899 -> 1,076
+Early 2006-2008 [filter]: 15,131 -> 1,366
+Late 2023-2025 [filter]: 15,131 -> 2,957
+all early price recorded=False, known positive size [filter]: 650 -> 386
+all early price recorded=True, known positive size [filter]: 716 -> 481
+all late price recorded=False, known positive size [filter]: 1,286 -> 935
+all late price recorded=True, known positive size [filter]: 1,671 -> 1,299
+normal priced [filter]: 8,768 -> 6,351
+normal priced with positive pieces [filter]: 6,351 -> 6,351
+Early 2006-2008 [filter]: 6,351 -> 465
+Late 2023-2025 [filter]: 6,351 -> 1,266
+Early 2006-2008 [filter]: 6,351 -> 465
+Late 2023-2025 [filter]: 6,351 -> 1,266
+Early 2006-2008 [filter]: 6,351 -> 465
+Late 2023-2025 [filter]: 6,351 -> 1,266
+Early 2006-2008 [filter]: 6,351 -> 465
+Late 2023-2025 [filter]: 6,351 -> 1,266
+Early common band support [filter]: 465 -> 465
+Late common band support [filter]: 1,266 -> 1,266
+Early 2006-2006 [filter]: 6,351 -> 92
+Late 2025-2025 [filter]: 6,351 -> 445
+Early 2006-2006 [filter]: 6,351 -> 92
+Late 2025-2025 [filter]: 6,351 -> 445
+Early 2006-2006 [filter]: 6,351 -> 92
+Late 2025-2025 [filter]: 6,351 -> 445
+Early common band support [filter]: 92 -> 92
+Late common band support [filter]: 445 -> 445
+Early 2006-2008 [filter]: 6,351 -> 465
+Late 2023-2025 [filter]: 6,351 -> 1,266
+Early common theme support [filter]: 465 -> 210
+Late common theme support [filter]: 1,266 -> 433
+Early 2006-2008 [filter]: 6,351 -> 465
+Late 2023-2025 [filter]: 6,351 -> 1,266
+Early 2006-2008 [filter]: 6,351 -> 465
+Late 2023-2025 [filter]: 6,351 -> 1,266
+Early 2006-2008 [filter]: 6,351 -> 465
+Late 2023-2025 [filter]: 6,351 -> 1,266
+Early common band support [filter]: 465 -> 465
+Late common band support [filter]: 1,266 -> 1,266
+Early 2006-2006 [filter]: 6,351 -> 92
+Late 2025-2025 [filter]: 6,351 -> 445
+Early 2006-2006 [filter]: 6,351 -> 92
+Late 2025-2025 [filter]: 6,351 -> 445
+Early 2006-2006 [filter]: 6,351 -> 92
+Late 2025-2025 [filter]: 6,351 -> 445
+Early common band support [filter]: 92 -> 92
+Late common band support [filter]: 445 -> 445
+Early 2006-2008 [filter]: 6,351 -> 465
+Late 2023-2025 [filter]: 6,351 -> 1,266
+Early common theme support [filter]: 465 -> 210
+Late common theme support [filter]: 1,266 -> 433
+Early 2006-2008 [filter]: 6,351 -> 465
+Late 2023-2025 [filter]: 6,351 -> 1,266
+Early 2006-2006 [filter]: 6,351 -> 92
+Late 2025-2025 [filter]: 6,351 -> 445
+Join continuing theme summaries [merge]: 29 -> 8
+normal minimum age below 12, retain_missing [filter]: 6,351 -> 5,831
+Early 2006-2008 [filter]: 5,831 -> 453
+Late 2023-2025 [filter]: 5,831 -> 1,047
+normal minimum age below 12, known_only [filter]: 6,351 -> 5,122
+Early 2006-2008 [filter]: 5,122 -> 156
+Late 2023-2025 [filter]: 5,122 -> 930
+normal minimum age below 18, retain_missing [filter]: 6,351 -> 6,054
+Early 2006-2008 [filter]: 6,054 -> 465
+Late 2023-2025 [filter]: 6,054 -> 1,083
+normal minimum age below 18, known_only [filter]: 6,351 -> 5,345
+Early 2006-2008 [filter]: 5,345 -> 168
+Late 2023-2025 [filter]: 5,345 -> 966
+Early 2006-2008 [filter]: 8,768 -> 747
+Late 2023-2025 [filter]: 8,768 -> 1,621
+normal early price recorded=False, known positive size [filter]: 282 -> 273
+normal early price recorded=True, known positive size [filter]: 465 -> 465
+normal late price recorded=False, known positive size [filter]: 355 -> 347
+normal late price recorded=True, known positive size [filter]: 1,266 -> 1,266
+excl_gear priced [filter]: 12,067 -> 6,605
+excl_gear priced with positive pieces [filter]: 6,605 -> 6,540
+Early 2006-2008 [filter]: 6,605 -> 481
+Late 2023-2025 [filter]: 6,605 -> 1,332
+Early 2006-2008 [filter]: 6,605 -> 481
+Late 2023-2025 [filter]: 6,605 -> 1,332
+Early 2006-2008 [filter]: 6,540 -> 481
+Late 2023-2025 [filter]: 6,540 -> 1,299
+Early 2006-2008 [filter]: 6,540 -> 481
+Late 2023-2025 [filter]: 6,540 -> 1,299
+Early common band support [filter]: 481 -> 481
+Late common band support [filter]: 1,299 -> 1,299
+Early 2006-2006 [filter]: 6,605 -> 97
+Late 2025-2025 [filter]: 6,605 -> 475
+Early 2006-2006 [filter]: 6,540 -> 97
+Late 2025-2025 [filter]: 6,540 -> 466
+Early 2006-2006 [filter]: 6,540 -> 97
+Late 2025-2025 [filter]: 6,540 -> 466
+Early common band support [filter]: 97 -> 97
+Late common band support [filter]: 466 -> 466
+Early 2006-2008 [filter]: 6,605 -> 481
+Late 2023-2025 [filter]: 6,605 -> 1,332
+Early common theme support [filter]: 481 -> 213
+Late common theme support [filter]: 1,332 -> 451
+Early 2006-2008 [filter]: 6,605 -> 481
+Late 2023-2025 [filter]: 6,605 -> 1,332
+Early 2006-2008 [filter]: 6,540 -> 481
+Late 2023-2025 [filter]: 6,540 -> 1,299
+Early 2006-2008 [filter]: 6,540 -> 481
+Late 2023-2025 [filter]: 6,540 -> 1,299
+Early common band support [filter]: 481 -> 481
+Late common band support [filter]: 1,299 -> 1,299
+Early 2006-2006 [filter]: 6,605 -> 97
+Late 2025-2025 [filter]: 6,605 -> 475
+Early 2006-2006 [filter]: 6,540 -> 97
+Late 2025-2025 [filter]: 6,540 -> 466
+Early 2006-2006 [filter]: 6,540 -> 97
+Late 2025-2025 [filter]: 6,540 -> 466
+Early common band support [filter]: 97 -> 97
+Late common band support [filter]: 466 -> 466
+Early 2006-2008 [filter]: 6,540 -> 481
+Late 2023-2025 [filter]: 6,540 -> 1,299
+Early common theme support [filter]: 481 -> 213
+Late common theme support [filter]: 1,299 -> 449
+Early 2006-2008 [filter]: 6,540 -> 481
+Late 2023-2025 [filter]: 6,540 -> 1,299
+Early 2006-2006 [filter]: 6,540 -> 97
+Late 2025-2025 [filter]: 6,540 -> 466
+Join continuing theme summaries [merge]: 31 -> 9
+excl_gear minimum age below 12, retain_missing [filter]: 6,605 -> 6,058
+Early 2006-2008 [filter]: 6,058 -> 469
+Late 2023-2025 [filter]: 6,058 -> 1,086
+excl_gear minimum age below 12, known_only [filter]: 6,605 -> 5,293
+Early 2006-2008 [filter]: 5,293 -> 158
+Late 2023-2025 [filter]: 5,293 -> 959
+excl_gear minimum age below 18, retain_missing [filter]: 6,605 -> 6,281
+Early 2006-2008 [filter]: 6,281 -> 481
+Late 2023-2025 [filter]: 6,281 -> 1,122
+excl_gear minimum age below 18, known_only [filter]: 6,605 -> 5,516
+Early 2006-2008 [filter]: 5,516 -> 170
+Late 2023-2025 [filter]: 5,516 -> 995
+Early 2006-2008 [filter]: 12,067 -> 892
+Late 2023-2025 [filter]: 12,067 -> 2,413
+excl_gear early price recorded=False, known positive size [filter]: 411 -> 386
+excl_gear early price recorded=True, known positive size [filter]: 481 -> 481
+excl_gear late price recorded=False, known positive size [filter]: 1,081 -> 935
+excl_gear late price recorded=True, known positive size [filter]: 1,332 -> 1,299

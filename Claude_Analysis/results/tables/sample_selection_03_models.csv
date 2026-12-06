@@ -1,0 +1,6 @@
+script,sample,step,rows_before,rows_after,rows_removed,reason
+03_models.py,primary,Sensitivity: keep sets with >= 10 pieces,6351,6131,220,Removes electronic components / single-element products whose 'pieces' is 1-9.
+03_models.py,primary,Sensitivity: drop near-duplicates,6351,6349,2,Same name/year/theme/pieces/price under two set numbers.
+03_models.py,primary,Sensitivity: trim 1%/99% of real price within year,6351,6261,90,Checks whether extreme observations drive the result.
+03_models.py,primary,Sensitivity: trim 1%/99% of real price per piece within year,6351,6213,138,Checks whether extreme observations drive the result.
+03_models.py,primary,Sensitivity: unlicensed themes only,6351,4267,2084,Checks whether the shift toward licensed themes drives the result.

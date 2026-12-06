@@ -1,0 +1,19 @@
+scenario,outcome,n,n_early,n_late,window,median_pct_change,A_unadjusted_pct,A_unadjusted_ci_low,A_unadjusted_ci_high,D_size_theme_pct,D_size_theme_ci_low,D_size_theme_ci_high
+"Primary (Normal sets, price > 0)",real_price,6351,465,1266,2006-2008 vs 2023-2025,18.997,18.694,-3.457,45.927,-25.827,-38.827,-10.064
+"Primary (Normal sets, price > 0)",real_ppp,6351,465,1266,2006-2008 vs 2023-2025,-35.331,-59.178,-74.777,-33.933,-25.827,-38.827,-10.064
+Plan-literal: all records with price > 0,real_price,8578,716,1671,2006-2008 vs 2023-2025,33.786,33.534,9.897,62.255,,,
+Plan-literal: all records with price > 0 and pieces > 0,real_ppp,6540,481,1299,2006-2008 vs 2023-2025,-35.831,-61.752,-78.788,-31.034,-25.982,-41.058,-7.051
+"Primary, pieces >= 10",real_price,6131,438,1261,2006-2008 vs 2023-2025,2.965,15.169,-7.339,43.145,-23.19,-29.444,-16.382
+"Primary, pieces >= 10",real_ppp,6131,438,1261,2006-2008 vs 2023-2025,-33.882,-45.635,-60.385,-25.394,-23.19,-29.444,-16.382
+"Primary, near-duplicates removed",real_price,6349,464,1265,2006-2008 vs 2023-2025,18.997,18.823,-3.508,46.323,-25.788,-38.791,-10.023
+"Primary, near-duplicates removed",real_ppp,6349,464,1265,2006-2008 vs 2023-2025,-35.197,-59.187,-74.794,-33.915,-25.788,-38.791,-10.023
+"Primary, 1% tails of real price trimmed within year",real_price,6261,456,1250,2006-2008 vs 2023-2025,18.997,18.527,-1.752,42.992,-24.898,-37.546,-9.688
+"Primary, 1% tails of real price per piece trimmed within year",real_ppp,6213,453,1238,2006-2008 vs 2023-2025,-35.331,-58.557,-74.345,-33.055,-30.777,-42.396,-16.815
+"Primary, start window 2007-2009 (avoids low-coverage 2006)",real_price,6351,589,1266,2007-2009 vs 2023-2025,23.566,28.313,1.97,61.461,-18.027,-29.279,-4.986
+"Primary, start window 2007-2009 (avoids low-coverage 2006)",real_ppp,6351,589,1266,2007-2009 vs 2023-2025,-37.784,-50.144,-64.046,-30.868,-18.027,-29.279,-4.986
+"Primary, single years 2006 vs 2025",real_price,6351,92,445,2006-2006 vs 2025-2025,4.376,3.608,-16.425,28.442,-45.63,-68.73,-5.465
+"Primary, single years 2006 vs 2025",real_ppp,6351,92,445,2006-2006 vs 2025-2025,-46.023,-75.481,-91.942,-25.393,-45.63,-68.73,-5.465
+"Primary, 2011 (price trough) vs 2025",real_price,6351,287,445,2011-2011 vs 2025-2025,133.006,111.618,14.185,292.188,-19.372,-31.367,-5.281
+"Primary, 2011 (price trough) vs 2025",real_ppp,6351,287,445,2011-2011 vs 2025-2025,-50.086,-59.063,-69.71,-44.673,-19.372,-31.367,-5.281
+"Primary, unlicensed themes only",real_price,4267,394,701,2006-2008 vs 2023-2025,56.59,28.908,-0.973,67.806,-19.589,-35.223,-0.181
+"Primary, unlicensed themes only",real_ppp,4267,394,701,2006-2008 vs 2023-2025,-41.533,-62.764,-77.293,-38.941,-19.589,-35.223,-0.181

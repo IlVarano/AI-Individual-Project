@@ -1,0 +1,7 @@
+Clean environment executed 01_clean.py
+Clean environment executed 02_describe.py
+Clean environment executed 03_models.py
+Clean environment executed 04_composition.py
+Clean environment executed 05_report.py
+Clean environment executed 06_checks.py
+Clean-build comparisons passed 44

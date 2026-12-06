@@ -1,0 +1,308 @@
+Normal population [filter]: 15,131 -> 8,768
+Exclude Gear only [filter]: 15,131 -> 12,067
+Early 2006-2008 [filter]: 15,131 -> 1,366
+Late 2023-2025 [filter]: 15,131 -> 2,957
+all 2006 pieces for priced products [filter]: 470 -> 97
+all 2007 pieces for priced products [filter]: 451 -> 176
+all 2008 pieces for priced products [filter]: 445 -> 208
+all 2009 pieces for priced products [filter]: 490 -> 224
+all 2010 pieces for priced products [filter]: 534 -> 255
+all 2011 pieces for priced products [filter]: 598 -> 304
+all 2012 pieces for priced products [filter]: 706 -> 277
+all 2013 pieces for priced products [filter]: 711 -> 312
+all 2014 pieces for priced products [filter]: 767 -> 337
+all 2015 pieces for priced products [filter]: 823 -> 382
+all 2016 pieces for priced products [filter]: 848 -> 382
+all 2017 pieces for priced products [filter]: 862 -> 371
+all 2018 pieces for priced products [filter]: 832 -> 385
+all 2019 pieces for priced products [filter]: 851 -> 347
+all 2020 pieces for priced products [filter]: 860 -> 384
+all 2021 pieces for priced products [filter]: 953 -> 412
+all 2022 pieces for priced products [filter]: 973 -> 388
+all 2023 pieces for priced products [filter]: 934 -> 402
+all 2024 pieces for priced products [filter]: 944 -> 431
+all 2025 pieces for priced products [filter]: 1,079 -> 466
+all valid real_price [filter]: 15,131 -> 8,578
+Early 2006-2008 [filter]: 8,578 -> 716
+Late 2023-2025 [filter]: 8,578 -> 1,671
+Early 2006-2006 [filter]: 8,578 -> 139
+Late 2025-2025 [filter]: 8,578 -> 631
+all real_price early rolling 2006 [filter]: 8,578 -> 716
+all real_price late rolling 2023 [filter]: 8,578 -> 1,561
+all real_price late rolling 2024 [filter]: 8,578 -> 1,594
+all real_price late rolling 2025 [filter]: 8,578 -> 1,671
+all real_price early rolling 2007 [filter]: 8,578 -> 895
+all real_price late rolling 2023 [filter]: 8,578 -> 1,561
+all real_price late rolling 2024 [filter]: 8,578 -> 1,594
+all real_price late rolling 2025 [filter]: 8,578 -> 1,671
+all real_price early rolling 2008 [filter]: 8,578 -> 938
+all real_price late rolling 2023 [filter]: 8,578 -> 1,561
+all real_price late rolling 2024 [filter]: 8,578 -> 1,594
+all real_price late rolling 2025 [filter]: 8,578 -> 1,671
+all real_price early rolling 2009 [filter]: 8,578 -> 1,065
+all real_price late rolling 2023 [filter]: 8,578 -> 1,561
+all real_price late rolling 2024 [filter]: 8,578 -> 1,594
+all real_price late rolling 2025 [filter]: 8,578 -> 1,671
+all real_price early rolling 2010 [filter]: 8,578 -> 1,125
+all real_price late rolling 2023 [filter]: 8,578 -> 1,561
+all real_price late rolling 2024 [filter]: 8,578 -> 1,594
+all real_price late rolling 2025 [filter]: 8,578 -> 1,671
+all real_price central 98% within year [filter]: 8,578 -> 8,465
+Early 2006-2008 [filter]: 8,465 -> 704
+Late 2023-2025 [filter]: 8,465 -> 1,646
+Early 2006-2006 [filter]: 8,465 -> 137
+Late 2025-2025 [filter]: 8,465 -> 621
+all real_price minimum 50 pieces [filter]: 8,578 -> 5,553
+Early 2006-2008 [filter]: 5,553 -> 365
+Late 2023-2025 [filter]: 5,553 -> 1,242
+Early 2006-2006 [filter]: 5,553 -> 63
+Late 2025-2025 [filter]: 5,553 -> 447
+all real_price minimum 10 pieces [filter]: 8,578 -> 6,294
+Early 2006-2008 [filter]: 6,294 -> 447
+Late 2023-2025 [filter]: 6,294 -> 1,293
+Early 2006-2006 [filter]: 6,294 -> 82
+Late 2025-2025 [filter]: 6,294 -> 464
+all valid real_ppp [filter]: 15,131 -> 6,540
+Early 2006-2008 [filter]: 6,540 -> 481
+Late 2023-2025 [filter]: 6,540 -> 1,299
+Early 2006-2006 [filter]: 6,540 -> 97
+Late 2025-2025 [filter]: 6,540 -> 466
+all real_ppp early rolling 2006 [filter]: 6,540 -> 481
+all real_ppp late rolling 2023 [filter]: 6,540 -> 1,202
+all real_ppp late rolling 2024 [filter]: 6,540 -> 1,221
+all real_ppp late rolling 2025 [filter]: 6,540 -> 1,299
+all real_ppp early rolling 2007 [filter]: 6,540 -> 608
+all real_ppp late rolling 2023 [filter]: 6,540 -> 1,202
+all real_ppp late rolling 2024 [filter]: 6,540 -> 1,221
+all real_ppp late rolling 2025 [filter]: 6,540 -> 1,299
+all real_ppp early rolling 2008 [filter]: 6,540 -> 687
+all real_ppp late rolling 2023 [filter]: 6,540 -> 1,202
+all real_ppp late rolling 2024 [filter]: 6,540 -> 1,221
+all real_ppp late rolling 2025 [filter]: 6,540 -> 1,299
+all real_ppp early rolling 2009 [filter]: 6,540 -> 783
+all real_ppp late rolling 2023 [filter]: 6,540 -> 1,202
+all real_ppp late rolling 2024 [filter]: 6,540 -> 1,221
+all real_ppp late rolling 2025 [filter]: 6,540 -> 1,299
+all real_ppp early rolling 2010 [filter]: 6,540 -> 836
+all real_ppp late rolling 2023 [filter]: 6,540 -> 1,202
+all real_ppp late rolling 2024 [filter]: 6,540 -> 1,221
+all real_ppp late rolling 2025 [filter]: 6,540 -> 1,299
+all real_ppp central 98% within year [filter]: 6,540 -> 6,403
+Early 2006-2008 [filter]: 6,403 -> 472
+Late 2023-2025 [filter]: 6,403 -> 1,269
+Early 2006-2006 [filter]: 6,403 -> 96
+Late 2025-2025 [filter]: 6,403 -> 456
+all real_ppp minimum 50 pieces [filter]: 6,540 -> 5,553
+Early 2006-2008 [filter]: 5,553 -> 365
+Late 2023-2025 [filter]: 5,553 -> 1,242
+Early 2006-2006 [filter]: 5,553 -> 63
+Late 2025-2025 [filter]: 5,553 -> 447
+all real_ppp minimum 10 pieces [filter]: 6,540 -> 6,294
+Early 2006-2008 [filter]: 6,294 -> 447
+Late 2023-2025 [filter]: 6,294 -> 1,293
+Early 2006-2006 [filter]: 6,294 -> 82
+Late 2025-2025 [filter]: 6,294 -> 464
+Early 2006-2008 [filter]: 8,768 -> 747
+Late 2023-2025 [filter]: 8,768 -> 1,621
+normal 2006 pieces for priced products [filter]: 257 -> 92
+normal 2007 pieces for priced products [filter]: 232 -> 168
+normal 2008 pieces for priced products [filter]: 258 -> 205
+normal 2009 pieces for priced products [filter]: 270 -> 216
+normal 2010 pieces for priced products [filter]: 334 -> 250
+normal 2011 pieces for priced products [filter]: 354 -> 287
+normal 2012 pieces for priced products [filter]: 419 -> 268
+normal 2013 pieces for priced products [filter]: 438 -> 294
+normal 2014 pieces for priced products [filter]: 469 -> 321
+normal 2015 pieces for priced products [filter]: 500 -> 369
+normal 2016 pieces for priced products [filter]: 531 -> 373
+normal 2017 pieces for priced products [filter]: 514 -> 363
+normal 2018 pieces for priced products [filter]: 521 -> 369
+normal 2019 pieces for priced products [filter]: 482 -> 338
+normal 2020 pieces for priced products [filter]: 514 -> 377
+normal 2021 pieces for priced products [filter]: 552 -> 408
+normal 2022 pieces for priced products [filter]: 502 -> 387
+normal 2023 pieces for priced products [filter]: 522 -> 401
+normal 2024 pieces for priced products [filter]: 530 -> 420
+normal 2025 pieces for priced products [filter]: 569 -> 445
+normal valid real_price [filter]: 8,768 -> 6,351
+Early 2006-2008 [filter]: 6,351 -> 465
+Late 2023-2025 [filter]: 6,351 -> 1,266
+Early 2006-2006 [filter]: 6,351 -> 92
+Late 2025-2025 [filter]: 6,351 -> 445
+normal real_price early rolling 2006 [filter]: 6,351 -> 465
+normal real_price late rolling 2023 [filter]: 6,351 -> 1,196
+normal real_price late rolling 2024 [filter]: 6,351 -> 1,208
+normal real_price late rolling 2025 [filter]: 6,351 -> 1,266
+normal real_price early rolling 2007 [filter]: 6,351 -> 589
+normal real_price late rolling 2023 [filter]: 6,351 -> 1,196
+normal real_price late rolling 2024 [filter]: 6,351 -> 1,208
+normal real_price late rolling 2025 [filter]: 6,351 -> 1,266
+normal real_price early rolling 2008 [filter]: 6,351 -> 671
+normal real_price late rolling 2023 [filter]: 6,351 -> 1,196
+normal real_price late rolling 2024 [filter]: 6,351 -> 1,208
+normal real_price late rolling 2025 [filter]: 6,351 -> 1,266
+normal real_price early rolling 2009 [filter]: 6,351 -> 753
+normal real_price late rolling 2023 [filter]: 6,351 -> 1,196
+normal real_price late rolling 2024 [filter]: 6,351 -> 1,208
+normal real_price late rolling 2025 [filter]: 6,351 -> 1,266
+normal real_price early rolling 2010 [filter]: 6,351 -> 805
+normal real_price late rolling 2023 [filter]: 6,351 -> 1,196
+normal real_price late rolling 2024 [filter]: 6,351 -> 1,208
+normal real_price late rolling 2025 [filter]: 6,351 -> 1,266
+normal real_price central 98% within year [filter]: 6,351 -> 6,261
+Early 2006-2008 [filter]: 6,261 -> 456
+Late 2023-2025 [filter]: 6,261 -> 1,250
+Early 2006-2006 [filter]: 6,261 -> 91
+Late 2025-2025 [filter]: 6,261 -> 440
+normal real_price minimum 50 pieces [filter]: 6,351 -> 5,481
+Early 2006-2008 [filter]: 5,481 -> 360
+Late 2023-2025 [filter]: 5,481 -> 1,214
+Early 2006-2006 [filter]: 5,481 -> 60
+Late 2025-2025 [filter]: 5,481 -> 429
+normal real_price minimum 10 pieces [filter]: 6,351 -> 6,131
+Early 2006-2008 [filter]: 6,131 -> 438
+Late 2023-2025 [filter]: 6,131 -> 1,261
+Early 2006-2006 [filter]: 6,131 -> 78
+Late 2025-2025 [filter]: 6,131 -> 443
+normal valid real_ppp [filter]: 8,768 -> 6,351
+Early 2006-2008 [filter]: 6,351 -> 465
+Late 2023-2025 [filter]: 6,351 -> 1,266
+Early 2006-2006 [filter]: 6,351 -> 92
+Late 2025-2025 [filter]: 6,351 -> 445
+normal real_ppp early rolling 2006 [filter]: 6,351 -> 465
+normal real_ppp late rolling 2023 [filter]: 6,351 -> 1,196
+normal real_ppp late rolling 2024 [filter]: 6,351 -> 1,208
+normal real_ppp late rolling 2025 [filter]: 6,351 -> 1,266
+normal real_ppp early rolling 2007 [filter]: 6,351 -> 589
+normal real_ppp late rolling 2023 [filter]: 6,351 -> 1,196
+normal real_ppp late rolling 2024 [filter]: 6,351 -> 1,208
+normal real_ppp late rolling 2025 [filter]: 6,351 -> 1,266
+normal real_ppp early rolling 2008 [filter]: 6,351 -> 671
+normal real_ppp late rolling 2023 [filter]: 6,351 -> 1,196
+normal real_ppp late rolling 2024 [filter]: 6,351 -> 1,208
+normal real_ppp late rolling 2025 [filter]: 6,351 -> 1,266
+normal real_ppp early rolling 2009 [filter]: 6,351 -> 753
+normal real_ppp late rolling 2023 [filter]: 6,351 -> 1,196
+normal real_ppp late rolling 2024 [filter]: 6,351 -> 1,208
+normal real_ppp late rolling 2025 [filter]: 6,351 -> 1,266
+normal real_ppp early rolling 2010 [filter]: 6,351 -> 805
+normal real_ppp late rolling 2023 [filter]: 6,351 -> 1,196
+normal real_ppp late rolling 2024 [filter]: 6,351 -> 1,208
+normal real_ppp late rolling 2025 [filter]: 6,351 -> 1,266
+normal real_ppp central 98% within year [filter]: 6,351 -> 6,213
+Early 2006-2008 [filter]: 6,213 -> 453
+Late 2023-2025 [filter]: 6,213 -> 1,238
+Early 2006-2006 [filter]: 6,213 -> 90
+Late 2025-2025 [filter]: 6,213 -> 435
+normal real_ppp minimum 50 pieces [filter]: 6,351 -> 5,481
+Early 2006-2008 [filter]: 5,481 -> 360
+Late 2023-2025 [filter]: 5,481 -> 1,214
+Early 2006-2006 [filter]: 5,481 -> 60
+Late 2025-2025 [filter]: 5,481 -> 429
+normal real_ppp minimum 10 pieces [filter]: 6,351 -> 6,131
+Early 2006-2008 [filter]: 6,131 -> 438
+Late 2023-2025 [filter]: 6,131 -> 1,261
+Early 2006-2006 [filter]: 6,131 -> 78
+Late 2025-2025 [filter]: 6,131 -> 443
+Early 2006-2008 [filter]: 12,067 -> 892
+Late 2023-2025 [filter]: 12,067 -> 2,413
+excl_gear 2006 pieces for priced products [filter]: 310 -> 97
+excl_gear 2007 pieces for priced products [filter]: 268 -> 176
+excl_gear 2008 pieces for priced products [filter]: 314 -> 208
+excl_gear 2009 pieces for priced products [filter]: 366 -> 224
+excl_gear 2010 pieces for priced products [filter]: 423 -> 255
+excl_gear 2011 pieces for priced products [filter]: 463 -> 304
+excl_gear 2012 pieces for priced products [filter]: 557 -> 277
+excl_gear 2013 pieces for priced products [filter]: 580 -> 312
+excl_gear 2014 pieces for priced products [filter]: 615 -> 337
+excl_gear 2015 pieces for priced products [filter]: 699 -> 382
+excl_gear 2016 pieces for priced products [filter]: 731 -> 382
+excl_gear 2017 pieces for priced products [filter]: 709 -> 371
+excl_gear 2018 pieces for priced products [filter]: 729 -> 385
+excl_gear 2019 pieces for priced products [filter]: 699 -> 347
+excl_gear 2020 pieces for priced products [filter]: 716 -> 384
+excl_gear 2021 pieces for priced products [filter]: 770 -> 412
+excl_gear 2022 pieces for priced products [filter]: 705 -> 388
+excl_gear 2023 pieces for priced products [filter]: 772 -> 402
+excl_gear 2024 pieces for priced products [filter]: 774 -> 431
+excl_gear 2025 pieces for priced products [filter]: 867 -> 466
+excl_gear valid real_price [filter]: 12,067 -> 6,605
+Early 2006-2008 [filter]: 6,605 -> 481
+Late 2023-2025 [filter]: 6,605 -> 1,332
+Early 2006-2006 [filter]: 6,605 -> 97
+Late 2025-2025 [filter]: 6,605 -> 475
+excl_gear real_price early rolling 2006 [filter]: 6,605 -> 481
+excl_gear real_price late rolling 2023 [filter]: 6,605 -> 1,225
+excl_gear real_price late rolling 2024 [filter]: 6,605 -> 1,251
+excl_gear real_price late rolling 2025 [filter]: 6,605 -> 1,332
+excl_gear real_price early rolling 2007 [filter]: 6,605 -> 608
+excl_gear real_price late rolling 2023 [filter]: 6,605 -> 1,225
+excl_gear real_price late rolling 2024 [filter]: 6,605 -> 1,251
+excl_gear real_price late rolling 2025 [filter]: 6,605 -> 1,332
+excl_gear real_price early rolling 2008 [filter]: 6,605 -> 690
+excl_gear real_price late rolling 2023 [filter]: 6,605 -> 1,225
+excl_gear real_price late rolling 2024 [filter]: 6,605 -> 1,251
+excl_gear real_price late rolling 2025 [filter]: 6,605 -> 1,332
+excl_gear real_price early rolling 2009 [filter]: 6,605 -> 790
+excl_gear real_price late rolling 2023 [filter]: 6,605 -> 1,225
+excl_gear real_price late rolling 2024 [filter]: 6,605 -> 1,251
+excl_gear real_price late rolling 2025 [filter]: 6,605 -> 1,332
+excl_gear real_price early rolling 2010 [filter]: 6,605 -> 843
+excl_gear real_price late rolling 2023 [filter]: 6,605 -> 1,225
+excl_gear real_price late rolling 2024 [filter]: 6,605 -> 1,251
+excl_gear real_price late rolling 2025 [filter]: 6,605 -> 1,332
+excl_gear real_price central 98% within year [filter]: 6,605 -> 6,504
+Early 2006-2008 [filter]: 6,504 -> 472
+Late 2023-2025 [filter]: 6,504 -> 1,308
+Early 2006-2006 [filter]: 6,504 -> 96
+Late 2025-2025 [filter]: 6,504 -> 465
+excl_gear real_price minimum 50 pieces [filter]: 6,605 -> 5,553
+Early 2006-2008 [filter]: 5,553 -> 365
+Late 2023-2025 [filter]: 5,553 -> 1,242
+Early 2006-2006 [filter]: 5,553 -> 63
+Late 2025-2025 [filter]: 5,553 -> 447
+excl_gear real_price minimum 10 pieces [filter]: 6,605 -> 6,294
+Early 2006-2008 [filter]: 6,294 -> 447
+Late 2023-2025 [filter]: 6,294 -> 1,293
+Early 2006-2006 [filter]: 6,294 -> 82
+Late 2025-2025 [filter]: 6,294 -> 464
+excl_gear valid real_ppp [filter]: 12,067 -> 6,540
+Early 2006-2008 [filter]: 6,540 -> 481
+Late 2023-2025 [filter]: 6,540 -> 1,299
+Early 2006-2006 [filter]: 6,540 -> 97
+Late 2025-2025 [filter]: 6,540 -> 466
+excl_gear real_ppp early rolling 2006 [filter]: 6,540 -> 481
+excl_gear real_ppp late rolling 2023 [filter]: 6,540 -> 1,202
+excl_gear real_ppp late rolling 2024 [filter]: 6,540 -> 1,221
+excl_gear real_ppp late rolling 2025 [filter]: 6,540 -> 1,299
+excl_gear real_ppp early rolling 2007 [filter]: 6,540 -> 608
+excl_gear real_ppp late rolling 2023 [filter]: 6,540 -> 1,202
+excl_gear real_ppp late rolling 2024 [filter]: 6,540 -> 1,221
+excl_gear real_ppp late rolling 2025 [filter]: 6,540 -> 1,299
+excl_gear real_ppp early rolling 2008 [filter]: 6,540 -> 687
+excl_gear real_ppp late rolling 2023 [filter]: 6,540 -> 1,202
+excl_gear real_ppp late rolling 2024 [filter]: 6,540 -> 1,221
+excl_gear real_ppp late rolling 2025 [filter]: 6,540 -> 1,299
+excl_gear real_ppp early rolling 2009 [filter]: 6,540 -> 783
+excl_gear real_ppp late rolling 2023 [filter]: 6,540 -> 1,202
+excl_gear real_ppp late rolling 2024 [filter]: 6,540 -> 1,221
+excl_gear real_ppp late rolling 2025 [filter]: 6,540 -> 1,299
+excl_gear real_ppp early rolling 2010 [filter]: 6,540 -> 836
+excl_gear real_ppp late rolling 2023 [filter]: 6,540 -> 1,202
+excl_gear real_ppp late rolling 2024 [filter]: 6,540 -> 1,221
+excl_gear real_ppp late rolling 2025 [filter]: 6,540 -> 1,299
+excl_gear real_ppp central 98% within year [filter]: 6,540 -> 6,403
+Early 2006-2008 [filter]: 6,403 -> 472
+Late 2023-2025 [filter]: 6,403 -> 1,269
+Early 2006-2006 [filter]: 6,403 -> 96
+Late 2025-2025 [filter]: 6,403 -> 456
+excl_gear real_ppp minimum 50 pieces [filter]: 6,540 -> 5,553
+Early 2006-2008 [filter]: 5,553 -> 365
+Late 2023-2025 [filter]: 5,553 -> 1,242
+Early 2006-2006 [filter]: 5,553 -> 63
+Late 2025-2025 [filter]: 5,553 -> 447
+excl_gear real_ppp minimum 10 pieces [filter]: 6,540 -> 6,294
+Early 2006-2008 [filter]: 6,294 -> 447
+Late 2023-2025 [filter]: 6,294 -> 1,293
+Early 2006-2006 [filter]: 6,294 -> 82
+Late 2025-2025 [filter]: 6,294 -> 464

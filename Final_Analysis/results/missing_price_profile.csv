@@ -1,0 +1,13 @@
+population,window,priced,n,n_known_pieces,median_pieces,foreign_price_n
+all,early,False,650,386,96.0,160
+all,early,True,716,481,167.0,585
+all,late,False,1286,935,36.0,102
+all,late,True,1671,1299,394.0,1619
+normal,early,False,282,273,69.0,29
+normal,early,True,465,465,188.0,430
+normal,late,False,355,347,52.0,3
+normal,late,True,1266,1266,388.5,1266
+excl_gear,early,False,411,386,96.0,31
+excl_gear,early,True,481,481,167.0,439
+excl_gear,late,False,1081,935,36.0,6
+excl_gear,late,True,1332,1299,394.0,1320

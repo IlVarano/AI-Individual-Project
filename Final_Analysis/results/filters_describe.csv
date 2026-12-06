@@ -1,0 +1,309 @@
+reason,before,after,kind
+Normal population,15131,8768,filter
+Exclude Gear only,15131,12067,filter
+Early 2006-2008,15131,1366,filter
+Late 2023-2025,15131,2957,filter
+all 2006 pieces for priced products,470,97,filter
+all 2007 pieces for priced products,451,176,filter
+all 2008 pieces for priced products,445,208,filter
+all 2009 pieces for priced products,490,224,filter
+all 2010 pieces for priced products,534,255,filter
+all 2011 pieces for priced products,598,304,filter
+all 2012 pieces for priced products,706,277,filter
+all 2013 pieces for priced products,711,312,filter
+all 2014 pieces for priced products,767,337,filter
+all 2015 pieces for priced products,823,382,filter
+all 2016 pieces for priced products,848,382,filter
+all 2017 pieces for priced products,862,371,filter
+all 2018 pieces for priced products,832,385,filter
+all 2019 pieces for priced products,851,347,filter
+all 2020 pieces for priced products,860,384,filter
+all 2021 pieces for priced products,953,412,filter
+all 2022 pieces for priced products,973,388,filter
+all 2023 pieces for priced products,934,402,filter
+all 2024 pieces for priced products,944,431,filter
+all 2025 pieces for priced products,1079,466,filter
+all valid real_price,15131,8578,filter
+Early 2006-2008,8578,716,filter
+Late 2023-2025,8578,1671,filter
+Early 2006-2006,8578,139,filter
+Late 2025-2025,8578,631,filter
+all real_price early rolling 2006,8578,716,filter
+all real_price late rolling 2023,8578,1561,filter
+all real_price late rolling 2024,8578,1594,filter
+all real_price late rolling 2025,8578,1671,filter
+all real_price early rolling 2007,8578,895,filter
+all real_price late rolling 2023,8578,1561,filter
+all real_price late rolling 2024,8578,1594,filter
+all real_price late rolling 2025,8578,1671,filter
+all real_price early rolling 2008,8578,938,filter
+all real_price late rolling 2023,8578,1561,filter
+all real_price late rolling 2024,8578,1594,filter
+all real_price late rolling 2025,8578,1671,filter
+all real_price early rolling 2009,8578,1065,filter
+all real_price late rolling 2023,8578,1561,filter
+all real_price late rolling 2024,8578,1594,filter
+all real_price late rolling 2025,8578,1671,filter
+all real_price early rolling 2010,8578,1125,filter
+all real_price late rolling 2023,8578,1561,filter
+all real_price late rolling 2024,8578,1594,filter
+all real_price late rolling 2025,8578,1671,filter
+all real_price central 98% within year,8578,8465,filter
+Early 2006-2008,8465,704,filter
+Late 2023-2025,8465,1646,filter
+Early 2006-2006,8465,137,filter
+Late 2025-2025,8465,621,filter
+all real_price minimum 50 pieces,8578,5553,filter
+Early 2006-2008,5553,365,filter
+Late 2023-2025,5553,1242,filter
+Early 2006-2006,5553,63,filter
+Late 2025-2025,5553,447,filter
+all real_price minimum 10 pieces,8578,6294,filter
+Early 2006-2008,6294,447,filter
+Late 2023-2025,6294,1293,filter
+Early 2006-2006,6294,82,filter
+Late 2025-2025,6294,464,filter
+all valid real_ppp,15131,6540,filter
+Early 2006-2008,6540,481,filter
+Late 2023-2025,6540,1299,filter
+Early 2006-2006,6540,97,filter
+Late 2025-2025,6540,466,filter
+all real_ppp early rolling 2006,6540,481,filter
+all real_ppp late rolling 2023,6540,1202,filter
+all real_ppp late rolling 2024,6540,1221,filter
+all real_ppp late rolling 2025,6540,1299,filter
+all real_ppp early rolling 2007,6540,608,filter
+all real_ppp late rolling 2023,6540,1202,filter
+all real_ppp late rolling 2024,6540,1221,filter
+all real_ppp late rolling 2025,6540,1299,filter
+all real_ppp early rolling 2008,6540,687,filter
+all real_ppp late rolling 2023,6540,1202,filter
+all real_ppp late rolling 2024,6540,1221,filter
+all real_ppp late rolling 2025,6540,1299,filter
+all real_ppp early rolling 2009,6540,783,filter
+all real_ppp late rolling 2023,6540,1202,filter
+all real_ppp late rolling 2024,6540,1221,filter
+all real_ppp late rolling 2025,6540,1299,filter
+all real_ppp early rolling 2010,6540,836,filter
+all real_ppp late rolling 2023,6540,1202,filter
+all real_ppp late rolling 2024,6540,1221,filter
+all real_ppp late rolling 2025,6540,1299,filter
+all real_ppp central 98% within year,6540,6403,filter
+Early 2006-2008,6403,472,filter
+Late 2023-2025,6403,1269,filter
+Early 2006-2006,6403,96,filter
+Late 2025-2025,6403,456,filter
+all real_ppp minimum 50 pieces,6540,5553,filter
+Early 2006-2008,5553,365,filter
+Late 2023-2025,5553,1242,filter
+Early 2006-2006,5553,63,filter
+Late 2025-2025,5553,447,filter
+all real_ppp minimum 10 pieces,6540,6294,filter
+Early 2006-2008,6294,447,filter
+Late 2023-2025,6294,1293,filter
+Early 2006-2006,6294,82,filter
+Late 2025-2025,6294,464,filter
+Early 2006-2008,8768,747,filter
+Late 2023-2025,8768,1621,filter
+normal 2006 pieces for priced products,257,92,filter
+normal 2007 pieces for priced products,232,168,filter
+normal 2008 pieces for priced products,258,205,filter
+normal 2009 pieces for priced products,270,216,filter
+normal 2010 pieces for priced products,334,250,filter
+normal 2011 pieces for priced products,354,287,filter
+normal 2012 pieces for priced products,419,268,filter
+normal 2013 pieces for priced products,438,294,filter
+normal 2014 pieces for priced products,469,321,filter
+normal 2015 pieces for priced products,500,369,filter
+normal 2016 pieces for priced products,531,373,filter
+normal 2017 pieces for priced products,514,363,filter
+normal 2018 pieces for priced products,521,369,filter
+normal 2019 pieces for priced products,482,338,filter
+normal 2020 pieces for priced products,514,377,filter
+normal 2021 pieces for priced products,552,408,filter
+normal 2022 pieces for priced products,502,387,filter
+normal 2023 pieces for priced products,522,401,filter
+normal 2024 pieces for priced products,530,420,filter
+normal 2025 pieces for priced products,569,445,filter
+normal valid real_price,8768,6351,filter
+Early 2006-2008,6351,465,filter
+Late 2023-2025,6351,1266,filter
+Early 2006-2006,6351,92,filter
+Late 2025-2025,6351,445,filter
+normal real_price early rolling 2006,6351,465,filter
+normal real_price late rolling 2023,6351,1196,filter
+normal real_price late rolling 2024,6351,1208,filter
+normal real_price late rolling 2025,6351,1266,filter
+normal real_price early rolling 2007,6351,589,filter
+normal real_price late rolling 2023,6351,1196,filter
+normal real_price late rolling 2024,6351,1208,filter
+normal real_price late rolling 2025,6351,1266,filter
+normal real_price early rolling 2008,6351,671,filter
+normal real_price late rolling 2023,6351,1196,filter
+normal real_price late rolling 2024,6351,1208,filter
+normal real_price late rolling 2025,6351,1266,filter
+normal real_price early rolling 2009,6351,753,filter
+normal real_price late rolling 2023,6351,1196,filter
+normal real_price late rolling 2024,6351,1208,filter
+normal real_price late rolling 2025,6351,1266,filter
+normal real_price early rolling 2010,6351,805,filter
+normal real_price late rolling 2023,6351,1196,filter
+normal real_price late rolling 2024,6351,1208,filter
+normal real_price late rolling 2025,6351,1266,filter
+normal real_price central 98% within year,6351,6261,filter
+Early 2006-2008,6261,456,filter
+Late 2023-2025,6261,1250,filter
+Early 2006-2006,6261,91,filter
+Late 2025-2025,6261,440,filter
+normal real_price minimum 50 pieces,6351,5481,filter
+Early 2006-2008,5481,360,filter
+Late 2023-2025,5481,1214,filter
+Early 2006-2006,5481,60,filter
+Late 2025-2025,5481,429,filter
+normal real_price minimum 10 pieces,6351,6131,filter
+Early 2006-2008,6131,438,filter
+Late 2023-2025,6131,1261,filter
+Early 2006-2006,6131,78,filter
+Late 2025-2025,6131,443,filter
+normal valid real_ppp,8768,6351,filter
+Early 2006-2008,6351,465,filter
+Late 2023-2025,6351,1266,filter
+Early 2006-2006,6351,92,filter
+Late 2025-2025,6351,445,filter
+normal real_ppp early rolling 2006,6351,465,filter
+normal real_ppp late rolling 2023,6351,1196,filter
+normal real_ppp late rolling 2024,6351,1208,filter
+normal real_ppp late rolling 2025,6351,1266,filter
+normal real_ppp early rolling 2007,6351,589,filter
+normal real_ppp late rolling 2023,6351,1196,filter
+normal real_ppp late rolling 2024,6351,1208,filter
+normal real_ppp late rolling 2025,6351,1266,filter
+normal real_ppp early rolling 2008,6351,671,filter
+normal real_ppp late rolling 2023,6351,1196,filter
+normal real_ppp late rolling 2024,6351,1208,filter
+normal real_ppp late rolling 2025,6351,1266,filter
+normal real_ppp early rolling 2009,6351,753,filter
+normal real_ppp late rolling 2023,6351,1196,filter
+normal real_ppp late rolling 2024,6351,1208,filter
+normal real_ppp late rolling 2025,6351,1266,filter
+normal real_ppp early rolling 2010,6351,805,filter
+normal real_ppp late rolling 2023,6351,1196,filter
+normal real_ppp late rolling 2024,6351,1208,filter
+normal real_ppp late rolling 2025,6351,1266,filter
+normal real_ppp central 98% within year,6351,6213,filter
+Early 2006-2008,6213,453,filter
+Late 2023-2025,6213,1238,filter
+Early 2006-2006,6213,90,filter
+Late 2025-2025,6213,435,filter
+normal real_ppp minimum 50 pieces,6351,5481,filter
+Early 2006-2008,5481,360,filter
+Late 2023-2025,5481,1214,filter
+Early 2006-2006,5481,60,filter
+Late 2025-2025,5481,429,filter
+normal real_ppp minimum 10 pieces,6351,6131,filter
+Early 2006-2008,6131,438,filter
+Late 2023-2025,6131,1261,filter
+Early 2006-2006,6131,78,filter
+Late 2025-2025,6131,443,filter
+Early 2006-2008,12067,892,filter
+Late 2023-2025,12067,2413,filter
+excl_gear 2006 pieces for priced products,310,97,filter
+excl_gear 2007 pieces for priced products,268,176,filter
+excl_gear 2008 pieces for priced products,314,208,filter
+excl_gear 2009 pieces for priced products,366,224,filter
+excl_gear 2010 pieces for priced products,423,255,filter
+excl_gear 2011 pieces for priced products,463,304,filter
+excl_gear 2012 pieces for priced products,557,277,filter
+excl_gear 2013 pieces for priced products,580,312,filter
+excl_gear 2014 pieces for priced products,615,337,filter
+excl_gear 2015 pieces for priced products,699,382,filter
+excl_gear 2016 pieces for priced products,731,382,filter
+excl_gear 2017 pieces for priced products,709,371,filter
+excl_gear 2018 pieces for priced products,729,385,filter
+excl_gear 2019 pieces for priced products,699,347,filter
+excl_gear 2020 pieces for priced products,716,384,filter
+excl_gear 2021 pieces for priced products,770,412,filter
+excl_gear 2022 pieces for priced products,705,388,filter
+excl_gear 2023 pieces for priced products,772,402,filter
+excl_gear 2024 pieces for priced products,774,431,filter
+excl_gear 2025 pieces for priced products,867,466,filter
+excl_gear valid real_price,12067,6605,filter
+Early 2006-2008,6605,481,filter
+Late 2023-2025,6605,1332,filter
+Early 2006-2006,6605,97,filter
+Late 2025-2025,6605,475,filter
+excl_gear real_price early rolling 2006,6605,481,filter
+excl_gear real_price late rolling 2023,6605,1225,filter
+excl_gear real_price late rolling 2024,6605,1251,filter
+excl_gear real_price late rolling 2025,6605,1332,filter
+excl_gear real_price early rolling 2007,6605,608,filter
+excl_gear real_price late rolling 2023,6605,1225,filter
+excl_gear real_price late rolling 2024,6605,1251,filter
+excl_gear real_price late rolling 2025,6605,1332,filter
+excl_gear real_price early rolling 2008,6605,690,filter
+excl_gear real_price late rolling 2023,6605,1225,filter
+excl_gear real_price late rolling 2024,6605,1251,filter
+excl_gear real_price late rolling 2025,6605,1332,filter
+excl_gear real_price early rolling 2009,6605,790,filter
+excl_gear real_price late rolling 2023,6605,1225,filter
+excl_gear real_price late rolling 2024,6605,1251,filter
+excl_gear real_price late rolling 2025,6605,1332,filter
+excl_gear real_price early rolling 2010,6605,843,filter
+excl_gear real_price late rolling 2023,6605,1225,filter
+excl_gear real_price late rolling 2024,6605,1251,filter
+excl_gear real_price late rolling 2025,6605,1332,filter
+excl_gear real_price central 98% within year,6605,6504,filter
+Early 2006-2008,6504,472,filter
+Late 2023-2025,6504,1308,filter
+Early 2006-2006,6504,96,filter
+Late 2025-2025,6504,465,filter
+excl_gear real_price minimum 50 pieces,6605,5553,filter
+Early 2006-2008,5553,365,filter
+Late 2023-2025,5553,1242,filter
+Early 2006-2006,5553,63,filter
+Late 2025-2025,5553,447,filter
+excl_gear real_price minimum 10 pieces,6605,6294,filter
+Early 2006-2008,6294,447,filter
+Late 2023-2025,6294,1293,filter
+Early 2006-2006,6294,82,filter
+Late 2025-2025,6294,464,filter
+excl_gear valid real_ppp,12067,6540,filter
+Early 2006-2008,6540,481,filter
+Late 2023-2025,6540,1299,filter
+Early 2006-2006,6540,97,filter
+Late 2025-2025,6540,466,filter
+excl_gear real_ppp early rolling 2006,6540,481,filter
+excl_gear real_ppp late rolling 2023,6540,1202,filter
+excl_gear real_ppp late rolling 2024,6540,1221,filter
+excl_gear real_ppp late rolling 2025,6540,1299,filter
+excl_gear real_ppp early rolling 2007,6540,608,filter
+excl_gear real_ppp late rolling 2023,6540,1202,filter
+excl_gear real_ppp late rolling 2024,6540,1221,filter
+excl_gear real_ppp late rolling 2025,6540,1299,filter
+excl_gear real_ppp early rolling 2008,6540,687,filter
+excl_gear real_ppp late rolling 2023,6540,1202,filter
+excl_gear real_ppp late rolling 2024,6540,1221,filter
+excl_gear real_ppp late rolling 2025,6540,1299,filter
+excl_gear real_ppp early rolling 2009,6540,783,filter
+excl_gear real_ppp late rolling 2023,6540,1202,filter
+excl_gear real_ppp late rolling 2024,6540,1221,filter
+excl_gear real_ppp late rolling 2025,6540,1299,filter
+excl_gear real_ppp early rolling 2010,6540,836,filter
+excl_gear real_ppp late rolling 2023,6540,1202,filter
+excl_gear real_ppp late rolling 2024,6540,1221,filter
+excl_gear real_ppp late rolling 2025,6540,1299,filter
+excl_gear real_ppp central 98% within year,6540,6403,filter
+Early 2006-2008,6403,472,filter
+Late 2023-2025,6403,1269,filter
+Early 2006-2006,6403,96,filter
+Late 2025-2025,6403,456,filter
+excl_gear real_ppp minimum 50 pieces,6540,5553,filter
+Early 2006-2008,5553,365,filter
+Late 2023-2025,5553,1242,filter
+Early 2006-2006,5553,63,filter
+Late 2025-2025,5553,447,filter
+excl_gear real_ppp minimum 10 pieces,6540,6294,filter
+Early 2006-2008,6294,447,filter
+Late 2023-2025,6294,1293,filter
+Early 2006-2006,6294,82,filter
+Late 2025-2025,6294,464,filter

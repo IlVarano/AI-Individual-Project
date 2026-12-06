@@ -1,0 +1,62 @@
+[
+  [
+    "Did US LEGO launch prices rise?",
+    [
+      "2006–2025  /  Listed US retail prices in 2025 dollars",
+      "8,578 listings have a US price. Among them, 6,540 have positive piece counts.",
+      "Compare all eligible catalogue listings with Brickset’s Normal building sets. Each listed product receives equal weight."
+    ],
+    "annual.csv · 02_describe.py",
+    null
+  ],
+  [
+    "How the comparison works",
+    [
+      "Convert each positive US list price to final-year dollars using the ratio of annual CPI-U indices.",
+      "For price per piece, divide each eligible listing’s adjusted price by its recorded pieces. Then take the median across listings.",
+      "Compare 2006–08 with 2023–25. Single years test endpoint sensitivity. Resampling intervals describe uncertainty among documented listings."
+    ],
+    "cpi.csv · 01_clean.py   |   headline_comparisons.csv · 02_describe.py",
+    null
+  ],
+  [
+    "The median listing cost more in the later window",
+    [
+      "2006–08 to 2023–25: all priced listings +33.8%; Normal sets +19.0%.",
+      "2006 to 2025 alone: +25.3% and +4.4%. Both single-year intervals include zero.",
+      "Pooled n, early / late: all 716 / 1,671; Normal 465 / 1,266."
+    ],
+    "annual.csv and headline_comparisons.csv · 02_describe.py",
+    "real_price_median"
+  ],
+  [
+    "Median cost per recorded piece fell",
+    [
+      "All eligible: 16.83¢ to 10.80¢ (-35.8%) across pooled windows.",
+      "Normal sets: 16.80¢ to 10.86¢ (-35.3%). Both single-year comparisons also declined.",
+      "Pooled n, early / late: all 481 / 1,299; Normal 465 / 1,266."
+    ],
+    "annual.csv and headline_comparisons.csv · 02_describe.py",
+    "real_ppp_median"
+  ],
+  [
+    "Larger sets change the price comparison",
+    [
+      "Median pieces rose from 167 to 394 among priced listings with pieces (481 early / 1,299 late).",
+      "At a fixed recorded piece count and within theme, the estimated real price in the late window was 20.5% lower (theme-clustered 95% interval -27.1% to -13.3%, n = 6,540).",
+      "Among continuing Normal themes, the median was $45.71 early and $49.99 late. At early theme shares the late median was $42.25 (210 early / 433 late)."
+    ],
+    "set_size.csv and fixed_theme_mix.csv · 04_composition.py   |   models.csv · 03_models.py",
+    null
+  ],
+  [
+    "What the catalogue can tell us",
+    [
+      "Price coverage rose from 29.6% to 58.5%. Some products lack documented US prices, particularly small sets.",
+      "Later priced listings had a higher pooled median price and a lower median cost per recorded piece. Neither sales volumes nor prices actually paid are observed.",
+      "Checks reconcile raw fingerprints, release-year CPI matches, eligibility, price arithmetic and displayed results. The product comparisons are observational."
+    ],
+    "annual.csv · 02_describe.py   |   missing_price_profile.csv · 04_composition.py   |   verification.md · 06_checks.py",
+    null
+  ]
+]

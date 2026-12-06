@@ -1,0 +1,1955 @@
+table,key,field,expected,actual,abs_diff,kind,result
+sample_flow,release year 2006-2025,rows_after,15131.0,15131.0,0.0,count,PASS
+sample_flow,CPI merge by release year,rows_after,15131.0,15131.0,0.0,count,PASS
+sample_flow,positive US price (plan price sample),rows_after,8578.0,8578.0,0.0,count,PASS
+sample_flow,and positive pieces (plan PPP sample),rows_after,6540.0,6540.0,0.0,count,PASS
+sample_flow,"Normal category, price sample",rows_after,6351.0,6351.0,0.0,count,PASS
+sample_flow,"Normal, price and pieces",rows_after,6351.0,6351.0,0.0,count,PASS
+sample_flow,"excluding Gear, price sample",rows_after,6605.0,6605.0,0.0,count,PASS
+sample_flow,"excluding Gear, price and pieces",rows_after,6540.0,6540.0,0.0,count,PASS
+released_flag,True,n,15078.0,15078.0,0.0,count,PASS
+released_flag,True,n_with_positive_price,8578.0,8578.0,0.0,count,PASS
+released_flag,False,n,53.0,53.0,0.0,count,PASS
+released_flag,False,n_with_positive_price,0.0,0.0,0.0,count,PASS
+cpi,2006,cpi,201.592,201.592,0.0,value,PASS
+cpi,2007,cpi,207.342,207.342,0.0,value,PASS
+cpi,2008,cpi,215.303,215.303,0.0,value,PASS
+cpi,2009,cpi,214.537,214.537,0.0,value,PASS
+cpi,2010,cpi,218.056,218.056,0.0,value,PASS
+cpi,2011,cpi,224.939,224.939,0.0,value,PASS
+cpi,2012,cpi,229.594,229.594,0.0,value,PASS
+cpi,2013,cpi,232.957,232.957,0.0,value,PASS
+cpi,2014,cpi,236.736,236.736,0.0,value,PASS
+cpi,2015,cpi,237.017,237.017,0.0,value,PASS
+cpi,2016,cpi,240.007,240.007,0.0,value,PASS
+cpi,2017,cpi,245.12,245.12,0.0,value,PASS
+cpi,2018,cpi,251.107,251.107,0.0,value,PASS
+cpi,2019,cpi,255.657,255.657,0.0,value,PASS
+cpi,2020,cpi,258.811,258.811,0.0,value,PASS
+cpi,2021,cpi,270.97,270.97,0.0,value,PASS
+cpi,2022,cpi,292.655,292.655,0.0,value,PASS
+cpi,2023,cpi,304.702,304.702,0.0,value,PASS
+cpi,2024,cpi,313.689,313.689,0.0,value,PASS
+cpi,2025,cpi,321.943,321.943,0.0,value,PASS
+annual,all 2006,records_in_scope,470.0,470.0,0.0,count,PASS
+annual,all 2006,n_price,139.0,139.0,0.0,count,PASS
+annual,all 2006,n_ppp,97.0,97.0,0.0,count,PASS
+annual,all 2006,price_coverage_pct,29.574468085106382,29.574468085106382,0.0,value,PASS
+annual,all 2006,median_real_price,31.92408711655224,31.92408711655224,0.0,value,PASS
+annual,all 2006,median_real_ppp,0.188962921906907,0.188962921906907,0.0,value,PASS
+annual,all 2006,median_pieces,118.0,118.0,0.0,value,PASS
+annual,all 2007,records_in_scope,451.0,451.0,0.0,count,PASS
+annual,all 2007,n_price,298.0,298.0,0.0,count,PASS
+annual,all 2007,n_ppp,176.0,176.0,0.0,count,PASS
+annual,all 2007,price_coverage_pct,66.07538802660754,66.07538802660754,0.0,value,PASS
+annual,all 2007,median_real_price,26.38062510248767,26.38062510248767,0.0,value,PASS
+annual,all 2007,median_real_ppp,0.16422090311742987,0.16422090311742987,0.0,value,PASS
+annual,all 2007,median_pieces,190.0,190.0,0.0,value,PASS
+annual,all 2008,records_in_scope,445.0,445.0,0.0,count,PASS
+annual,all 2008,n_price,279.0,279.0,0.0,count,PASS
+annual,all 2008,n_ppp,208.0,208.0,0.0,count,PASS
+annual,all 2008,price_coverage_pct,62.69662921348315,62.69662921348315,0.0,value,PASS
+annual,all 2008,median_real_price,29.891086375944596,29.891086375944596,0.0,value,PASS
+annual,all 2008,median_real_ppp,0.16814875696440823,0.16814875696440823,0.0,value,PASS
+annual,all 2008,median_pieces,175.5,175.5,0.0,value,PASS
+annual,all 2009,records_in_scope,490.0,490.0,0.0,count,PASS
+annual,all 2009,n_price,318.0,318.0,0.0,count,PASS
+annual,all 2009,n_ppp,224.0,224.0,0.0,count,PASS
+annual,all 2009,price_coverage_pct,64.89795918367346,64.89795918367346,0.0,value,PASS
+annual,all 2009,median_real_price,29.99781189258729,29.99781189258729,0.0,value,PASS
+annual,all 2009,median_real_ppp,0.1904053055348343,0.1904053055348343,0.0,value,PASS
+annual,all 2009,median_pieces,157.5,157.5,0.0,value,PASS
+annual,all 2010,records_in_scope,534.0,534.0,0.0,count,PASS
+annual,all 2010,n_price,341.0,341.0,0.0,count,PASS
+annual,all 2010,n_ppp,255.0,255.0,0.0,count,PASS
+annual,all 2010,price_coverage_pct,63.857677902621724,63.857677902621724,0.0,value,PASS
+annual,all 2010,median_real_price,22.131588078291813,22.131588078291813,0.0,value,PASS
+annual,all 2010,median_real_ppp,0.21083327402135227,0.21083327402135227,0.0,value,PASS
+annual,all 2010,median_pieces,92.0,92.0,0.0,value,PASS
+annual,all 2011,records_in_scope,598.0,598.0,0.0,count,PASS
+annual,all 2011,n_price,406.0,406.0,0.0,count,PASS
+annual,all 2011,n_ppp,304.0,304.0,0.0,count,PASS
+annual,all 2011,price_coverage_pct,67.89297658862876,67.89297658862876,0.0,value,PASS
+annual,all 2011,median_real_price,21.454374608227116,21.454374608227116,0.0,value,PASS
+annual,all 2011,median_real_ppp,0.22066726503726586,0.22066726503726586,0.0,value,PASS
+annual,all 2011,median_pieces,74.0,74.0,0.0,value,PASS
+annual,all 2012,records_in_scope,706.0,706.0,0.0,count,PASS
+annual,all 2012,n_price,378.0,378.0,0.0,count,PASS
+annual,all 2012,n_ppp,277.0,277.0,0.0,count,PASS
+annual,all 2012,price_coverage_pct,53.54107648725213,53.54107648725213,0.0,value,PASS
+annual,all 2012,median_real_price,28.03052592837792,28.03052592837792,0.0,value,PASS
+annual,all 2012,median_real_ppp,0.17836475377123834,0.17836475377123834,0.0,value,PASS
+annual,all 2012,median_pieces,146.0,146.0,0.0,value,PASS
+annual,all 2013,records_in_scope,711.0,711.0,0.0,count,PASS
+annual,all 2013,n_price,416.0,416.0,0.0,count,PASS
+annual,all 2013,n_ppp,312.0,312.0,0.0,count,PASS
+annual,all 2013,price_coverage_pct,58.50914205344585,58.50914205344585,0.0,value,PASS
+annual,all 2013,median_real_price,27.625873315676284,27.625873315676284,0.0,value,PASS
+annual,all 2013,median_real_ppp,0.18090336772001814,0.18090336772001814,0.0,value,PASS
+annual,all 2013,median_pieces,147.0,147.0,0.0,value,PASS
+annual,all 2014,records_in_scope,767.0,767.0,0.0,count,PASS
+annual,all 2014,n_price,448.0,448.0,0.0,count,PASS
+annual,all 2014,n_ppp,337.0,337.0,0.0,count,PASS
+annual,all 2014,price_coverage_pct,58.40938722294654,58.40938722294654,0.0,value,PASS
+annual,all 2014,median_real_price,27.18488345667748,27.18488345667748,0.0,value,PASS
+annual,all 2014,median_real_ppp,0.1473391489191079,0.1473391489191079,0.0,value,PASS
+annual,all 2014,median_pieces,184.0,184.0,0.0,value,PASS
+annual,all 2015,records_in_scope,823.0,823.0,0.0,count,PASS
+annual,all 2015,n_price,465.0,465.0,0.0,count,PASS
+annual,all 2015,n_ppp,382.0,382.0,0.0,count,PASS
+annual,all 2015,price_coverage_pct,56.50060753341434,56.50060753341434,0.0,value,PASS
+annual,all 2015,median_real_price,27.152653902462692,27.152653902462692,0.0,value,PASS
+annual,all 2015,median_real_ppp,0.15411771225149676,0.15411771225149676,0.0,value,PASS
+annual,all 2015,median_pieces,167.5,167.5,0.0,value,PASS
+annual,all 2016,records_in_scope,848.0,848.0,0.0,count,PASS
+annual,all 2016,n_price,465.0,465.0,0.0,count,PASS
+annual,all 2016,n_ppp,382.0,382.0,0.0,count,PASS
+annual,all 2016,price_coverage_pct,54.83490566037736,54.83490566037735,7.105427357601002e-15,value,PASS
+annual,all 2016,median_real_price,26.814386955380467,26.814386955380467,0.0,value,PASS
+annual,all 2016,median_real_ppp,0.14885609688239368,0.14885609688239368,0.0,value,PASS
+annual,all 2016,median_pieces,172.0,172.0,0.0,value,PASS
+annual,all 2017,records_in_scope,862.0,862.0,0.0,count,PASS
+annual,all 2017,n_price,493.0,493.0,0.0,count,PASS
+annual,all 2017,n_ppp,371.0,371.0,0.0,count,PASS
+annual,all 2017,price_coverage_pct,57.19257540603248,57.19257540603249,7.105427357601002e-15,value,PASS
+annual,all 2017,median_real_price,32.82210986455613,32.82210986455613,0.0,value,PASS
+annual,all 2017,median_real_ppp,0.14316739075236998,0.14316739075236998,0.0,value,PASS
+annual,all 2017,median_pieces,204.0,204.0,0.0,value,PASS
+annual,all 2018,records_in_scope,832.0,832.0,0.0,count,PASS
+annual,all 2018,n_price,464.0,464.0,0.0,count,PASS
+annual,all 2018,n_ppp,385.0,385.0,0.0,count,PASS
+annual,all 2018,price_coverage_pct,55.76923076923077,55.769230769230774,7.105427357601002e-15,value,PASS
+annual,all 2018,median_real_price,25.62907672824732,25.62907672824732,0.0,value,PASS
+annual,all 2018,median_real_ppp,0.14029380268058128,0.14029380268058128,0.0,value,PASS
+annual,all 2018,median_pieces,199.0,199.0,0.0,value,PASS
+annual,all 2019,records_in_scope,851.0,851.0,0.0,count,PASS
+annual,all 2019,n_price,449.0,449.0,0.0,count,PASS
+annual,all 2019,n_ppp,347.0,347.0,0.0,count,PASS
+annual,all 2019,price_coverage_pct,52.7614571092832,52.76145710928319,7.105427357601002e-15,value,PASS
+annual,all 2019,median_real_price,25.172948794674113,25.172948794674113,0.0,value,PASS
+annual,all 2019,median_real_ppp,0.14222004968742435,0.14222004968742435,0.0,value,PASS
+annual,all 2019,median_pieces,227.0,227.0,0.0,value,PASS
+annual,all 2020,records_in_scope,860.0,860.0,0.0,count,PASS
+annual,all 2020,n_price,477.0,477.0,0.0,count,PASS
+annual,all 2020,n_ppp,384.0,384.0,0.0,count,PASS
+annual,all 2020,price_coverage_pct,55.46511627906977,55.46511627906977,0.0,value,PASS
+annual,all 2020,median_real_price,37.30548767247142,37.30548767247142,0.0,value,PASS
+annual,all 2020,median_real_ppp,0.14460455633438057,0.14460455633438057,0.0,value,PASS
+annual,all 2020,median_pieces,232.5,232.5,0.0,value,PASS
+annual,all 2021,records_in_scope,953.0,953.0,0.0,count,PASS
+annual,all 2021,n_price,517.0,517.0,0.0,count,PASS
+annual,all 2021,n_ppp,412.0,412.0,0.0,count,PASS
+annual,all 2021,price_coverage_pct,54.249737670514165,54.249737670514165,0.0,value,PASS
+annual,all 2021,median_real_price,35.631511126692985,35.631511126692985,0.0,value,PASS
+annual,all 2021,median_real_ppp,0.12733274471407668,0.12733274471407668,0.0,value,PASS
+annual,all 2021,median_pieces,273.5,273.5,0.0,value,PASS
+annual,all 2022,records_in_scope,973.0,973.0,0.0,count,PASS
+annual,all 2022,n_price,554.0,554.0,0.0,count,PASS
+annual,all 2022,n_ppp,388.0,388.0,0.0,count,PASS
+annual,all 2022,price_coverage_pct,56.93730729701953,56.93730729701952,7.105427357601002e-15,value,PASS
+annual,all 2022,median_real_price,32.99130570125233,32.99130570125233,0.0,value,PASS
+annual,all 2022,median_real_ppp,0.12040664982662694,0.12040664982662694,0.0,value,PASS
+annual,all 2022,median_pieces,331.0,331.0,0.0,value,PASS
+annual,all 2023,records_in_scope,934.0,934.0,0.0,count,PASS
+annual,all 2023,n_price,490.0,490.0,0.0,count,PASS
+annual,all 2023,n_ppp,402.0,402.0,0.0,count,PASS
+annual,all 2023,price_coverage_pct,52.46252676659529,52.46252676659529,0.0,value,PASS
+annual,all 2023,median_real_price,36.96984453662923,36.96984453662923,0.0,value,PASS
+annual,all 2023,median_real_ppp,0.11546833348390442,0.11546833348390442,0.0,value,PASS
+annual,all 2023,median_pieces,349.0,349.0,0.0,value,PASS
+annual,all 2024,records_in_scope,944.0,944.0,0.0,count,PASS
+annual,all 2024,n_price,550.0,550.0,0.0,count,PASS
+annual,all 2024,n_ppp,431.0,431.0,0.0,count,PASS
+annual,all 2024,price_coverage_pct,58.26271186440678,58.26271186440678,0.0,value,PASS
+annual,all 2024,median_real_price,38.98961892192585,38.98961892192585,0.0,value,PASS
+annual,all 2024,median_real_ppp,0.1040780988058501,0.1040780988058501,0.0,value,PASS
+annual,all 2024,median_pieces,409.0,409.0,0.0,value,PASS
+annual,all 2025,records_in_scope,1079.0,1079.0,0.0,count,PASS
+annual,all 2025,n_price,631.0,631.0,0.0,count,PASS
+annual,all 2025,n_ppp,466.0,466.0,0.0,count,PASS
+annual,all 2025,price_coverage_pct,58.480074142724746,58.480074142724746,0.0,value,PASS
+annual,all 2025,median_real_price,39.99,39.99,0.0,value,PASS
+annual,all 2025,median_real_ppp,0.10599507750314202,0.10599507750314202,0.0,value,PASS
+annual,all 2025,median_pieces,428.5,428.5,0.0,value,PASS
+annual,normal 2006,records_in_scope,257.0,257.0,0.0,count,PASS
+annual,normal 2006,n_price,92.0,92.0,0.0,count,PASS
+annual,normal 2006,n_ppp,92.0,92.0,0.0,count,PASS
+annual,normal 2006,price_coverage_pct,35.797665369649806,35.797665369649806,0.0,value,PASS
+annual,normal 2006,median_real_price,47.89411568911464,47.89411568911464,0.0,value,PASS
+annual,normal 2006,median_real_ppp,0.19897645157418575,0.19897645157418575,0.0,value,PASS
+annual,normal 2006,median_pieces,148.5,148.5,0.0,value,PASS
+annual,normal 2007,records_in_scope,232.0,232.0,0.0,count,PASS
+annual,normal 2007,n_price,168.0,168.0,0.0,count,PASS
+annual,normal 2007,n_ppp,168.0,168.0,0.0,count,PASS
+annual,normal 2007,price_coverage_pct,72.41379310344827,72.41379310344827,0.0,value,PASS
+annual,normal 2007,median_real_price,38.80234380877969,38.80234380877969,0.0,value,PASS
+annual,normal 2007,median_real_ppp,0.1626378188463518,0.1626378188463518,0.0,value,PASS
+annual,normal 2007,median_pieces,200.5,200.5,0.0,value,PASS
+annual,normal 2008,records_in_scope,258.0,258.0,0.0,count,PASS
+annual,normal 2008,n_price,205.0,205.0,0.0,count,PASS
+annual,normal 2008,n_ppp,205.0,205.0,0.0,count,PASS
+annual,normal 2008,price_coverage_pct,79.45736434108527,79.45736434108527,0.0,value,PASS
+annual,normal 2008,median_real_price,29.891086375944596,29.891086375944596,0.0,value,PASS
+annual,normal 2008,median_real_ppp,0.16795545345979704,0.16795545345979704,0.0,value,PASS
+annual,normal 2008,median_pieces,193.0,193.0,0.0,value,PASS
+annual,normal 2009,records_in_scope,270.0,270.0,0.0,count,PASS
+annual,normal 2009,n_price,216.0,216.0,0.0,count,PASS
+annual,normal 2009,n_ppp,216.0,216.0,0.0,count,PASS
+annual,normal 2009,price_coverage_pct,80.0,80.0,0.0,value,PASS
+annual,normal 2009,median_real_price,37.501016468021824,37.501016468021824,0.0,value,PASS
+annual,normal 2009,median_real_ppp,0.18741417813082983,0.18741417813082983,0.0,value,PASS
+annual,normal 2009,median_pieces,165.5,165.5,0.0,value,PASS
+annual,normal 2010,records_in_scope,334.0,334.0,0.0,count,PASS
+annual,normal 2010,n_price,250.0,250.0,0.0,count,PASS
+annual,normal 2010,n_ppp,250.0,250.0,0.0,count,PASS
+annual,normal 2010,price_coverage_pct,74.8502994011976,74.8502994011976,0.0,value,PASS
+annual,normal 2010,median_real_price,29.51370551601423,29.51370551601423,0.0,value,PASS
+annual,normal 2010,median_real_ppp,0.20922377058948843,0.20922377058948843,0.0,value,PASS
+annual,normal 2010,median_pieces,102.0,102.0,0.0,value,PASS
+annual,normal 2011,records_in_scope,354.0,354.0,0.0,count,PASS
+annual,normal 2011,n_price,287.0,287.0,0.0,count,PASS
+annual,normal 2011,n_ppp,287.0,287.0,0.0,count,PASS
+annual,normal 2011,price_coverage_pct,81.07344632768361,81.07344632768361,0.0,value,PASS
+annual,normal 2011,median_real_price,21.454374608227116,21.454374608227116,0.0,value,PASS
+annual,normal 2011,median_real_ppp,0.21517112676195221,0.21517112676195221,0.0,value,PASS
+annual,normal 2011,median_pieces,94.0,94.0,0.0,value,PASS
+annual,normal 2012,records_in_scope,419.0,419.0,0.0,count,PASS
+annual,normal 2012,n_price,268.0,268.0,0.0,count,PASS
+annual,normal 2012,n_ppp,268.0,268.0,0.0,count,PASS
+annual,normal 2012,price_coverage_pct,63.9618138424821,63.961813842482094,7.105427357601002e-15,value,PASS
+annual,normal 2012,median_real_price,28.03052592837792,28.03052592837792,0.0,value,PASS
+annual,normal 2012,median_real_ppp,0.1772571127932888,0.1772571127932888,0.0,value,PASS
+annual,normal 2012,median_pieces,151.0,151.0,0.0,value,PASS
+annual,normal 2013,records_in_scope,438.0,438.0,0.0,count,PASS
+annual,normal 2013,n_price,294.0,294.0,0.0,count,PASS
+annual,normal 2013,n_ppp,294.0,294.0,0.0,count,PASS
+annual,normal 2013,price_coverage_pct,67.12328767123287,67.12328767123287,0.0,value,PASS
+annual,normal 2013,median_real_price,34.53579660624063,34.53579660624063,0.0,value,PASS
+annual,normal 2013,median_real_ppp,0.17439870909813915,0.17439870909813915,0.0,value,PASS
+annual,normal 2013,median_pieces,164.0,164.0,0.0,value,PASS
+annual,normal 2014,records_in_scope,469.0,469.0,0.0,count,PASS
+annual,normal 2014,n_price,321.0,321.0,0.0,count,PASS
+annual,normal 2014,n_ppp,321.0,321.0,0.0,count,PASS
+annual,normal 2014,price_coverage_pct,68.44349680170576,68.44349680170576,0.0,value,PASS
+annual,normal 2014,median_real_price,33.9845041311841,33.9845041311841,0.0,value,PASS
+annual,normal 2014,median_real_ppp,0.1452329236375389,0.1452329236375389,0.0,value,PASS
+annual,normal 2014,median_pieces,196.0,196.0,0.0,value,PASS
+annual,normal 2015,records_in_scope,500.0,500.0,0.0,count,PASS
+annual,normal 2015,n_price,369.0,369.0,0.0,count,PASS
+annual,normal 2015,n_ppp,369.0,369.0,0.0,count,PASS
+annual,normal 2015,price_coverage_pct,73.8,73.8,0.0,value,PASS
+annual,normal 2015,median_real_price,27.152653902462692,27.152653902462692,0.0,value,PASS
+annual,normal 2015,median_real_ppp,0.15329811477711688,0.15329811477711688,0.0,value,PASS
+annual,normal 2015,median_pieces,171.0,171.0,0.0,value,PASS
+annual,normal 2016,records_in_scope,531.0,531.0,0.0,count,PASS
+annual,normal 2016,n_price,373.0,373.0,0.0,count,PASS
+annual,normal 2016,n_ppp,373.0,373.0,0.0,count,PASS
+annual,normal 2016,price_coverage_pct,70.24482109227871,70.24482109227873,1.4210854715202004e-14,value,PASS
+annual,normal 2016,median_real_price,33.521337169332554,33.521337169332554,0.0,value,PASS
+annual,normal 2016,median_real_ppp,0.1465267046742102,0.1465267046742102,0.0,value,PASS
+annual,normal 2016,median_pieces,174.0,174.0,0.0,value,PASS
+annual,normal 2017,records_in_scope,514.0,514.0,0.0,count,PASS
+annual,normal 2017,n_price,363.0,363.0,0.0,count,PASS
+annual,normal 2017,n_ppp,363.0,363.0,0.0,count,PASS
+annual,normal 2017,price_coverage_pct,70.62256809338521,70.62256809338521,0.0,value,PASS
+annual,normal 2017,median_real_price,39.389158656984335,39.389158656984335,0.0,value,PASS
+annual,normal 2017,median_real_ppp,0.1420870556907192,0.1420870556907192,0.0,value,PASS
+annual,normal 2017,median_pieces,208.0,208.0,0.0,value,PASS
+annual,normal 2018,records_in_scope,521.0,521.0,0.0,count,PASS
+annual,normal 2018,n_price,369.0,369.0,0.0,count,PASS
+annual,normal 2018,n_ppp,369.0,369.0,0.0,count,PASS
+annual,normal 2018,price_coverage_pct,70.82533589251439,70.8253358925144,1.4210854715202004e-14,value,PASS
+annual,normal 2018,median_real_price,32.03955114751878,32.03955114751878,0.0,value,PASS
+annual,normal 2018,median_real_ppp,0.13488987751709117,0.13488987751709117,0.0,value,PASS
+annual,normal 2018,median_pieces,210.0,210.0,0.0,value,PASS
+annual,normal 2019,records_in_scope,482.0,482.0,0.0,count,PASS
+annual,normal 2019,n_price,338.0,338.0,0.0,count,PASS
+annual,normal 2019,n_ppp,338.0,338.0,0.0,count,PASS
+annual,normal 2019,price_coverage_pct,70.12448132780084,70.12448132780082,1.4210854715202004e-14,value,PASS
+annual,normal 2019,median_real_price,37.765719577402535,37.765719577402535,0.0,value,PASS
+annual,normal 2019,median_real_ppp,0.14049572580421787,0.14049572580421787,0.0,value,PASS
+annual,normal 2019,median_pieces,234.0,234.0,0.0,value,PASS
+annual,normal 2020,records_in_scope,514.0,514.0,0.0,count,PASS
+annual,normal 2020,n_price,377.0,377.0,0.0,count,PASS
+annual,normal 2020,n_ppp,377.0,377.0,0.0,count,PASS
+annual,normal 2020,price_coverage_pct,73.34630350194553,73.34630350194551,1.4210854715202004e-14,value,PASS
+annual,normal 2020,median_real_price,37.30548767247142,37.30548767247142,0.0,value,PASS
+annual,normal 2020,median_real_ppp,0.14449848470730145,0.14449848470730145,0.0,value,PASS
+annual,normal 2020,median_pieces,236.0,236.0,0.0,value,PASS
+annual,normal 2021,records_in_scope,552.0,552.0,0.0,count,PASS
+annual,normal 2021,n_price,408.0,408.0,0.0,count,PASS
+annual,normal 2021,n_ppp,408.0,408.0,0.0,count,PASS
+annual,normal 2021,price_coverage_pct,73.91304347826087,73.91304347826086,1.4210854715202004e-14,value,PASS
+annual,normal 2021,median_real_price,35.631511126692985,35.631511126692985,0.0,value,PASS
+annual,normal 2021,median_real_ppp,0.12733274471407668,0.12733274471407668,0.0,value,PASS
+annual,normal 2021,median_pieces,272.0,272.0,0.0,value,PASS
+annual,normal 2022,records_in_scope,502.0,502.0,0.0,count,PASS
+annual,normal 2022,n_price,387.0,387.0,0.0,count,PASS
+annual,normal 2022,n_ppp,387.0,387.0,0.0,count,PASS
+annual,normal 2022,price_coverage_pct,77.09163346613546,77.09163346613546,0.0,value,PASS
+annual,normal 2022,median_real_price,43.99207452461089,43.99207452461089,0.0,value,PASS
+annual,normal 2022,median_real_ppp,0.12059834067537163,0.12059834067537163,0.0,value,PASS
+annual,normal 2022,median_pieces,333.0,333.0,0.0,value,PASS
+annual,normal 2023,records_in_scope,522.0,522.0,0.0,count,PASS
+annual,normal 2023,n_price,401.0,401.0,0.0,count,PASS
+annual,normal 2023,n_ppp,401.0,401.0,0.0,count,PASS
+annual,normal 2023,price_coverage_pct,76.8199233716475,76.81992337164752,1.4210854715202004e-14,value,PASS
+annual,normal 2023,median_real_price,47.53567607039009,47.53567607039009,0.0,value,PASS
+annual,normal 2023,median_real_ppp,0.11517085525429667,0.11517085525429667,0.0,value,PASS
+annual,normal 2023,median_pieces,349.0,349.0,0.0,value,PASS
+annual,normal 2024,records_in_scope,530.0,530.0,0.0,count,PASS
+annual,normal 2024,n_price,420.0,420.0,0.0,count,PASS
+annual,normal 2024,n_ppp,420.0,420.0,0.0,count,PASS
+annual,normal 2024,price_coverage_pct,79.24528301886792,79.24528301886792,0.0,value,PASS
+annual,normal 2024,median_real_price,46.173807720385476,46.173807720385476,0.0,value,PASS
+annual,normal 2024,median_real_ppp,0.10469436649883501,0.10469436649883501,0.0,value,PASS
+annual,normal 2024,median_pieces,395.5,395.5,0.0,value,PASS
+annual,normal 2025,records_in_scope,569.0,569.0,0.0,count,PASS
+annual,normal 2025,n_price,445.0,445.0,0.0,count,PASS
+annual,normal 2025,n_ppp,445.0,445.0,0.0,count,PASS
+annual,normal 2025,price_coverage_pct,78.20738137082601,78.20738137082601,0.0,value,PASS
+annual,normal 2025,median_real_price,49.99,49.99,0.0,value,PASS
+annual,normal 2025,median_real_ppp,0.10740064446831364,0.10740064446831364,0.0,value,PASS
+annual,normal 2025,median_pieces,407.0,407.0,0.0,value,PASS
+annual,excl_gear 2006,records_in_scope,310.0,310.0,0.0,count,PASS
+annual,excl_gear 2006,n_price,97.0,97.0,0.0,count,PASS
+annual,excl_gear 2006,n_ppp,97.0,97.0,0.0,count,PASS
+annual,excl_gear 2006,price_coverage_pct,31.29032258064516,31.290322580645164,3.552713678800501e-15,value,PASS
+annual,excl_gear 2006,median_real_price,47.89411568911464,47.89411568911464,0.0,value,PASS
+annual,excl_gear 2006,median_real_ppp,0.188962921906907,0.188962921906907,0.0,value,PASS
+annual,excl_gear 2006,median_pieces,118.0,118.0,0.0,value,PASS
+annual,excl_gear 2007,records_in_scope,268.0,268.0,0.0,count,PASS
+annual,excl_gear 2007,n_price,176.0,176.0,0.0,count,PASS
+annual,excl_gear 2007,n_ppp,176.0,176.0,0.0,count,PASS
+annual,excl_gear 2007,price_coverage_pct,65.67164179104478,65.67164179104478,0.0,value,PASS
+annual,excl_gear 2007,median_real_price,38.80234380877969,38.80234380877969,0.0,value,PASS
+annual,excl_gear 2007,median_real_ppp,0.16422090311742987,0.16422090311742987,0.0,value,PASS
+annual,excl_gear 2007,median_pieces,190.0,190.0,0.0,value,PASS
+annual,excl_gear 2008,records_in_scope,314.0,314.0,0.0,count,PASS
+annual,excl_gear 2008,n_price,208.0,208.0,0.0,count,PASS
+annual,excl_gear 2008,n_ppp,208.0,208.0,0.0,count,PASS
+annual,excl_gear 2008,price_coverage_pct,66.24203821656052,66.2420382165605,1.4210854715202004e-14,value,PASS
+annual,excl_gear 2008,median_real_price,29.891086375944596,29.891086375944596,0.0,value,PASS
+annual,excl_gear 2008,median_real_ppp,0.16814875696440823,0.16814875696440823,0.0,value,PASS
+annual,excl_gear 2008,median_pieces,175.5,175.5,0.0,value,PASS
+annual,excl_gear 2009,records_in_scope,366.0,366.0,0.0,count,PASS
+annual,excl_gear 2009,n_price,224.0,224.0,0.0,count,PASS
+annual,excl_gear 2009,n_ppp,224.0,224.0,0.0,count,PASS
+annual,excl_gear 2009,price_coverage_pct,61.202185792349724,61.20218579234973,7.105427357601002e-15,value,PASS
+annual,excl_gear 2009,median_real_price,35.25005509539146,35.25005509539146,0.0,value,PASS
+annual,excl_gear 2009,median_real_ppp,0.1904053055348343,0.1904053055348343,0.0,value,PASS
+annual,excl_gear 2009,median_pieces,157.5,157.5,0.0,value,PASS
+annual,excl_gear 2010,records_in_scope,423.0,423.0,0.0,count,PASS
+annual,excl_gear 2010,n_price,258.0,258.0,0.0,count,PASS
+annual,excl_gear 2010,n_ppp,255.0,255.0,0.0,count,PASS
+annual,excl_gear 2010,price_coverage_pct,60.99290780141844,60.99290780141844,0.0,value,PASS
+annual,excl_gear 2010,median_real_price,29.51370551601423,29.51370551601423,0.0,value,PASS
+annual,excl_gear 2010,median_real_ppp,0.21083327402135227,0.21083327402135227,0.0,value,PASS
+annual,excl_gear 2010,median_pieces,92.0,92.0,0.0,value,PASS
+annual,excl_gear 2011,records_in_scope,463.0,463.0,0.0,count,PASS
+annual,excl_gear 2011,n_price,308.0,308.0,0.0,count,PASS
+annual,excl_gear 2011,n_ppp,304.0,304.0,0.0,count,PASS
+annual,excl_gear 2011,price_coverage_pct,66.52267818574514,66.52267818574515,1.4210854715202004e-14,value,PASS
+annual,excl_gear 2011,median_real_price,21.454374608227116,21.454374608227116,0.0,value,PASS
+annual,excl_gear 2011,median_real_ppp,0.22066726503726586,0.22066726503726586,0.0,value,PASS
+annual,excl_gear 2011,median_pieces,74.0,74.0,0.0,value,PASS
+annual,excl_gear 2012,records_in_scope,557.0,557.0,0.0,count,PASS
+annual,excl_gear 2012,n_price,277.0,277.0,0.0,count,PASS
+annual,excl_gear 2012,n_ppp,277.0,277.0,0.0,count,PASS
+annual,excl_gear 2012,price_coverage_pct,49.730700179533216,49.730700179533216,0.0,value,PASS
+annual,excl_gear 2012,median_real_price,28.03052592837792,28.03052592837792,0.0,value,PASS
+annual,excl_gear 2012,median_real_ppp,0.17836475377123834,0.17836475377123834,0.0,value,PASS
+annual,excl_gear 2012,median_pieces,146.0,146.0,0.0,value,PASS
+annual,excl_gear 2013,records_in_scope,580.0,580.0,0.0,count,PASS
+annual,excl_gear 2013,n_price,313.0,313.0,0.0,count,PASS
+annual,excl_gear 2013,n_ppp,312.0,312.0,0.0,count,PASS
+annual,excl_gear 2013,price_coverage_pct,53.96551724137931,53.96551724137931,0.0,value,PASS
+annual,excl_gear 2013,median_real_price,27.625873315676284,27.625873315676284,0.0,value,PASS
+annual,excl_gear 2013,median_real_ppp,0.18090336772001814,0.18090336772001814,0.0,value,PASS
+annual,excl_gear 2013,median_pieces,147.0,147.0,0.0,value,PASS
+annual,excl_gear 2014,records_in_scope,615.0,615.0,0.0,count,PASS
+annual,excl_gear 2014,n_price,337.0,337.0,0.0,count,PASS
+annual,excl_gear 2014,n_ppp,337.0,337.0,0.0,count,PASS
+annual,excl_gear 2014,price_coverage_pct,54.796747967479675,54.796747967479675,0.0,value,PASS
+annual,excl_gear 2014,median_real_price,33.9845041311841,33.9845041311841,0.0,value,PASS
+annual,excl_gear 2014,median_real_ppp,0.1473391489191079,0.1473391489191079,0.0,value,PASS
+annual,excl_gear 2014,median_pieces,184.0,184.0,0.0,value,PASS
+annual,excl_gear 2015,records_in_scope,699.0,699.0,0.0,count,PASS
+annual,excl_gear 2015,n_price,385.0,385.0,0.0,count,PASS
+annual,excl_gear 2015,n_ppp,382.0,382.0,0.0,count,PASS
+annual,excl_gear 2015,price_coverage_pct,55.07868383404864,55.07868383404863,7.105427357601002e-15,value,PASS
+annual,excl_gear 2015,median_real_price,27.152653902462692,27.152653902462692,0.0,value,PASS
+annual,excl_gear 2015,median_real_ppp,0.15411771225149676,0.15411771225149676,0.0,value,PASS
+annual,excl_gear 2015,median_pieces,167.5,167.5,0.0,value,PASS
+annual,excl_gear 2016,records_in_scope,731.0,731.0,0.0,count,PASS
+annual,excl_gear 2016,n_price,382.0,382.0,0.0,count,PASS
+annual,excl_gear 2016,n_ppp,382.0,382.0,0.0,count,PASS
+annual,excl_gear 2016,price_coverage_pct,52.25718194254446,52.25718194254446,0.0,value,PASS
+annual,excl_gear 2016,median_real_price,30.167862062356512,30.167862062356512,0.0,value,PASS
+annual,excl_gear 2016,median_real_ppp,0.14885609688239368,0.14885609688239368,0.0,value,PASS
+annual,excl_gear 2016,median_pieces,172.0,172.0,0.0,value,PASS
+annual,excl_gear 2017,records_in_scope,709.0,709.0,0.0,count,PASS
+annual,excl_gear 2017,n_price,374.0,374.0,0.0,count,PASS
+annual,excl_gear 2017,n_ppp,371.0,371.0,0.0,count,PASS
+annual,excl_gear 2017,price_coverage_pct,52.750352609308884,52.750352609308884,0.0,value,PASS
+annual,excl_gear 2017,median_real_price,32.82210986455613,32.82210986455613,0.0,value,PASS
+annual,excl_gear 2017,median_real_ppp,0.14316739075236998,0.14316739075236998,0.0,value,PASS
+annual,excl_gear 2017,median_pieces,204.0,204.0,0.0,value,PASS
+annual,excl_gear 2018,records_in_scope,729.0,729.0,0.0,count,PASS
+annual,excl_gear 2018,n_price,388.0,388.0,0.0,count,PASS
+annual,excl_gear 2018,n_ppp,385.0,385.0,0.0,count,PASS
+annual,excl_gear 2018,price_coverage_pct,53.223593964334704,53.223593964334704,0.0,value,PASS
+annual,excl_gear 2018,median_real_price,25.62907672824732,25.62907672824732,0.0,value,PASS
+annual,excl_gear 2018,median_real_ppp,0.14029380268058128,0.14029380268058128,0.0,value,PASS
+annual,excl_gear 2018,median_pieces,199.0,199.0,0.0,value,PASS
+annual,excl_gear 2019,records_in_scope,699.0,699.0,0.0,count,PASS
+annual,excl_gear 2019,n_price,349.0,349.0,0.0,count,PASS
+annual,excl_gear 2019,n_ppp,347.0,347.0,0.0,count,PASS
+annual,excl_gear 2019,price_coverage_pct,49.92846924177396,49.92846924177397,7.105427357601002e-15,value,PASS
+annual,excl_gear 2019,median_real_price,37.765719577402535,37.765719577402535,0.0,value,PASS
+annual,excl_gear 2019,median_real_ppp,0.14222004968742435,0.14222004968742435,0.0,value,PASS
+annual,excl_gear 2019,median_pieces,227.0,227.0,0.0,value,PASS
+annual,excl_gear 2020,records_in_scope,716.0,716.0,0.0,count,PASS
+annual,excl_gear 2020,n_price,386.0,386.0,0.0,count,PASS
+annual,excl_gear 2020,n_ppp,384.0,384.0,0.0,count,PASS
+annual,excl_gear 2020,price_coverage_pct,53.910614525139664,53.910614525139664,0.0,value,PASS
+annual,excl_gear 2020,median_real_price,37.30548767247142,37.30548767247142,0.0,value,PASS
+annual,excl_gear 2020,median_real_ppp,0.14460455633438057,0.14460455633438057,0.0,value,PASS
+annual,excl_gear 2020,median_pieces,232.5,232.5,0.0,value,PASS
+annual,excl_gear 2021,records_in_scope,770.0,770.0,0.0,count,PASS
+annual,excl_gear 2021,n_price,417.0,417.0,0.0,count,PASS
+annual,excl_gear 2021,n_ppp,412.0,412.0,0.0,count,PASS
+annual,excl_gear 2021,price_coverage_pct,54.15584415584416,54.15584415584416,0.0,value,PASS
+annual,excl_gear 2021,median_real_price,35.631511126692985,35.631511126692985,0.0,value,PASS
+annual,excl_gear 2021,median_real_ppp,0.12733274471407668,0.12733274471407668,0.0,value,PASS
+annual,excl_gear 2021,median_pieces,273.5,273.5,0.0,value,PASS
+annual,excl_gear 2022,records_in_scope,705.0,705.0,0.0,count,PASS
+annual,excl_gear 2022,n_price,394.0,394.0,0.0,count,PASS
+annual,excl_gear 2022,n_ppp,388.0,388.0,0.0,count,PASS
+annual,excl_gear 2022,price_coverage_pct,55.88652482269504,55.88652482269504,0.0,value,PASS
+annual,excl_gear 2022,median_real_price,43.99207452461089,43.99207452461089,0.0,value,PASS
+annual,excl_gear 2022,median_real_ppp,0.12040664982662694,0.12040664982662694,0.0,value,PASS
+annual,excl_gear 2022,median_pieces,331.0,331.0,0.0,value,PASS
+annual,excl_gear 2023,records_in_scope,772.0,772.0,0.0,count,PASS
+annual,excl_gear 2023,n_price,414.0,414.0,0.0,count,PASS
+annual,excl_gear 2023,n_ppp,402.0,402.0,0.0,count,PASS
+annual,excl_gear 2023,price_coverage_pct,53.626943005181346,53.626943005181346,0.0,value,PASS
+annual,excl_gear 2023,median_real_price,42.25276030350966,42.25276030350966,0.0,value,PASS
+annual,excl_gear 2023,median_real_ppp,0.11546833348390442,0.11546833348390442,0.0,value,PASS
+annual,excl_gear 2023,median_pieces,349.0,349.0,0.0,value,PASS
+annual,excl_gear 2024,records_in_scope,774.0,774.0,0.0,count,PASS
+annual,excl_gear 2024,n_price,443.0,443.0,0.0,count,PASS
+annual,excl_gear 2024,n_ppp,431.0,431.0,0.0,count,PASS
+annual,excl_gear 2024,price_coverage_pct,57.23514211886305,57.235142118863045,7.105427357601002e-15,value,PASS
+annual,excl_gear 2024,median_real_price,46.173807720385476,46.173807720385476,0.0,value,PASS
+annual,excl_gear 2024,median_real_ppp,0.1040780988058501,0.1040780988058501,0.0,value,PASS
+annual,excl_gear 2024,median_pieces,409.0,409.0,0.0,value,PASS
+annual,excl_gear 2025,records_in_scope,867.0,867.0,0.0,count,PASS
+annual,excl_gear 2025,n_price,475.0,475.0,0.0,count,PASS
+annual,excl_gear 2025,n_ppp,466.0,466.0,0.0,count,PASS
+annual,excl_gear 2025,price_coverage_pct,54.786620530565166,54.786620530565166,0.0,value,PASS
+annual,excl_gear 2025,median_real_price,49.99,49.99,0.0,value,PASS
+annual,excl_gear 2025,median_real_ppp,0.10599507750314202,0.10599507750314202,0.0,value,PASS
+annual,excl_gear 2025,median_pieces,428.5,428.5,0.0,value,PASS
+headline,all pooled real_price,n_early,716.0,716.0,0.0,count,PASS
+headline,all pooled real_price,n_late,1671.0,1671.0,0.0,count,PASS
+headline,all pooled real_price,median_early,29.891086375944596,29.891086375944596,0.0,value,PASS
+headline,all pooled real_price,median_late,39.99,39.99,0.0,value,PASS
+headline,all pooled real_price,pct_change_median,33.78570285816942,33.78570285816942,0.0,value,PASS
+headline,all pooled real_price,geomean_early,28.75315970116816,28.75315970116816,0.0,value,PASS
+headline,all pooled real_price,geomean_late,40.116599443693815,40.116599443693815,0.0,value,PASS
+headline,all pooled real_price,pct_change_geomean,39.520664374371314,39.520664374371314,0.0,value,PASS
+headline,all pooled real_price,ci_low,20.138426599118,20.138426599118,0.0,interval,PASS
+headline,all pooled real_price,ci_high,57.40884050234296,57.40884050234296,0.0,interval,PASS
+headline,all pooled real_ppp,n_early,481.0,481.0,0.0,count,PASS
+headline,all pooled real_ppp,n_late,1299.0,1299.0,0.0,count,PASS
+headline,all pooled real_ppp,median_early,0.16834206046901942,0.16834206046901942,0.0,value,PASS
+headline,all pooled real_ppp,median_late,0.10802309308852681,0.10802309308852681,0.0,value,PASS
+headline,all pooled real_ppp,pct_change_median,-35.83119228340045,-35.83119228340045,0.0,value,PASS
+headline,all pooled real_ppp,geomean_early,0.29867686877521743,0.29867686877521743,0.0,value,PASS
+headline,all pooled real_ppp,geomean_late,0.12471376523109722,0.12471376523109722,0.0,value,PASS
+headline,all pooled real_ppp,pct_change_geomean,-58.24458527956642,-58.24458527956642,0.0,value,PASS
+headline,all pooled real_ppp,ci_low,-39.555186879487046,-39.555186879487046,0.0,interval,PASS
+headline,all pooled real_ppp,ci_high,-33.29128260534141,-33.29128260534141,0.0,interval,PASS
+headline,all single real_price,n_early,139.0,139.0,0.0,count,PASS
+headline,all single real_price,n_late,631.0,631.0,0.0,count,PASS
+headline,all single real_price,median_early,31.92408711655224,31.92408711655224,0.0,value,PASS
+headline,all single real_price,median_late,39.99,39.99,0.0,value,PASS
+headline,all single real_price,pct_change_median,25.265915526416684,25.265915526416684,0.0,value,PASS
+headline,all single real_price,geomean_early,36.14194890137654,36.14194890137654,0.0,value,PASS
+headline,all single real_price,geomean_late,41.933884192445866,41.933884192445866,0.0,value,PASS
+headline,all single real_price,pct_change_geomean,16.02552011479583,16.02552011479583,0.0,value,PASS
+headline,all single real_price,ci_low,-16.503312725139395,-16.503312725139395,0.0,interval,PASS
+headline,all single real_price,ci_high,40.92807050596365,40.92807050596365,0.0,interval,PASS
+headline,all single real_ppp,n_early,97.0,97.0,0.0,count,PASS
+headline,all single real_ppp,n_late,466.0,466.0,0.0,count,PASS
+headline,all single real_ppp,median_early,0.188962921906907,0.188962921906907,0.0,value,PASS
+headline,all single real_ppp,median_late,0.10599507750314202,0.10599507750314202,0.0,value,PASS
+headline,all single real_ppp,pct_change_median,-43.90694405362724,-43.90694405362724,0.0,value,PASS
+headline,all single real_ppp,geomean_early,0.5026183629091464,0.5026183629091464,0.0,value,PASS
+headline,all single real_ppp,geomean_late,0.12342224713744449,0.12342224713744449,0.0,value,PASS
+headline,all single real_ppp,pct_change_geomean,-75.44414286356776,-75.44414286356776,0.0,value,PASS
+headline,all single real_ppp,ci_low,-70.23260276921997,-70.23260276921997,0.0,interval,PASS
+headline,all single real_ppp,ci_high,-32.52471844855701,-32.52471844855701,0.0,interval,PASS
+headline,normal pooled real_price,n_early,465.0,465.0,0.0,count,PASS
+headline,normal pooled real_price,n_late,1266.0,1266.0,0.0,count,PASS
+headline,normal pooled real_price,median_early,38.80234380877969,38.80234380877969,0.0,value,PASS
+headline,normal pooled real_price,median_late,46.173807720385476,46.173807720385476,0.0,value,PASS
+headline,normal pooled real_price,pct_change_median,18.997470740254265,18.997470740254265,0.0,value,PASS
+headline,normal pooled real_price,geomean_early,37.81181199660822,37.81181199660822,0.0,value,PASS
+headline,normal pooled real_price,geomean_late,46.71554062184677,46.71554062184677,0.0,value,PASS
+headline,normal pooled real_price,pct_change_geomean,23.547479359193968,23.547479359193968,0.0,value,PASS
+headline,normal pooled real_price,ci_low,0.325335788819614,0.325335788819614,0.0,interval,PASS
+headline,normal pooled real_price,ci_high,56.59022548551063,56.59022548551063,0.0,interval,PASS
+headline,normal pooled real_ppp,n_early,465.0,465.0,0.0,count,PASS
+headline,normal pooled real_ppp,n_late,1266.0,1266.0,0.0,count,PASS
+headline,normal pooled real_ppp,median_early,0.16795545345979704,0.16795545345979704,0.0,value,PASS
+headline,normal pooled real_ppp,median_late,0.10861534678442761,0.10861534678442761,0.0,value,PASS
+headline,normal pooled real_ppp,pct_change_median,-35.33086032813664,-35.33086032813664,0.0,value,PASS
+headline,normal pooled real_ppp,geomean_early,0.27683706992469814,0.27683706992469814,0.0,value,PASS
+headline,normal pooled real_ppp,geomean_late,0.12492670161220984,0.12492670161220984,0.0,value,PASS
+headline,normal pooled real_ppp,pct_change_geomean,-54.87356456771093,-54.87356456771093,0.0,value,PASS
+headline,normal pooled real_ppp,ci_low,-38.601623448007366,-38.601623448007366,0.0,interval,PASS
+headline,normal pooled real_ppp,ci_high,-32.60931278295002,-32.60931278295002,0.0,interval,PASS
+headline,normal single real_price,n_early,92.0,92.0,0.0,count,PASS
+headline,normal single real_price,n_late,445.0,445.0,0.0,count,PASS
+headline,normal single real_price,median_early,47.89411568911464,47.89411568911464,0.0,value,PASS
+headline,normal single real_price,median_late,49.99,49.99,0.0,value,PASS
+headline,normal single real_price,pct_change_median,4.376078941492412,4.376078941492412,0.0,value,PASS
+headline,normal single real_price,geomean_early,46.94620545289121,46.94620545289121,0.0,value,PASS
+headline,normal single real_price,geomean_late,48.63999541786158,48.63999541786158,0.0,value,PASS
+headline,normal single real_price,pct_change_geomean,3.607937955006868,3.607937955006868,0.0,value,PASS
+headline,normal single real_price,ci_low,-29.553585160934905,-29.553585160934905,0.0,interval,PASS
+headline,normal single real_price,ci_high,30.48097571718873,30.48097571718873,0.0,interval,PASS
+headline,normal single real_ppp,n_early,92.0,92.0,0.0,count,PASS
+headline,normal single real_ppp,n_late,445.0,445.0,0.0,count,PASS
+headline,normal single real_ppp,median_early,0.19897645157418575,0.19897645157418575,0.0,value,PASS
+headline,normal single real_ppp,median_late,0.10740064446831364,0.10740064446831364,0.0,value,PASS
+headline,normal single real_ppp,pct_change_median,-46.02343964895227,-46.02343964895227,0.0,value,PASS
+headline,normal single real_ppp,geomean_early,0.508421077940514,0.508421077940514,0.0,value,PASS
+headline,normal single real_ppp,geomean_late,0.12466124134046686,0.12466124134046686,0.0,value,PASS
+headline,normal single real_ppp,pct_change_geomean,-75.48070944551745,-75.48070944551745,0.0,value,PASS
+headline,normal single real_ppp,ci_low,-69.99108063655494,-69.99108063655494,0.0,interval,PASS
+headline,normal single real_ppp,ci_high,-32.94125863924373,-32.94125863924373,0.0,interval,PASS
+headline,excl_gear pooled real_price,n_early,481.0,481.0,0.0,count,PASS
+headline,excl_gear pooled real_price,n_late,1332.0,1332.0,0.0,count,PASS
+headline,excl_gear pooled real_price,median_early,38.80234380877969,38.80234380877969,0.0,value,PASS
+headline,excl_gear pooled real_price,median_late,46.173807720385476,46.173807720385476,0.0,value,PASS
+headline,excl_gear pooled real_price,pct_change_median,18.997470740254265,18.997470740254265,0.0,value,PASS
+headline,excl_gear pooled real_price,geomean_early,37.534877585487166,37.534877585487166,0.0,value,PASS
+headline,excl_gear pooled real_price,geomean_late,46.35260557631131,46.35260557631131,0.0,value,PASS
+headline,excl_gear pooled real_price,pct_change_geomean,23.49209204357048,23.49209204357048,0.0,value,PASS
+headline,excl_gear pooled real_price,ci_low,-3.384273451250386,-3.384273451250386,0.0,interval,PASS
+headline,excl_gear pooled real_price,ci_high,53.14935693785681,53.14935693785681,0.0,interval,PASS
+headline,excl_gear pooled real_ppp,n_early,481.0,481.0,0.0,count,PASS
+headline,excl_gear pooled real_ppp,n_late,1299.0,1299.0,0.0,count,PASS
+headline,excl_gear pooled real_ppp,median_early,0.16834206046901942,0.16834206046901942,0.0,value,PASS
+headline,excl_gear pooled real_ppp,median_late,0.10802309308852681,0.10802309308852681,0.0,value,PASS
+headline,excl_gear pooled real_ppp,pct_change_median,-35.83119228340045,-35.83119228340045,0.0,value,PASS
+headline,excl_gear pooled real_ppp,geomean_early,0.29867686877521743,0.29867686877521743,0.0,value,PASS
+headline,excl_gear pooled real_ppp,geomean_late,0.12471376523109722,0.12471376523109722,0.0,value,PASS
+headline,excl_gear pooled real_ppp,pct_change_geomean,-58.24458527956642,-58.24458527956642,0.0,value,PASS
+headline,excl_gear pooled real_ppp,ci_low,-39.555186879487046,-39.555186879487046,0.0,interval,PASS
+headline,excl_gear pooled real_ppp,ci_high,-33.29128260534141,-33.29128260534141,0.0,interval,PASS
+headline,excl_gear single real_price,n_early,97.0,97.0,0.0,count,PASS
+headline,excl_gear single real_price,n_late,475.0,475.0,0.0,count,PASS
+headline,excl_gear single real_price,median_early,47.89411568911464,47.89411568911464,0.0,value,PASS
+headline,excl_gear single real_price,median_late,49.99,49.99,0.0,value,PASS
+headline,excl_gear single real_price,pct_change_median,4.376078941492412,4.376078941492412,0.0,value,PASS
+headline,excl_gear single real_price,geomean_early,43.4382530816896,43.4382530816896,0.0,value,PASS
+headline,excl_gear single real_price,geomean_late,49.40819932053289,49.40819932053289,0.0,value,PASS
+headline,excl_gear single real_price,pct_change_geomean,13.743522852118971,13.743522852118971,0.0,value,PASS
+headline,excl_gear single real_price,ci_low,-29.553585160934905,-29.553585160934905,0.0,interval,PASS
+headline,excl_gear single real_price,ci_high,56.59022548551063,56.59022548551063,0.0,interval,PASS
+headline,excl_gear single real_ppp,n_early,97.0,97.0,0.0,count,PASS
+headline,excl_gear single real_ppp,n_late,466.0,466.0,0.0,count,PASS
+headline,excl_gear single real_ppp,median_early,0.188962921906907,0.188962921906907,0.0,value,PASS
+headline,excl_gear single real_ppp,median_late,0.10599507750314202,0.10599507750314202,0.0,value,PASS
+headline,excl_gear single real_ppp,pct_change_median,-43.90694405362724,-43.90694405362724,0.0,value,PASS
+headline,excl_gear single real_ppp,geomean_early,0.5026183629091464,0.5026183629091464,0.0,value,PASS
+headline,excl_gear single real_ppp,geomean_late,0.12342224713744449,0.12342224713744449,0.0,value,PASS
+headline,excl_gear single real_ppp,pct_change_geomean,-75.44414286356776,-75.44414286356776,0.0,value,PASS
+headline,excl_gear single real_ppp,ci_low,-70.23260276921997,-70.23260276921997,0.0,interval,PASS
+headline,excl_gear single real_ppp,ci_high,-32.52471844855701,-32.52471844855701,0.0,interval,PASS
+set_size,all pooled pieces,n_early,481.0,481.0,0.0,count,PASS
+set_size,all pooled pieces,n_late,1299.0,1299.0,0.0,count,PASS
+set_size,all pooled pieces,median_early,167.0,167.0,0.0,value,PASS
+set_size,all pooled pieces,median_late,394.0,394.0,0.0,value,PASS
+set_size,all pooled pieces,geomean_early,125.67052058435662,125.67052058435662,0.0,value,PASS
+set_size,all pooled pieces,geomean_late,382.6056192912711,382.6056192912711,0.0,value,PASS
+set_size,all pooled pieces,pct_change_geomean,204.45136815872917,204.45136815872917,0.0,value,PASS
+set_size,all single pieces,n_early,97.0,97.0,0.0,count,PASS
+set_size,all single pieces,n_late,466.0,466.0,0.0,count,PASS
+set_size,all single pieces,median_early,118.0,118.0,0.0,value,PASS
+set_size,all single pieces,median_late,428.5,428.5,0.0,value,PASS
+set_size,all single pieces,geomean_early,86.4239277496146,86.4239277496146,0.0,value,PASS
+set_size,all single pieces,geomean_late,408.85219605292946,408.85219605292946,0.0,value,PASS
+set_size,all single pieces,pct_change_geomean,373.07754541941966,373.07754541941966,0.0,value,PASS
+set_size,normal pooled pieces,n_early,465.0,465.0,0.0,count,PASS
+set_size,normal pooled pieces,n_late,1266.0,1266.0,0.0,count,PASS
+set_size,normal pooled pieces,median_early,188.0,188.0,0.0,value,PASS
+set_size,normal pooled pieces,median_late,388.5,388.5,0.0,value,PASS
+set_size,normal pooled pieces,geomean_early,136.58507513785395,136.58507513785395,0.0,value,PASS
+set_size,normal pooled pieces,geomean_late,373.943600679208,373.943600679208,0.0,value,PASS
+set_size,normal pooled pieces,pct_change_geomean,173.78071894150256,173.78071894150256,0.0,value,PASS
+set_size,normal single pieces,n_early,92.0,92.0,0.0,count,PASS
+set_size,normal single pieces,n_late,445.0,445.0,0.0,count,PASS
+set_size,normal single pieces,median_early,148.5,148.5,0.0,value,PASS
+set_size,normal single pieces,median_late,407.0,407.0,0.0,value,PASS
+set_size,normal single pieces,geomean_early,92.33725250545962,92.33725250545962,0.0,value,PASS
+set_size,normal single pieces,geomean_late,390.1773710484653,390.1773710484653,0.0,value,PASS
+set_size,normal single pieces,pct_change_geomean,322.55683428028715,322.55683428028715,0.0,value,PASS
+set_size,excl_gear pooled pieces,n_early,481.0,481.0,0.0,count,PASS
+set_size,excl_gear pooled pieces,n_late,1299.0,1299.0,0.0,count,PASS
+set_size,excl_gear pooled pieces,median_early,167.0,167.0,0.0,value,PASS
+set_size,excl_gear pooled pieces,median_late,394.0,394.0,0.0,value,PASS
+set_size,excl_gear pooled pieces,geomean_early,125.67052058435662,125.67052058435662,0.0,value,PASS
+set_size,excl_gear pooled pieces,geomean_late,382.6056192912711,382.6056192912711,0.0,value,PASS
+set_size,excl_gear pooled pieces,pct_change_geomean,204.45136815872917,204.45136815872917,0.0,value,PASS
+set_size,excl_gear single pieces,n_early,97.0,97.0,0.0,count,PASS
+set_size,excl_gear single pieces,n_late,466.0,466.0,0.0,count,PASS
+set_size,excl_gear single pieces,median_early,118.0,118.0,0.0,value,PASS
+set_size,excl_gear single pieces,median_late,428.5,428.5,0.0,value,PASS
+set_size,excl_gear single pieces,geomean_early,86.4239277496146,86.4239277496146,0.0,value,PASS
+set_size,excl_gear single pieces,geomean_late,408.85219605292946,408.85219605292946,0.0,value,PASS
+set_size,excl_gear single pieces,pct_change_geomean,373.07754541941966,373.07754541941966,0.0,value,PASS
+median_ties,all pooled real_price early,n,716.0,716.0,0.0,count,PASS
+median_ties,all pooled real_price early,median,29.891086375944596,29.891086375944596,0.0,value,PASS
+median_ties,all pooled real_price early,n_tied,30.0,30.0,0.0,count,PASS
+median_ties,all pooled real_price early,modal_median,29.89108638,29.891086375944596,4.055404900782378e-09,value,PASS
+median_ties,all pooled real_price early,"modal_share (info only, RNG order may differ)",0.6987,0.6994,0.0007000000000000339,info,INFO
+median_ties,all pooled real_price late,n,1671.0,1671.0,0.0,count,PASS
+median_ties,all pooled real_price late,median,39.99,39.99,0.0,value,PASS
+median_ties,all pooled real_price late,n_tied,29.0,29.0,0.0,count,PASS
+median_ties,all pooled real_price late,modal_median,39.99,39.99,0.0,value,PASS
+median_ties,all pooled real_price late,"modal_share (info only, RNG order may differ)",0.4444,0.4483,0.003899999999999959,info,INFO
+median_ties,all pooled real_ppp early,n,481.0,481.0,0.0,count,PASS
+median_ties,all pooled real_ppp early,median,0.16834206046901942,0.16834206046901942,0.0,value,PASS
+median_ties,all pooled real_ppp early,n_tied,1.0,1.0,0.0,count,PASS
+median_ties,all pooled real_ppp early,modal_median,0.16795545,0.16795545345979704,3.4597970322014504e-09,value,PASS
+median_ties,all pooled real_ppp early,"modal_share (info only, RNG order may differ)",0.0713,0.0748,0.003500000000000003,info,INFO
+median_ties,all pooled real_ppp late,n,1299.0,1299.0,0.0,count,PASS
+median_ties,all pooled real_ppp late,median,0.10802309308852681,0.10802309308852681,0.0,value,PASS
+median_ties,all pooled real_ppp late,n_tied,1.0,1.0,0.0,count,PASS
+median_ties,all pooled real_ppp late,modal_median,0.10747312,0.10747311827956989,1.7204301178130876e-09,value,PASS
+median_ties,all pooled real_ppp late,"modal_share (info only, RNG order may differ)",0.0411,0.0373,0.003799999999999998,info,INFO
+median_ties,all single real_price early,n,139.0,139.0,0.0,count,PASS
+median_ties,all single real_price early,median,31.92408711655224,31.92408711655224,0.0,value,PASS
+median_ties,all single real_price early,n_tied,19.0,19.0,0.0,count,PASS
+median_ties,all single real_price early,modal_median,31.92408712,31.92408711655224,3.4477594113013765e-09,value,PASS
+median_ties,all single real_price early,"modal_share (info only, RNG order may differ)",0.7254,0.7159,0.009500000000000064,info,INFO
+median_ties,all single real_price late,n,631.0,631.0,0.0,count,PASS
+median_ties,all single real_price late,median,39.99,39.99,0.0,value,PASS
+median_ties,all single real_price late,n_tied,29.0,29.0,0.0,count,PASS
+median_ties,all single real_price late,modal_median,39.99,39.99,0.0,value,PASS
+median_ties,all single real_price late,"modal_share (info only, RNG order may differ)",0.6842,0.6773,0.006900000000000017,info,INFO
+median_ties,all single real_ppp early,n,97.0,97.0,0.0,count,PASS
+median_ties,all single real_ppp early,median,0.188962921906907,0.188962921906907,0.0,value,PASS
+median_ties,all single real_ppp early,n_tied,1.0,1.0,0.0,count,PASS
+median_ties,all single real_ppp early,modal_median,0.18896292,0.20898998124146453,0.020027061241464528,value,FAIL
+median_ties,all single real_ppp early,"modal_share (info only, RNG order may differ)",0.0835,0.0815,0.0020000000000000018,info,INFO
+median_ties,all single real_ppp late,n,466.0,466.0,0.0,count,PASS
+median_ties,all single real_ppp late,median,0.10599507750314202,0.10599507750314202,0.0,value,PASS
+median_ties,all single real_ppp late,n_tied,0.0,0.0,0.0,count,PASS
+median_ties,all single real_ppp late,modal_median,0.10747312,0.10747311827956989,1.7204301178130876e-09,value,PASS
+median_ties,all single real_ppp late,"modal_share (info only, RNG order may differ)",0.0287,0.0279,0.0007999999999999986,info,INFO
+median_ties,normal pooled real_price early,n,465.0,465.0,0.0,count,PASS
+median_ties,normal pooled real_price early,median,38.80234380877969,38.80234380877969,0.0,value,PASS
+median_ties,normal pooled real_price early,n_tied,7.0,7.0,0.0,count,PASS
+median_ties,normal pooled real_price early,modal_median,44.84410607,44.84410607376581,3.765805445254955e-09,value,PASS
+median_ties,normal pooled real_price early,"modal_share (info only, RNG order may differ)",0.2642,0.2592,0.0050000000000000044,info,INFO
+median_ties,normal pooled real_price late,n,1266.0,1266.0,0.0,count,PASS
+median_ties,normal pooled real_price late,median,46.173807720385476,46.173807720385476,0.0,value,PASS
+median_ties,normal pooled real_price late,n_tied,17.0,17.0,0.0,count,PASS
+median_ties,normal pooled real_price late,modal_median,46.17380772,46.173807720385476,3.8547653957721195e-10,value,PASS
+median_ties,normal pooled real_price late,"modal_share (info only, RNG order may differ)",0.3312,0.3321,0.0009000000000000119,info,INFO
+median_ties,normal pooled real_ppp early,n,465.0,465.0,0.0,count,PASS
+median_ties,normal pooled real_ppp early,median,0.16795545345979704,0.16795545345979704,0.0,value,PASS
+median_ties,normal pooled real_ppp early,n_tied,2.0,2.0,0.0,count,PASS
+median_ties,normal pooled real_ppp early,modal_median,0.16795545,0.16795545345979704,3.4597970322014504e-09,value,PASS
+median_ties,normal pooled real_ppp early,"modal_share (info only, RNG order may differ)",0.0732,0.0758,0.002600000000000005,info,INFO
+median_ties,normal pooled real_ppp late,n,1266.0,1266.0,0.0,count,PASS
+median_ties,normal pooled real_ppp late,median,0.10861534678442761,0.10861534678442761,0.0,value,PASS
+median_ties,normal pooled real_ppp late,n_tied,0.0,0.0,0.0,count,PASS
+median_ties,normal pooled real_ppp late,modal_median,0.10747312,0.10747311827956989,1.7204301178130876e-09,value,PASS
+median_ties,normal pooled real_ppp late,"modal_share (info only, RNG order may differ)",0.0153,0.0161,0.0008000000000000004,info,INFO
+median_ties,normal single real_price early,n,92.0,92.0,0.0,count,PASS
+median_ties,normal single real_price early,median,47.89411568911464,47.89411568911464,0.0,value,PASS
+median_ties,normal single real_price early,n_tied,6.0,6.0,0.0,count,PASS
+median_ties,normal single real_price early,modal_median,47.89411569,47.89411568911464,8.853575650391576e-10,value,PASS
+median_ties,normal single real_price early,"modal_share (info only, RNG order may differ)",0.3753,0.3727,0.0026000000000000467,info,INFO
+median_ties,normal single real_price late,n,445.0,445.0,0.0,count,PASS
+median_ties,normal single real_price late,median,49.99,49.99,0.0,value,PASS
+median_ties,normal single real_price late,n_tied,26.0,26.0,0.0,count,PASS
+median_ties,normal single real_price late,modal_median,49.99,49.99,0.0,value,PASS
+median_ties,normal single real_price late,"modal_share (info only, RNG order may differ)",0.7234,0.728,0.0045999999999999375,info,INFO
+median_ties,normal single real_ppp early,n,92.0,92.0,0.0,count,PASS
+median_ties,normal single real_ppp early,median,0.19897645157418575,0.19897645157418575,0.0,value,PASS
+median_ties,normal single real_ppp early,n_tied,0.0,0.0,0.0,count,PASS
+median_ties,normal single real_ppp early,modal_median,0.34682736,0.346827359651953,3.480469801253605e-10,value,PASS
+median_ties,normal single real_ppp early,"modal_share (info only, RNG order may differ)",0.0505,0.0522,0.0017000000000000001,info,INFO
+median_ties,normal single real_ppp late,n,445.0,445.0,0.0,count,PASS
+median_ties,normal single real_ppp late,median,0.10740064446831364,0.10740064446831364,0.0,value,PASS
+median_ties,normal single real_ppp late,n_tied,1.0,1.0,0.0,count,PASS
+median_ties,normal single real_ppp late,modal_median,0.10747312,0.10747311827956989,1.7204301178130876e-09,value,PASS
+median_ties,normal single real_ppp late,"modal_share (info only, RNG order may differ)",0.0766,0.0743,0.0022999999999999965,info,INFO
+median_ties,excl_gear pooled real_price early,n,481.0,481.0,0.0,count,PASS
+median_ties,excl_gear pooled real_price early,median,38.80234380877969,38.80234380877969,0.0,value,PASS
+median_ties,excl_gear pooled real_price early,n_tied,7.0,7.0,0.0,count,PASS
+median_ties,excl_gear pooled real_price early,modal_median,38.80234381,38.80234380877969,1.2203145161038265e-09,value,PASS
+median_ties,excl_gear pooled real_price early,"modal_share (info only, RNG order may differ)",0.2492,0.2492,0.0,info,INFO
+median_ties,excl_gear pooled real_price late,n,1332.0,1332.0,0.0,count,PASS
+median_ties,excl_gear pooled real_price late,median,46.173807720385476,46.173807720385476,0.0,value,PASS
+median_ties,excl_gear pooled real_price late,n_tied,17.0,17.0,0.0,count,PASS
+median_ties,excl_gear pooled real_price late,modal_median,46.17380772,46.173807720385476,3.8547653957721195e-10,value,PASS
+median_ties,excl_gear pooled real_price late,"modal_share (info only, RNG order may differ)",0.3426,0.3379,0.0047000000000000375,info,INFO
+median_ties,excl_gear pooled real_ppp early,n,481.0,481.0,0.0,count,PASS
+median_ties,excl_gear pooled real_ppp early,median,0.16834206046901942,0.16834206046901942,0.0,value,PASS
+median_ties,excl_gear pooled real_ppp early,n_tied,1.0,1.0,0.0,count,PASS
+median_ties,excl_gear pooled real_ppp early,modal_median,0.16795545,0.16795545345979704,3.4597970322014504e-09,value,PASS
+median_ties,excl_gear pooled real_ppp early,"modal_share (info only, RNG order may differ)",0.0713,0.0748,0.003500000000000003,info,INFO
+median_ties,excl_gear pooled real_ppp late,n,1299.0,1299.0,0.0,count,PASS
+median_ties,excl_gear pooled real_ppp late,median,0.10802309308852681,0.10802309308852681,0.0,value,PASS
+median_ties,excl_gear pooled real_ppp late,n_tied,1.0,1.0,0.0,count,PASS
+median_ties,excl_gear pooled real_ppp late,modal_median,0.10747312,0.10747311827956989,1.7204301178130876e-09,value,PASS
+median_ties,excl_gear pooled real_ppp late,"modal_share (info only, RNG order may differ)",0.0411,0.0373,0.003799999999999998,info,INFO
+median_ties,excl_gear single real_price early,n,97.0,97.0,0.0,count,PASS
+median_ties,excl_gear single real_price early,median,47.89411568911464,47.89411568911464,0.0,value,PASS
+median_ties,excl_gear single real_price early,n_tied,6.0,6.0,0.0,count,PASS
+median_ties,excl_gear single real_price early,modal_median,47.89411569,47.89411568911464,8.853575650391576e-10,value,PASS
+median_ties,excl_gear single real_price early,"modal_share (info only, RNG order may differ)",0.4617,0.4582,0.003500000000000003,info,INFO
+median_ties,excl_gear single real_price late,n,475.0,475.0,0.0,count,PASS
+median_ties,excl_gear single real_price late,median,49.99,49.99,0.0,value,PASS
+median_ties,excl_gear single real_price late,n_tied,26.0,26.0,0.0,count,PASS
+median_ties,excl_gear single real_price late,modal_median,49.99,49.99,0.0,value,PASS
+median_ties,excl_gear single real_price late,"modal_share (info only, RNG order may differ)",0.7555,0.7553,0.00019999999999997797,info,INFO
+median_ties,excl_gear single real_ppp early,n,97.0,97.0,0.0,count,PASS
+median_ties,excl_gear single real_ppp early,median,0.188962921906907,0.188962921906907,0.0,value,PASS
+median_ties,excl_gear single real_ppp early,n_tied,1.0,1.0,0.0,count,PASS
+median_ties,excl_gear single real_ppp early,modal_median,0.18896292,0.20898998124146453,0.020027061241464528,value,FAIL
+median_ties,excl_gear single real_ppp early,"modal_share (info only, RNG order may differ)",0.0835,0.0815,0.0020000000000000018,info,INFO
+median_ties,excl_gear single real_ppp late,n,466.0,466.0,0.0,count,PASS
+median_ties,excl_gear single real_ppp late,median,0.10599507750314202,0.10599507750314202,0.0,value,PASS
+median_ties,excl_gear single real_ppp late,n_tied,0.0,0.0,0.0,count,PASS
+median_ties,excl_gear single real_ppp late,modal_median,0.10747312,0.10747311827956989,1.7204301178130876e-09,value,PASS
+median_ties,excl_gear single real_ppp late,"modal_share (info only, RNG order may differ)",0.0287,0.0279,0.0007999999999999986,info,INFO
+aggregate_ratio,all pooled,ratio_early,0.17099926684541483,0.17099926684541483,0.0,value,PASS
+aggregate_ratio,all pooled,ratio_late,0.10622761863710549,0.10622761863710549,0.0,value,PASS
+aggregate_ratio,all pooled,pct_change,-37.878319248505086,-37.878319248505086,0.0,value,PASS
+aggregate_ratio,all single,ratio_early,0.21121433143917967,0.21121433143917967,0.0,value,PASS
+aggregate_ratio,all single,ratio_late,0.10620238705080874,0.10620238705080874,0.0,value,PASS
+aggregate_ratio,all single,pct_change,-49.71819084095138,-49.71819084095138,0.0,value,PASS
+aggregate_ratio,normal pooled,ratio_early,0.16773542998109722,0.16773542998109722,0.0,value,PASS
+aggregate_ratio,normal pooled,ratio_late,0.1075841705323346,0.1075841705323346,0.0,value,PASS
+aggregate_ratio,normal pooled,pct_change,-35.86079545361485,-35.86079545361485,0.0,value,PASS
+aggregate_ratio,normal single,ratio_early,0.20945477258641004,0.20945477258641004,0.0,value,PASS
+aggregate_ratio,normal single,ratio_late,0.1091638711417542,0.1091638711417542,0.0,value,PASS
+aggregate_ratio,normal single,pct_change,-47.881888870916555,-47.881888870916555,0.0,value,PASS
+aggregate_ratio,excl_gear pooled,ratio_early,0.17099926684541483,0.17099926684541483,0.0,value,PASS
+aggregate_ratio,excl_gear pooled,ratio_late,0.10622761863710549,0.10622761863710549,0.0,value,PASS
+aggregate_ratio,excl_gear pooled,pct_change,-37.878319248505086,-37.878319248505086,0.0,value,PASS
+aggregate_ratio,excl_gear single,ratio_early,0.21121433143917967,0.21121433143917967,0.0,value,PASS
+aggregate_ratio,excl_gear single,ratio_late,0.10620238705080874,0.10620238705080874,0.0,value,PASS
+aggregate_ratio,excl_gear single,pct_change,-49.71819084095138,-49.71819084095138,0.0,value,PASS
+coverage_year_category,2006 Collection,records,34.0,34.0,0.0,count,PASS
+coverage_year_category,2006 Collection,priced,0.0,0.0,0.0,count,PASS
+coverage_year_category,2006 Extended,records,4.0,4.0,0.0,count,PASS
+coverage_year_category,2006 Extended,priced,0.0,0.0,0.0,count,PASS
+coverage_year_category,2006 Gear,records,160.0,160.0,0.0,count,PASS
+coverage_year_category,2006 Gear,priced,42.0,42.0,0.0,count,PASS
+coverage_year_category,2006 Normal,records,257.0,257.0,0.0,count,PASS
+coverage_year_category,2006 Normal,priced,92.0,92.0,0.0,count,PASS
+coverage_year_category,2006 Other,records,14.0,14.0,0.0,count,PASS
+coverage_year_category,2006 Other,priced,5.0,5.0,0.0,count,PASS
+coverage_year_category,2006 Random,records,1.0,1.0,0.0,count,PASS
+coverage_year_category,2006 Random,priced,0.0,0.0,0.0,count,PASS
+coverage_year_category,2007 Book,records,3.0,3.0,0.0,count,PASS
+coverage_year_category,2007 Book,priced,0.0,0.0,0.0,count,PASS
+coverage_year_category,2007 Collection,records,20.0,20.0,0.0,count,PASS
+coverage_year_category,2007 Collection,priced,2.0,2.0,0.0,count,PASS
+coverage_year_category,2007 Extended,records,3.0,3.0,0.0,count,PASS
+coverage_year_category,2007 Extended,priced,1.0,1.0,0.0,count,PASS
+coverage_year_category,2007 Gear,records,183.0,183.0,0.0,count,PASS
+coverage_year_category,2007 Gear,priced,122.0,122.0,0.0,count,PASS
+coverage_year_category,2007 Normal,records,232.0,232.0,0.0,count,PASS
+coverage_year_category,2007 Normal,priced,168.0,168.0,0.0,count,PASS
+coverage_year_category,2007 Other,records,10.0,10.0,0.0,count,PASS
+coverage_year_category,2007 Other,priced,5.0,5.0,0.0,count,PASS
+coverage_year_category,2008 Book,records,11.0,11.0,0.0,count,PASS
+coverage_year_category,2008 Book,priced,0.0,0.0,0.0,count,PASS
+coverage_year_category,2008 Collection,records,26.0,26.0,0.0,count,PASS
+coverage_year_category,2008 Collection,priced,0.0,0.0,0.0,count,PASS
+coverage_year_category,2008 Extended,records,4.0,4.0,0.0,count,PASS
+coverage_year_category,2008 Extended,priced,3.0,3.0,0.0,count,PASS
+coverage_year_category,2008 Gear,records,131.0,131.0,0.0,count,PASS
+coverage_year_category,2008 Gear,priced,71.0,71.0,0.0,count,PASS
+coverage_year_category,2008 Normal,records,258.0,258.0,0.0,count,PASS
+coverage_year_category,2008 Normal,priced,205.0,205.0,0.0,count,PASS
+coverage_year_category,2008 Other,records,15.0,15.0,0.0,count,PASS
+coverage_year_category,2008 Other,priced,0.0,0.0,0.0,count,PASS
+coverage_year_category,2009 Book,records,12.0,12.0,0.0,count,PASS
+coverage_year_category,2009 Book,priced,1.0,1.0,0.0,count,PASS
+coverage_year_category,2009 Collection,records,19.0,19.0,0.0,count,PASS
+coverage_year_category,2009 Collection,priced,0.0,0.0,0.0,count,PASS
+coverage_year_category,2009 Extended,records,13.0,13.0,0.0,count,PASS
+coverage_year_category,2009 Extended,priced,7.0,7.0,0.0,count,PASS
+coverage_year_category,2009 Gear,records,124.0,124.0,0.0,count,PASS
+coverage_year_category,2009 Gear,priced,94.0,94.0,0.0,count,PASS
+coverage_year_category,2009 Normal,records,270.0,270.0,0.0,count,PASS
+coverage_year_category,2009 Normal,priced,216.0,216.0,0.0,count,PASS
+coverage_year_category,2009 Other,records,52.0,52.0,0.0,count,PASS
+coverage_year_category,2009 Other,priced,0.0,0.0,0.0,count,PASS
+coverage_year_category,2010 Book,records,16.0,16.0,0.0,count,PASS
+coverage_year_category,2010 Book,priced,1.0,1.0,0.0,count,PASS
+coverage_year_category,2010 Collection,records,23.0,23.0,0.0,count,PASS
+coverage_year_category,2010 Collection,priced,1.0,1.0,0.0,count,PASS
+coverage_year_category,2010 Extended,records,13.0,13.0,0.0,count,PASS
+coverage_year_category,2010 Extended,priced,4.0,4.0,0.0,count,PASS
+coverage_year_category,2010 Gear,records,111.0,111.0,0.0,count,PASS
+coverage_year_category,2010 Gear,priced,83.0,83.0,0.0,count,PASS
+coverage_year_category,2010 Normal,records,334.0,334.0,0.0,count,PASS
+coverage_year_category,2010 Normal,priced,250.0,250.0,0.0,count,PASS
+coverage_year_category,2010 Other,records,34.0,34.0,0.0,count,PASS
+coverage_year_category,2010 Other,priced,0.0,0.0,0.0,count,PASS
+coverage_year_category,2010 Random,records,3.0,3.0,0.0,count,PASS
+coverage_year_category,2010 Random,priced,2.0,2.0,0.0,count,PASS
+coverage_year_category,2011 Book,records,12.0,12.0,0.0,count,PASS
+coverage_year_category,2011 Book,priced,3.0,3.0,0.0,count,PASS
+coverage_year_category,2011 Collection,records,26.0,26.0,0.0,count,PASS
+coverage_year_category,2011 Collection,priced,0.0,0.0,0.0,count,PASS
+coverage_year_category,2011 Extended,records,21.0,21.0,0.0,count,PASS
+coverage_year_category,2011 Extended,priced,15.0,15.0,0.0,count,PASS
+coverage_year_category,2011 Gear,records,135.0,135.0,0.0,count,PASS
+coverage_year_category,2011 Gear,priced,98.0,98.0,0.0,count,PASS
+coverage_year_category,2011 Normal,records,354.0,354.0,0.0,count,PASS
+coverage_year_category,2011 Normal,priced,287.0,287.0,0.0,count,PASS
+coverage_year_category,2011 Other,records,47.0,47.0,0.0,count,PASS
+coverage_year_category,2011 Other,priced,0.0,0.0,0.0,count,PASS
+coverage_year_category,2011 Random,records,3.0,3.0,0.0,count,PASS
+coverage_year_category,2011 Random,priced,3.0,3.0,0.0,count,PASS
+coverage_year_category,2012 Book,records,23.0,23.0,0.0,count,PASS
+coverage_year_category,2012 Book,priced,0.0,0.0,0.0,count,PASS
+coverage_year_category,2012 Collection,records,31.0,31.0,0.0,count,PASS
+coverage_year_category,2012 Collection,priced,0.0,0.0,0.0,count,PASS
+coverage_year_category,2012 Extended,records,33.0,33.0,0.0,count,PASS
+coverage_year_category,2012 Extended,priced,9.0,9.0,0.0,count,PASS
+coverage_year_category,2012 Gear,records,149.0,149.0,0.0,count,PASS
+coverage_year_category,2012 Gear,priced,101.0,101.0,0.0,count,PASS
+coverage_year_category,2012 Normal,records,419.0,419.0,0.0,count,PASS
+coverage_year_category,2012 Normal,priced,268.0,268.0,0.0,count,PASS
+coverage_year_category,2012 Other,records,45.0,45.0,0.0,count,PASS
+coverage_year_category,2012 Other,priced,0.0,0.0,0.0,count,PASS
+coverage_year_category,2012 Random,records,6.0,6.0,0.0,count,PASS
+coverage_year_category,2012 Random,priced,0.0,0.0,0.0,count,PASS
+coverage_year_category,2013 Book,records,34.0,34.0,0.0,count,PASS
+coverage_year_category,2013 Book,priced,3.0,3.0,0.0,count,PASS
+coverage_year_category,2013 Collection,records,27.0,27.0,0.0,count,PASS
+coverage_year_category,2013 Collection,priced,0.0,0.0,0.0,count,PASS
+coverage_year_category,2013 Extended,records,33.0,33.0,0.0,count,PASS
+coverage_year_category,2013 Extended,priced,16.0,16.0,0.0,count,PASS
+coverage_year_category,2013 Gear,records,131.0,131.0,0.0,count,PASS
+coverage_year_category,2013 Gear,priced,103.0,103.0,0.0,count,PASS
+coverage_year_category,2013 Normal,records,438.0,438.0,0.0,count,PASS
+coverage_year_category,2013 Normal,priced,294.0,294.0,0.0,count,PASS
+coverage_year_category,2013 Other,records,44.0,44.0,0.0,count,PASS
+coverage_year_category,2013 Other,priced,0.0,0.0,0.0,count,PASS
+coverage_year_category,2013 Random,records,4.0,4.0,0.0,count,PASS
+coverage_year_category,2013 Random,priced,0.0,0.0,0.0,count,PASS
+coverage_year_category,2014 Book,records,37.0,37.0,0.0,count,PASS
+coverage_year_category,2014 Book,priced,3.0,3.0,0.0,count,PASS
+coverage_year_category,2014 Collection,records,23.0,23.0,0.0,count,PASS
+coverage_year_category,2014 Collection,priced,2.0,2.0,0.0,count,PASS
+coverage_year_category,2014 Extended,records,38.0,38.0,0.0,count,PASS
+coverage_year_category,2014 Extended,priced,11.0,11.0,0.0,count,PASS
+coverage_year_category,2014 Gear,records,152.0,152.0,0.0,count,PASS
+coverage_year_category,2014 Gear,priced,111.0,111.0,0.0,count,PASS
+coverage_year_category,2014 Normal,records,469.0,469.0,0.0,count,PASS
+coverage_year_category,2014 Normal,priced,321.0,321.0,0.0,count,PASS
+coverage_year_category,2014 Other,records,44.0,44.0,0.0,count,PASS
+coverage_year_category,2014 Other,priced,0.0,0.0,0.0,count,PASS
+coverage_year_category,2014 Random,records,4.0,4.0,0.0,count,PASS
+coverage_year_category,2014 Random,priced,0.0,0.0,0.0,count,PASS
+coverage_year_category,2015 Book,records,48.0,48.0,0.0,count,PASS
+coverage_year_category,2015 Book,priced,5.0,5.0,0.0,count,PASS
+coverage_year_category,2015 Collection,records,26.0,26.0,0.0,count,PASS
+coverage_year_category,2015 Collection,priced,6.0,6.0,0.0,count,PASS
+coverage_year_category,2015 Extended,records,50.0,50.0,0.0,count,PASS
+coverage_year_category,2015 Extended,priced,5.0,5.0,0.0,count,PASS
+coverage_year_category,2015 Gear,records,124.0,124.0,0.0,count,PASS
+coverage_year_category,2015 Gear,priced,80.0,80.0,0.0,count,PASS
+coverage_year_category,2015 Normal,records,500.0,500.0,0.0,count,PASS
+coverage_year_category,2015 Normal,priced,369.0,369.0,0.0,count,PASS
+coverage_year_category,2015 Other,records,71.0,71.0,0.0,count,PASS
+coverage_year_category,2015 Other,priced,0.0,0.0,0.0,count,PASS
+coverage_year_category,2015 Random,records,4.0,4.0,0.0,count,PASS
+coverage_year_category,2015 Random,priced,0.0,0.0,0.0,count,PASS
+coverage_year_category,2016 Book,records,52.0,52.0,0.0,count,PASS
+coverage_year_category,2016 Book,priced,0.0,0.0,0.0,count,PASS
+coverage_year_category,2016 Collection,records,22.0,22.0,0.0,count,PASS
+coverage_year_category,2016 Collection,priced,0.0,0.0,0.0,count,PASS
+coverage_year_category,2016 Extended,records,47.0,47.0,0.0,count,PASS
+coverage_year_category,2016 Extended,priced,9.0,9.0,0.0,count,PASS
+coverage_year_category,2016 Gear,records,117.0,117.0,0.0,count,PASS
+coverage_year_category,2016 Gear,priced,83.0,83.0,0.0,count,PASS
+coverage_year_category,2016 Normal,records,531.0,531.0,0.0,count,PASS
+coverage_year_category,2016 Normal,priced,373.0,373.0,0.0,count,PASS
+coverage_year_category,2016 Other,records,74.0,74.0,0.0,count,PASS
+coverage_year_category,2016 Other,priced,0.0,0.0,0.0,count,PASS
+coverage_year_category,2016 Random,records,5.0,5.0,0.0,count,PASS
+coverage_year_category,2016 Random,priced,0.0,0.0,0.0,count,PASS
+coverage_year_category,2017 Book,records,49.0,49.0,0.0,count,PASS
+coverage_year_category,2017 Book,priced,0.0,0.0,0.0,count,PASS
+coverage_year_category,2017 Collection,records,15.0,15.0,0.0,count,PASS
+coverage_year_category,2017 Collection,priced,3.0,3.0,0.0,count,PASS
+coverage_year_category,2017 Extended,records,39.0,39.0,0.0,count,PASS
+coverage_year_category,2017 Extended,priced,8.0,8.0,0.0,count,PASS
+coverage_year_category,2017 Gear,records,153.0,153.0,0.0,count,PASS
+coverage_year_category,2017 Gear,priced,119.0,119.0,0.0,count,PASS
+coverage_year_category,2017 Normal,records,514.0,514.0,0.0,count,PASS
+coverage_year_category,2017 Normal,priced,363.0,363.0,0.0,count,PASS
+coverage_year_category,2017 Other,records,88.0,88.0,0.0,count,PASS
+coverage_year_category,2017 Other,priced,0.0,0.0,0.0,count,PASS
+coverage_year_category,2017 Random,records,4.0,4.0,0.0,count,PASS
+coverage_year_category,2017 Random,priced,0.0,0.0,0.0,count,PASS
+coverage_year_category,2018 Book,records,55.0,55.0,0.0,count,PASS
+coverage_year_category,2018 Book,priced,1.0,1.0,0.0,count,PASS
+coverage_year_category,2018 Collection,records,16.0,16.0,0.0,count,PASS
+coverage_year_category,2018 Collection,priced,2.0,2.0,0.0,count,PASS
+coverage_year_category,2018 Extended,records,54.0,54.0,0.0,count,PASS
+coverage_year_category,2018 Extended,priced,16.0,16.0,0.0,count,PASS
+coverage_year_category,2018 Gear,records,103.0,103.0,0.0,count,PASS
+coverage_year_category,2018 Gear,priced,76.0,76.0,0.0,count,PASS
+coverage_year_category,2018 Normal,records,521.0,521.0,0.0,count,PASS
+coverage_year_category,2018 Normal,priced,369.0,369.0,0.0,count,PASS
+coverage_year_category,2018 Other,records,78.0,78.0,0.0,count,PASS
+coverage_year_category,2018 Other,priced,0.0,0.0,0.0,count,PASS
+coverage_year_category,2018 Random,records,5.0,5.0,0.0,count,PASS
+coverage_year_category,2018 Random,priced,0.0,0.0,0.0,count,PASS
+coverage_year_category,2019 Book,records,51.0,51.0,0.0,count,PASS
+coverage_year_category,2019 Book,priced,0.0,0.0,0.0,count,PASS
+coverage_year_category,2019 Collection,records,12.0,12.0,0.0,count,PASS
+coverage_year_category,2019 Collection,priced,3.0,3.0,0.0,count,PASS
+coverage_year_category,2019 Extended,records,35.0,35.0,0.0,count,PASS
+coverage_year_category,2019 Extended,priced,8.0,8.0,0.0,count,PASS
+coverage_year_category,2019 Gear,records,152.0,152.0,0.0,count,PASS
+coverage_year_category,2019 Gear,priced,100.0,100.0,0.0,count,PASS
+coverage_year_category,2019 Normal,records,482.0,482.0,0.0,count,PASS
+coverage_year_category,2019 Normal,priced,338.0,338.0,0.0,count,PASS
+coverage_year_category,2019 Other,records,115.0,115.0,0.0,count,PASS
+coverage_year_category,2019 Other,priced,0.0,0.0,0.0,count,PASS
+coverage_year_category,2019 Random,records,4.0,4.0,0.0,count,PASS
+coverage_year_category,2019 Random,priced,0.0,0.0,0.0,count,PASS
+coverage_year_category,2020 Book,records,40.0,40.0,0.0,count,PASS
+coverage_year_category,2020 Book,priced,0.0,0.0,0.0,count,PASS
+coverage_year_category,2020 Collection,records,19.0,19.0,0.0,count,PASS
+coverage_year_category,2020 Collection,priced,2.0,2.0,0.0,count,PASS
+coverage_year_category,2020 Extended,records,38.0,38.0,0.0,count,PASS
+coverage_year_category,2020 Extended,priced,7.0,7.0,0.0,count,PASS
+coverage_year_category,2020 Gear,records,144.0,144.0,0.0,count,PASS
+coverage_year_category,2020 Gear,priced,91.0,91.0,0.0,count,PASS
+coverage_year_category,2020 Normal,records,514.0,514.0,0.0,count,PASS
+coverage_year_category,2020 Normal,priced,377.0,377.0,0.0,count,PASS
+coverage_year_category,2020 Other,records,101.0,101.0,0.0,count,PASS
+coverage_year_category,2020 Other,priced,0.0,0.0,0.0,count,PASS
+coverage_year_category,2020 Random,records,4.0,4.0,0.0,count,PASS
+coverage_year_category,2020 Random,priced,0.0,0.0,0.0,count,PASS
+coverage_year_category,2021 Book,records,43.0,43.0,0.0,count,PASS
+coverage_year_category,2021 Book,priced,0.0,0.0,0.0,count,PASS
+coverage_year_category,2021 Collection,records,30.0,30.0,0.0,count,PASS
+coverage_year_category,2021 Collection,priced,8.0,8.0,0.0,count,PASS
+coverage_year_category,2021 Extended,records,45.0,45.0,0.0,count,PASS
+coverage_year_category,2021 Extended,priced,0.0,0.0,0.0,count,PASS
+coverage_year_category,2021 Gear,records,183.0,183.0,0.0,count,PASS
+coverage_year_category,2021 Gear,priced,100.0,100.0,0.0,count,PASS
+coverage_year_category,2021 Normal,records,552.0,552.0,0.0,count,PASS
+coverage_year_category,2021 Normal,priced,408.0,408.0,0.0,count,PASS
+coverage_year_category,2021 Other,records,92.0,92.0,0.0,count,PASS
+coverage_year_category,2021 Other,priced,0.0,0.0,0.0,count,PASS
+coverage_year_category,2021 Random,records,8.0,8.0,0.0,count,PASS
+coverage_year_category,2021 Random,priced,1.0,1.0,0.0,count,PASS
+coverage_year_category,2022 Book,records,43.0,43.0,0.0,count,PASS
+coverage_year_category,2022 Book,priced,1.0,1.0,0.0,count,PASS
+coverage_year_category,2022 Collection,records,17.0,17.0,0.0,count,PASS
+coverage_year_category,2022 Collection,priced,4.0,4.0,0.0,count,PASS
+coverage_year_category,2022 Extended,records,33.0,33.0,0.0,count,PASS
+coverage_year_category,2022 Extended,priced,0.0,0.0,0.0,count,PASS
+coverage_year_category,2022 Gear,records,268.0,268.0,0.0,count,PASS
+coverage_year_category,2022 Gear,priced,160.0,160.0,0.0,count,PASS
+coverage_year_category,2022 Normal,records,502.0,502.0,0.0,count,PASS
+coverage_year_category,2022 Normal,priced,387.0,387.0,0.0,count,PASS
+coverage_year_category,2022 Other,records,102.0,102.0,0.0,count,PASS
+coverage_year_category,2022 Other,priced,0.0,0.0,0.0,count,PASS
+coverage_year_category,2022 Random,records,8.0,8.0,0.0,count,PASS
+coverage_year_category,2022 Random,priced,2.0,2.0,0.0,count,PASS
+coverage_year_category,2023 Book,records,41.0,41.0,0.0,count,PASS
+coverage_year_category,2023 Book,priced,4.0,4.0,0.0,count,PASS
+coverage_year_category,2023 Collection,records,20.0,20.0,0.0,count,PASS
+coverage_year_category,2023 Collection,priced,2.0,2.0,0.0,count,PASS
+coverage_year_category,2023 Extended,records,65.0,65.0,0.0,count,PASS
+coverage_year_category,2023 Extended,priced,0.0,0.0,0.0,count,PASS
+coverage_year_category,2023 Gear,records,162.0,162.0,0.0,count,PASS
+coverage_year_category,2023 Gear,priced,76.0,76.0,0.0,count,PASS
+coverage_year_category,2023 Normal,records,522.0,522.0,0.0,count,PASS
+coverage_year_category,2023 Normal,priced,401.0,401.0,0.0,count,PASS
+coverage_year_category,2023 Other,records,117.0,117.0,0.0,count,PASS
+coverage_year_category,2023 Other,priced,0.0,0.0,0.0,count,PASS
+coverage_year_category,2023 Random,records,7.0,7.0,0.0,count,PASS
+coverage_year_category,2023 Random,priced,7.0,7.0,0.0,count,PASS
+coverage_year_category,2024 Book,records,39.0,39.0,0.0,count,PASS
+coverage_year_category,2024 Book,priced,6.0,6.0,0.0,count,PASS
+coverage_year_category,2024 Collection,records,19.0,19.0,0.0,count,PASS
+coverage_year_category,2024 Collection,priced,1.0,1.0,0.0,count,PASS
+coverage_year_category,2024 Extended,records,67.0,67.0,0.0,count,PASS
+coverage_year_category,2024 Extended,priced,10.0,10.0,0.0,count,PASS
+coverage_year_category,2024 Gear,records,170.0,170.0,0.0,count,PASS
+coverage_year_category,2024 Gear,priced,107.0,107.0,0.0,count,PASS
+coverage_year_category,2024 Normal,records,530.0,530.0,0.0,count,PASS
+coverage_year_category,2024 Normal,priced,420.0,420.0,0.0,count,PASS
+coverage_year_category,2024 Other,records,113.0,113.0,0.0,count,PASS
+coverage_year_category,2024 Other,priced,0.0,0.0,0.0,count,PASS
+coverage_year_category,2024 Random,records,6.0,6.0,0.0,count,PASS
+coverage_year_category,2024 Random,priced,6.0,6.0,0.0,count,PASS
+coverage_year_category,2025 Book,records,36.0,36.0,0.0,count,PASS
+coverage_year_category,2025 Book,priced,7.0,7.0,0.0,count,PASS
+coverage_year_category,2025 Collection,records,17.0,17.0,0.0,count,PASS
+coverage_year_category,2025 Collection,priced,0.0,0.0,0.0,count,PASS
+coverage_year_category,2025 Extended,records,124.0,124.0,0.0,count,PASS
+coverage_year_category,2025 Extended,priced,17.0,17.0,0.0,count,PASS
+coverage_year_category,2025 Gear,records,212.0,212.0,0.0,count,PASS
+coverage_year_category,2025 Gear,priced,156.0,156.0,0.0,count,PASS
+coverage_year_category,2025 Normal,records,569.0,569.0,0.0,count,PASS
+coverage_year_category,2025 Normal,priced,445.0,445.0,0.0,count,PASS
+coverage_year_category,2025 Other,records,115.0,115.0,0.0,count,PASS
+coverage_year_category,2025 Other,priced,0.0,0.0,0.0,count,PASS
+coverage_year_category,2025 Random,records,6.0,6.0,0.0,count,PASS
+coverage_year_category,2025 Random,priced,6.0,6.0,0.0,count,PASS
+coverage_year_category,all,row count,136.0,136.0,0.0,count,PASS
+coverage_year_band,2006 1-49,records,95.0,95.0,0.0,count,PASS
+coverage_year_band,2006 1-49,priced,34.0,34.0,0.0,count,PASS
+coverage_year_band,2006 1000+,records,17.0,17.0,0.0,count,PASS
+coverage_year_band,2006 1000+,priced,8.0,8.0,0.0,count,PASS
+coverage_year_band,2006 200-499,records,51.0,51.0,0.0,count,PASS
+coverage_year_band,2006 200-499,priced,14.0,14.0,0.0,count,PASS
+coverage_year_band,2006 50-199,records,92.0,92.0,0.0,count,PASS
+coverage_year_band,2006 50-199,priced,21.0,21.0,0.0,count,PASS
+coverage_year_band,2006 500-999,records,43.0,43.0,0.0,count,PASS
+coverage_year_band,2006 500-999,priced,20.0,20.0,0.0,count,PASS
+coverage_year_band,2006 unknown/zero,records,172.0,172.0,0.0,count,PASS
+coverage_year_band,2006 unknown/zero,priced,42.0,42.0,0.0,count,PASS
+coverage_year_band,2007 1-49,records,77.0,77.0,0.0,count,PASS
+coverage_year_band,2007 1-49,priced,39.0,39.0,0.0,count,PASS
+coverage_year_band,2007 1000+,records,21.0,21.0,0.0,count,PASS
+coverage_year_band,2007 1000+,priced,12.0,12.0,0.0,count,PASS
+coverage_year_band,2007 200-499,records,53.0,53.0,0.0,count,PASS
+coverage_year_band,2007 200-499,priced,44.0,44.0,0.0,count,PASS
+coverage_year_band,2007 50-199,records,71.0,71.0,0.0,count,PASS
+coverage_year_band,2007 50-199,priced,50.0,50.0,0.0,count,PASS
+coverage_year_band,2007 500-999,records,42.0,42.0,0.0,count,PASS
+coverage_year_band,2007 500-999,priced,31.0,31.0,0.0,count,PASS
+coverage_year_band,2007 unknown/zero,records,187.0,187.0,0.0,count,PASS
+coverage_year_band,2007 unknown/zero,priced,122.0,122.0,0.0,count,PASS
+coverage_year_band,2008 1-49,records,81.0,81.0,0.0,count,PASS
+coverage_year_band,2008 1-49,priced,43.0,43.0,0.0,count,PASS
+coverage_year_band,2008 1000+,records,17.0,17.0,0.0,count,PASS
+coverage_year_band,2008 1000+,priced,12.0,12.0,0.0,count,PASS
+coverage_year_band,2008 200-499,records,59.0,59.0,0.0,count,PASS
+coverage_year_band,2008 200-499,priced,53.0,53.0,0.0,count,PASS
+coverage_year_band,2008 50-199,records,102.0,102.0,0.0,count,PASS
+coverage_year_band,2008 50-199,priced,65.0,65.0,0.0,count,PASS
+coverage_year_band,2008 500-999,records,46.0,46.0,0.0,count,PASS
+coverage_year_band,2008 500-999,priced,35.0,35.0,0.0,count,PASS
+coverage_year_band,2008 unknown/zero,records,140.0,140.0,0.0,count,PASS
+coverage_year_band,2008 unknown/zero,priced,71.0,71.0,0.0,count,PASS
+coverage_year_band,2009 1-49,records,93.0,93.0,0.0,count,PASS
+coverage_year_band,2009 1-49,priced,51.0,51.0,0.0,count,PASS
+coverage_year_band,2009 1000+,records,16.0,16.0,0.0,count,PASS
+coverage_year_band,2009 1000+,priced,11.0,11.0,0.0,count,PASS
+coverage_year_band,2009 200-499,records,70.0,70.0,0.0,count,PASS
+coverage_year_band,2009 200-499,priced,60.0,60.0,0.0,count,PASS
+coverage_year_band,2009 50-199,records,116.0,116.0,0.0,count,PASS
+coverage_year_band,2009 50-199,priced,74.0,74.0,0.0,count,PASS
+coverage_year_band,2009 500-999,records,36.0,36.0,0.0,count,PASS
+coverage_year_band,2009 500-999,priced,28.0,28.0,0.0,count,PASS
+coverage_year_band,2009 unknown/zero,records,159.0,159.0,0.0,count,PASS
+coverage_year_band,2009 unknown/zero,priced,94.0,94.0,0.0,count,PASS
+coverage_year_band,2010 1-49,records,151.0,151.0,0.0,count,PASS
+coverage_year_band,2010 1-49,priced,95.0,95.0,0.0,count,PASS
+coverage_year_band,2010 1000+,records,20.0,20.0,0.0,count,PASS
+coverage_year_band,2010 1000+,priced,12.0,12.0,0.0,count,PASS
+coverage_year_band,2010 200-499,records,65.0,65.0,0.0,count,PASS
+coverage_year_band,2010 200-499,priced,48.0,48.0,0.0,count,PASS
+coverage_year_band,2010 50-199,records,105.0,105.0,0.0,count,PASS
+coverage_year_band,2010 50-199,priced,69.0,69.0,0.0,count,PASS
+coverage_year_band,2010 500-999,records,41.0,41.0,0.0,count,PASS
+coverage_year_band,2010 500-999,priced,31.0,31.0,0.0,count,PASS
+coverage_year_band,2010 unknown/zero,records,152.0,152.0,0.0,count,PASS
+coverage_year_band,2010 unknown/zero,priced,86.0,86.0,0.0,count,PASS
+coverage_year_band,2011 1-49,records,182.0,182.0,0.0,count,PASS
+coverage_year_band,2011 1-49,priced,123.0,123.0,0.0,count,PASS
+coverage_year_band,2011 1000+,records,18.0,18.0,0.0,count,PASS
+coverage_year_band,2011 1000+,priced,14.0,14.0,0.0,count,PASS
+coverage_year_band,2011 200-499,records,67.0,67.0,0.0,count,PASS
+coverage_year_band,2011 200-499,priced,56.0,56.0,0.0,count,PASS
+coverage_year_band,2011 50-199,records,132.0,132.0,0.0,count,PASS
+coverage_year_band,2011 50-199,priced,85.0,85.0,0.0,count,PASS
+coverage_year_band,2011 500-999,records,38.0,38.0,0.0,count,PASS
+coverage_year_band,2011 500-999,priced,26.0,26.0,0.0,count,PASS
+coverage_year_band,2011 unknown/zero,records,161.0,161.0,0.0,count,PASS
+coverage_year_band,2011 unknown/zero,priced,102.0,102.0,0.0,count,PASS
+coverage_year_band,2012 1-49,records,234.0,234.0,0.0,count,PASS
+coverage_year_band,2012 1-49,priced,61.0,61.0,0.0,count,PASS
+coverage_year_band,2012 1000+,records,17.0,17.0,0.0,count,PASS
+coverage_year_band,2012 1000+,priced,13.0,13.0,0.0,count,PASS
+coverage_year_band,2012 200-499,records,96.0,96.0,0.0,count,PASS
+coverage_year_band,2012 200-499,priced,79.0,79.0,0.0,count,PASS
+coverage_year_band,2012 50-199,records,142.0,142.0,0.0,count,PASS
+coverage_year_band,2012 50-199,priced,96.0,96.0,0.0,count,PASS
+coverage_year_band,2012 500-999,records,38.0,38.0,0.0,count,PASS
+coverage_year_band,2012 500-999,priced,28.0,28.0,0.0,count,PASS
+coverage_year_band,2012 unknown/zero,records,179.0,179.0,0.0,count,PASS
+coverage_year_band,2012 unknown/zero,priced,101.0,101.0,0.0,count,PASS
+coverage_year_band,2013 1-49,records,212.0,212.0,0.0,count,PASS
+coverage_year_band,2013 1-49,priced,74.0,74.0,0.0,count,PASS
+coverage_year_band,2013 1000+,records,24.0,24.0,0.0,count,PASS
+coverage_year_band,2013 1000+,priced,19.0,19.0,0.0,count,PASS
+coverage_year_band,2013 200-499,records,98.0,98.0,0.0,count,PASS
+coverage_year_band,2013 200-499,priced,81.0,81.0,0.0,count,PASS
+coverage_year_band,2013 50-199,records,150.0,150.0,0.0,count,PASS
+coverage_year_band,2013 50-199,priced,104.0,104.0,0.0,count,PASS
+coverage_year_band,2013 500-999,records,44.0,44.0,0.0,count,PASS
+coverage_year_band,2013 500-999,priced,34.0,34.0,0.0,count,PASS
+coverage_year_band,2013 unknown/zero,records,183.0,183.0,0.0,count,PASS
+coverage_year_band,2013 unknown/zero,priced,104.0,104.0,0.0,count,PASS
+coverage_year_band,2014 1-49,records,201.0,201.0,0.0,count,PASS
+coverage_year_band,2014 1-49,priced,47.0,47.0,0.0,count,PASS
+coverage_year_band,2014 1000+,records,26.0,26.0,0.0,count,PASS
+coverage_year_band,2014 1000+,priced,19.0,19.0,0.0,count,PASS
+coverage_year_band,2014 200-499,records,111.0,111.0,0.0,count,PASS
+coverage_year_band,2014 200-499,priced,99.0,99.0,0.0,count,PASS
+coverage_year_band,2014 50-199,records,184.0,184.0,0.0,count,PASS
+coverage_year_band,2014 50-199,priced,133.0,133.0,0.0,count,PASS
+coverage_year_band,2014 500-999,records,47.0,47.0,0.0,count,PASS
+coverage_year_band,2014 500-999,priced,39.0,39.0,0.0,count,PASS
+coverage_year_band,2014 unknown/zero,records,198.0,198.0,0.0,count,PASS
+coverage_year_band,2014 unknown/zero,priced,111.0,111.0,0.0,count,PASS
+coverage_year_band,2015 1-49,records,234.0,234.0,0.0,count,PASS
+coverage_year_band,2015 1-49,priced,53.0,53.0,0.0,count,PASS
+coverage_year_band,2015 1000+,records,27.0,27.0,0.0,count,PASS
+coverage_year_band,2015 1000+,priced,21.0,21.0,0.0,count,PASS
+coverage_year_band,2015 200-499,records,111.0,111.0,0.0,count,PASS
+coverage_year_band,2015 200-499,priced,95.0,95.0,0.0,count,PASS
+coverage_year_band,2015 50-199,records,209.0,209.0,0.0,count,PASS
+coverage_year_band,2015 50-199,priced,160.0,160.0,0.0,count,PASS
+coverage_year_band,2015 500-999,records,62.0,62.0,0.0,count,PASS
+coverage_year_band,2015 500-999,priced,53.0,53.0,0.0,count,PASS
+coverage_year_band,2015 unknown/zero,records,180.0,180.0,0.0,count,PASS
+coverage_year_band,2015 unknown/zero,priced,83.0,83.0,0.0,count,PASS
+coverage_year_band,2016 1-49,records,255.0,255.0,0.0,count,PASS
+coverage_year_band,2016 1-49,priced,41.0,41.0,0.0,count,PASS
+coverage_year_band,2016 1000+,records,30.0,30.0,0.0,count,PASS
+coverage_year_band,2016 1000+,priced,25.0,25.0,0.0,count,PASS
+coverage_year_band,2016 200-499,records,100.0,100.0,0.0,count,PASS
+coverage_year_band,2016 200-499,priced,87.0,87.0,0.0,count,PASS
+coverage_year_band,2016 50-199,records,215.0,215.0,0.0,count,PASS
+coverage_year_band,2016 50-199,priced,174.0,174.0,0.0,count,PASS
+coverage_year_band,2016 500-999,records,64.0,64.0,0.0,count,PASS
+coverage_year_band,2016 500-999,priced,55.0,55.0,0.0,count,PASS
+coverage_year_band,2016 unknown/zero,records,184.0,184.0,0.0,count,PASS
+coverage_year_band,2016 unknown/zero,priced,83.0,83.0,0.0,count,PASS
+coverage_year_band,2017 1-49,records,218.0,218.0,0.0,count,PASS
+coverage_year_band,2017 1-49,priced,31.0,31.0,0.0,count,PASS
+coverage_year_band,2017 1000+,records,36.0,36.0,0.0,count,PASS
+coverage_year_band,2017 1000+,priced,33.0,33.0,0.0,count,PASS
+coverage_year_band,2017 200-499,records,122.0,122.0,0.0,count,PASS
+coverage_year_band,2017 200-499,priced,104.0,104.0,0.0,count,PASS
+coverage_year_band,2017 50-199,records,205.0,205.0,0.0,count,PASS
+coverage_year_band,2017 50-199,priced,151.0,151.0,0.0,count,PASS
+coverage_year_band,2017 500-999,records,58.0,58.0,0.0,count,PASS
+coverage_year_band,2017 500-999,priced,52.0,52.0,0.0,count,PASS
+coverage_year_band,2017 unknown/zero,records,223.0,223.0,0.0,count,PASS
+coverage_year_band,2017 unknown/zero,priced,122.0,122.0,0.0,count,PASS
+coverage_year_band,2018 1-49,records,248.0,248.0,0.0,count,PASS
+coverage_year_band,2018 1-49,priced,54.0,54.0,0.0,count,PASS
+coverage_year_band,2018 1000+,records,34.0,34.0,0.0,count,PASS
+coverage_year_band,2018 1000+,priced,28.0,28.0,0.0,count,PASS
+coverage_year_band,2018 200-499,records,125.0,125.0,0.0,count,PASS
+coverage_year_band,2018 200-499,priced,107.0,107.0,0.0,count,PASS
+coverage_year_band,2018 50-199,records,187.0,187.0,0.0,count,PASS
+coverage_year_band,2018 50-199,priced,139.0,139.0,0.0,count,PASS
+coverage_year_band,2018 500-999,records,61.0,61.0,0.0,count,PASS
+coverage_year_band,2018 500-999,priced,57.0,57.0,0.0,count,PASS
+coverage_year_band,2018 unknown/zero,records,177.0,177.0,0.0,count,PASS
+coverage_year_band,2018 unknown/zero,priced,79.0,79.0,0.0,count,PASS
+coverage_year_band,2019 1-49,records,230.0,230.0,0.0,count,PASS
+coverage_year_band,2019 1-49,priced,38.0,38.0,0.0,count,PASS
+coverage_year_band,2019 1000+,records,47.0,47.0,0.0,count,PASS
+coverage_year_band,2019 1000+,priced,36.0,36.0,0.0,count,PASS
+coverage_year_band,2019 200-499,records,115.0,115.0,0.0,count,PASS
+coverage_year_band,2019 200-499,priced,101.0,101.0,0.0,count,PASS
+coverage_year_band,2019 50-199,records,181.0,181.0,0.0,count,PASS
+coverage_year_band,2019 50-199,priced,121.0,121.0,0.0,count,PASS
+coverage_year_band,2019 500-999,records,61.0,61.0,0.0,count,PASS
+coverage_year_band,2019 500-999,priced,51.0,51.0,0.0,count,PASS
+coverage_year_band,2019 unknown/zero,records,217.0,217.0,0.0,count,PASS
+coverage_year_band,2019 unknown/zero,priced,102.0,102.0,0.0,count,PASS
+coverage_year_band,2020 1-49,records,257.0,257.0,0.0,count,PASS
+coverage_year_band,2020 1-49,priced,64.0,64.0,0.0,count,PASS
+coverage_year_band,2020 1000+,records,50.0,50.0,0.0,count,PASS
+coverage_year_band,2020 1000+,priced,48.0,48.0,0.0,count,PASS
+coverage_year_band,2020 200-499,records,131.0,131.0,0.0,count,PASS
+coverage_year_band,2020 200-499,priced,109.0,109.0,0.0,count,PASS
+coverage_year_band,2020 50-199,records,170.0,170.0,0.0,count,PASS
+coverage_year_band,2020 50-199,priced,107.0,107.0,0.0,count,PASS
+coverage_year_band,2020 500-999,records,59.0,59.0,0.0,count,PASS
+coverage_year_band,2020 500-999,priced,56.0,56.0,0.0,count,PASS
+coverage_year_band,2020 unknown/zero,records,193.0,193.0,0.0,count,PASS
+coverage_year_band,2020 unknown/zero,priced,93.0,93.0,0.0,count,PASS
+coverage_year_band,2021 1-49,records,237.0,237.0,0.0,count,PASS
+coverage_year_band,2021 1-49,priced,49.0,49.0,0.0,count,PASS
+coverage_year_band,2021 1000+,records,63.0,63.0,0.0,count,PASS
+coverage_year_band,2021 1000+,priced,57.0,57.0,0.0,count,PASS
+coverage_year_band,2021 200-499,records,151.0,151.0,0.0,count,PASS
+coverage_year_band,2021 200-499,priced,132.0,132.0,0.0,count,PASS
+coverage_year_band,2021 50-199,records,178.0,178.0,0.0,count,PASS
+coverage_year_band,2021 50-199,priced,105.0,105.0,0.0,count,PASS
+coverage_year_band,2021 500-999,records,80.0,80.0,0.0,count,PASS
+coverage_year_band,2021 500-999,priced,69.0,69.0,0.0,count,PASS
+coverage_year_band,2021 unknown/zero,records,244.0,244.0,0.0,count,PASS
+coverage_year_band,2021 unknown/zero,priced,105.0,105.0,0.0,count,PASS
+coverage_year_band,2022 1-49,records,206.0,206.0,0.0,count,PASS
+coverage_year_band,2022 1-49,priced,33.0,33.0,0.0,count,PASS
+coverage_year_band,2022 1000+,records,73.0,73.0,0.0,count,PASS
+coverage_year_band,2022 1000+,priced,65.0,65.0,0.0,count,PASS
+coverage_year_band,2022 200-499,records,130.0,130.0,0.0,count,PASS
+coverage_year_band,2022 200-499,priced,114.0,114.0,0.0,count,PASS
+coverage_year_band,2022 50-199,records,139.0,139.0,0.0,count,PASS
+coverage_year_band,2022 50-199,priced,88.0,88.0,0.0,count,PASS
+coverage_year_band,2022 500-999,records,98.0,98.0,0.0,count,PASS
+coverage_year_band,2022 500-999,priced,88.0,88.0,0.0,count,PASS
+coverage_year_band,2022 unknown/zero,records,327.0,327.0,0.0,count,PASS
+coverage_year_band,2022 unknown/zero,priced,166.0,166.0,0.0,count,PASS
+coverage_year_band,2023 1-49,records,199.0,199.0,0.0,count,PASS
+coverage_year_band,2023 1-49,priced,21.0,21.0,0.0,count,PASS
+coverage_year_band,2023 1000+,records,77.0,77.0,0.0,count,PASS
+coverage_year_band,2023 1000+,priced,68.0,68.0,0.0,count,PASS
+coverage_year_band,2023 200-499,records,156.0,156.0,0.0,count,PASS
+coverage_year_band,2023 200-499,priced,124.0,124.0,0.0,count,PASS
+coverage_year_band,2023 50-199,records,172.0,172.0,0.0,count,PASS
+coverage_year_band,2023 50-199,priced,94.0,94.0,0.0,count,PASS
+coverage_year_band,2023 500-999,records,100.0,100.0,0.0,count,PASS
+coverage_year_band,2023 500-999,priced,95.0,95.0,0.0,count,PASS
+coverage_year_band,2023 unknown/zero,records,230.0,230.0,0.0,count,PASS
+coverage_year_band,2023 unknown/zero,priced,88.0,88.0,0.0,count,PASS
+coverage_year_band,2024 1-49,records,199.0,199.0,0.0,count,PASS
+coverage_year_band,2024 1-49,priced,17.0,17.0,0.0,count,PASS
+coverage_year_band,2024 1000+,records,90.0,90.0,0.0,count,PASS
+coverage_year_band,2024 1000+,priced,84.0,84.0,0.0,count,PASS
+coverage_year_band,2024 200-499,records,167.0,167.0,0.0,count,PASS
+coverage_year_band,2024 200-499,priced,133.0,133.0,0.0,count,PASS
+coverage_year_band,2024 50-199,records,151.0,151.0,0.0,count,PASS
+coverage_year_band,2024 50-199,priced,90.0,90.0,0.0,count,PASS
+coverage_year_band,2024 500-999,records,115.0,115.0,0.0,count,PASS
+coverage_year_band,2024 500-999,priced,107.0,107.0,0.0,count,PASS
+coverage_year_band,2024 unknown/zero,records,222.0,222.0,0.0,count,PASS
+coverage_year_band,2024 unknown/zero,priced,119.0,119.0,0.0,count,PASS
+coverage_year_band,2025 1-49,records,217.0,217.0,0.0,count,PASS
+coverage_year_band,2025 1-49,priced,19.0,19.0,0.0,count,PASS
+coverage_year_band,2025 1000+,records,103.0,103.0,0.0,count,PASS
+coverage_year_band,2025 1000+,priced,94.0,94.0,0.0,count,PASS
+coverage_year_band,2025 200-499,records,181.0,181.0,0.0,count,PASS
+coverage_year_band,2025 200-499,priced,146.0,146.0,0.0,count,PASS
+coverage_year_band,2025 50-199,records,183.0,183.0,0.0,count,PASS
+coverage_year_band,2025 50-199,priced,91.0,91.0,0.0,count,PASS
+coverage_year_band,2025 500-999,records,124.0,124.0,0.0,count,PASS
+coverage_year_band,2025 500-999,priced,116.0,116.0,0.0,count,PASS
+coverage_year_band,2025 unknown/zero,records,271.0,271.0,0.0,count,PASS
+coverage_year_band,2025 unknown/zero,priced,165.0,165.0,0.0,count,PASS
+coverage_year_band,all,row count,120.0,120.0,0.0,count,PASS
+coverage_window_band,all early 1-49,records,253.0,253.0,0.0,count,PASS
+coverage_window_band,all early 1-49,priced,116.0,116.0,0.0,count,PASS
+coverage_window_band,all early 1000+,records,55.0,55.0,0.0,count,PASS
+coverage_window_band,all early 1000+,priced,32.0,32.0,0.0,count,PASS
+coverage_window_band,all early 200-499,records,163.0,163.0,0.0,count,PASS
+coverage_window_band,all early 200-499,priced,111.0,111.0,0.0,count,PASS
+coverage_window_band,all early 50-199,records,265.0,265.0,0.0,count,PASS
+coverage_window_band,all early 50-199,priced,136.0,136.0,0.0,count,PASS
+coverage_window_band,all early 500-999,records,131.0,131.0,0.0,count,PASS
+coverage_window_band,all early 500-999,priced,86.0,86.0,0.0,count,PASS
+coverage_window_band,all early unknown/zero,records,499.0,499.0,0.0,count,PASS
+coverage_window_band,all early unknown/zero,priced,235.0,235.0,0.0,count,PASS
+coverage_window_band,all late 1-49,records,615.0,615.0,0.0,count,PASS
+coverage_window_band,all late 1-49,priced,57.0,57.0,0.0,count,PASS
+coverage_window_band,all late 1000+,records,270.0,270.0,0.0,count,PASS
+coverage_window_band,all late 1000+,priced,246.0,246.0,0.0,count,PASS
+coverage_window_band,all late 200-499,records,504.0,504.0,0.0,count,PASS
+coverage_window_band,all late 200-499,priced,403.0,403.0,0.0,count,PASS
+coverage_window_band,all late 50-199,records,506.0,506.0,0.0,count,PASS
+coverage_window_band,all late 50-199,priced,275.0,275.0,0.0,count,PASS
+coverage_window_band,all late 500-999,records,339.0,339.0,0.0,count,PASS
+coverage_window_band,all late 500-999,priced,318.0,318.0,0.0,count,PASS
+coverage_window_band,all late unknown/zero,records,723.0,723.0,0.0,count,PASS
+coverage_window_band,all late unknown/zero,priced,372.0,372.0,0.0,count,PASS
+coverage_window_band,normal early 1-49,records,219.0,219.0,0.0,count,PASS
+coverage_window_band,normal early 1-49,priced,105.0,105.0,0.0,count,PASS
+coverage_window_band,normal early 1000+,records,46.0,46.0,0.0,count,PASS
+coverage_window_band,normal early 1000+,priced,32.0,32.0,0.0,count,PASS
+coverage_window_band,normal early 200-499,records,141.0,141.0,0.0,count,PASS
+coverage_window_band,normal early 200-499,priced,110.0,110.0,0.0,count,PASS
+coverage_window_band,normal early 50-199,records,223.0,223.0,0.0,count,PASS
+coverage_window_band,normal early 50-199,priced,133.0,133.0,0.0,count,PASS
+coverage_window_band,normal early 500-999,records,109.0,109.0,0.0,count,PASS
+coverage_window_band,normal early 500-999,priced,85.0,85.0,0.0,count,PASS
+coverage_window_band,normal early unknown/zero,records,9.0,9.0,0.0,count,PASS
+coverage_window_band,normal early unknown/zero,priced,0.0,0.0,0.0,count,PASS
+coverage_window_band,normal late 1-49,records,218.0,218.0,0.0,count,PASS
+coverage_window_band,normal late 1-49,priced,52.0,52.0,0.0,count,PASS
+coverage_window_band,normal late 1000+,records,237.0,237.0,0.0,count,PASS
+coverage_window_band,normal late 1000+,priced,225.0,225.0,0.0,count,PASS
+coverage_window_band,normal late 200-499,records,483.0,483.0,0.0,count,PASS
+coverage_window_band,normal late 200-499,priced,402.0,402.0,0.0,count,PASS
+coverage_window_band,normal late 50-199,records,354.0,354.0,0.0,count,PASS
+coverage_window_band,normal late 50-199,priced,273.0,273.0,0.0,count,PASS
+coverage_window_band,normal late 500-999,records,321.0,321.0,0.0,count,PASS
+coverage_window_band,normal late 500-999,priced,314.0,314.0,0.0,count,PASS
+coverage_window_band,normal late unknown/zero,records,8.0,8.0,0.0,count,PASS
+coverage_window_band,normal late unknown/zero,priced,0.0,0.0,0.0,count,PASS
+minimum_size,all >=50 pooled real_price,n_early,365.0,365.0,0.0,count,PASS
+minimum_size,all >=50 pooled real_price,n_late,1242.0,1242.0,0.0,count,PASS
+minimum_size,all >=50 pooled real_price,median_early,46.56591800021221,46.56591800021221,0.0,value,PASS
+minimum_size,all >=50 pooled real_price,median_late,49.99,49.99,0.0,value,PASS
+minimum_size,all >=50 pooled real_price,pct_change,7.353193380128764,7.353193380128764,0.0,value,PASS
+minimum_size,all >=50 pooled real_ppp,n_early,365.0,365.0,0.0,count,PASS
+minimum_size,all >=50 pooled real_ppp,n_late,1242.0,1242.0,0.0,count,PASS
+minimum_size,all >=50 pooled real_ppp,median_early,0.1502064642007266,0.1502064642007266,0.0,value,PASS
+minimum_size,all >=50 pooled real_ppp,median_late,0.10601711593901392,0.10601711593901392,0.0,value,PASS
+minimum_size,all >=50 pooled real_ppp,pct_change,-29.419072272855573,-29.419072272855573,0.0,value,PASS
+minimum_size,all >=50 single real_price,n_early,63.0,63.0,0.0,count,PASS
+minimum_size,all >=50 single real_price,n_late,447.0,447.0,0.0,count,PASS
+minimum_size,all >=50 single real_price,median_early,79.83417283423945,79.83417283423945,0.0,value,PASS
+minimum_size,all >=50 single real_price,median_late,49.99,49.99,0.0,value,PASS
+minimum_size,all >=50 single real_price,pct_change,-37.38270439177121,-37.38270439177121,0.0,value,PASS
+minimum_size,all >=50 single real_ppp,n_early,63.0,63.0,0.0,count,PASS
+minimum_size,all >=50 single real_ppp,n_late,447.0,447.0,0.0,count,PASS
+minimum_size,all >=50 single real_ppp,median_early,0.14494010780249816,0.14494010780249816,0.0,value,PASS
+minimum_size,all >=50 single real_ppp,median_late,0.10375471698113208,0.10375471698113208,0.0,value,PASS
+minimum_size,all >=50 single real_ppp,pct_change,-28.415454801156304,-28.415454801156304,0.0,value,PASS
+minimum_size,all >=10 pooled real_price,n_early,447.0,447.0,0.0,count,PASS
+minimum_size,all >=10 pooled real_price,n_late,1293.0,1293.0,0.0,count,PASS
+minimum_size,all >=10 pooled real_price,median_early,38.80234380877969,38.80234380877969,0.0,value,PASS
+minimum_size,all >=10 pooled real_price,median_late,47.53567607039009,47.53567607039009,0.0,value,PASS
+minimum_size,all >=10 pooled real_price,pct_change,22.507228698989913,22.507228698989913,0.0,value,PASS
+minimum_size,all >=10 pooled real_ppp,n_early,447.0,447.0,0.0,count,PASS
+minimum_size,all >=10 pooled real_ppp,n_late,1293.0,1293.0,0.0,count,PASS
+minimum_size,all >=10 pooled real_ppp,median_early,0.1636430487700142,0.1636430487700142,0.0,value,PASS
+minimum_size,all >=10 pooled real_ppp,median_late,0.10779663838610778,0.10779663838610778,0.0,value,PASS
+minimum_size,all >=10 pooled real_ppp,pct_change,-34.12696769197547,-34.12696769197547,0.0,value,PASS
+minimum_size,all >=10 single real_price,n_early,82.0,82.0,0.0,count,PASS
+minimum_size,all >=10 single real_price,n_late,464.0,464.0,0.0,count,PASS
+minimum_size,all >=10 single real_price,median_early,47.89411568911464,47.89411568911464,0.0,value,PASS
+minimum_size,all >=10 single real_price,median_late,49.99,49.99,0.0,value,PASS
+minimum_size,all >=10 single real_price,pct_change,4.376078941492412,4.376078941492412,0.0,value,PASS
+minimum_size,all >=10 single real_ppp,n_early,82.0,82.0,0.0,count,PASS
+minimum_size,all >=10 single real_ppp,n_late,464.0,464.0,0.0,count,PASS
+minimum_size,all >=10 single real_ppp,median_early,0.16448796108780667,0.16448796108780667,0.0,value,PASS
+minimum_size,all >=10 single real_ppp,median_late,0.1056938692177565,0.1056938692177565,0.0,value,PASS
+minimum_size,all >=10 single real_ppp,pct_change,-35.74370518135659,-35.74370518135659,0.0,value,PASS
+minimum_size,normal >=50 pooled real_price,n_early,360.0,360.0,0.0,count,PASS
+minimum_size,normal >=50 pooled real_price,n_late,1214.0,1214.0,0.0,count,PASS
+minimum_size,normal >=50 pooled real_price,median_early,46.56591800021221,46.56591800021221,0.0,value,PASS
+minimum_size,normal >=50 pooled real_price,median_late,49.99,49.99,0.0,value,PASS
+minimum_size,normal >=50 pooled real_price,pct_change,7.353193380128764,7.353193380128764,0.0,value,PASS
+minimum_size,normal >=50 pooled real_ppp,n_early,360.0,360.0,0.0,count,PASS
+minimum_size,normal >=50 pooled real_ppp,n_late,1214.0,1214.0,0.0,count,PASS
+minimum_size,normal >=50 pooled real_ppp,median_early,0.15056381043404368,0.15056381043404368,0.0,value,PASS
+minimum_size,normal >=50 pooled real_ppp,median_late,0.10711256156707147,0.10711256156707147,0.0,value,PASS
+minimum_size,normal >=50 pooled real_ppp,pct_change,-28.859025778977987,-28.859025778977987,0.0,value,PASS
+minimum_size,normal >=50 single real_price,n_early,60.0,60.0,0.0,count,PASS
+minimum_size,normal >=50 single real_price,n_late,429.0,429.0,0.0,count,PASS
+minimum_size,normal >=50 single real_price,median_early,79.83417283423945,79.83417283423945,0.0,value,PASS
+minimum_size,normal >=50 single real_price,median_late,49.99,49.99,0.0,value,PASS
+minimum_size,normal >=50 single real_price,pct_change,-37.38270439177121,-37.38270439177121,0.0,value,PASS
+minimum_size,normal >=50 single real_ppp,n_early,60.0,60.0,0.0,count,PASS
+minimum_size,normal >=50 single real_ppp,n_late,429.0,429.0,0.0,count,PASS
+minimum_size,normal >=50 single real_ppp,median_early,0.14712447611183593,0.14712447611183593,0.0,value,PASS
+minimum_size,normal >=50 single real_ppp,median_late,0.10544303797468353,0.10544303797468353,0.0,value,PASS
+minimum_size,normal >=50 single real_ppp,pct_change,-28.33073003126174,-28.33073003126174,0.0,value,PASS
+minimum_size,normal >=10 pooled real_price,n_early,438.0,438.0,0.0,count,PASS
+minimum_size,normal >=10 pooled real_price,n_late,1261.0,1261.0,0.0,count,PASS
+minimum_size,normal >=10 pooled real_price,median_early,44.84410607376581,44.84410607376581,0.0,value,PASS
+minimum_size,normal >=10 pooled real_price,median_late,46.173807720385476,46.173807720385476,0.0,value,PASS
+minimum_size,normal >=10 pooled real_price,pct_change,2.9651647965339922,2.9651647965339922,0.0,value,PASS
+minimum_size,normal >=10 pooled real_ppp,n_early,438.0,438.0,0.0,count,PASS
+minimum_size,normal >=10 pooled real_ppp,n_late,1261.0,1261.0,0.0,count,PASS
+minimum_size,normal >=10 pooled real_ppp,median_early,0.16422090311742987,0.16422090311742987,0.0,value,PASS
+minimum_size,normal >=10 pooled real_ppp,median_late,0.10857939312032353,0.10857939312032353,0.0,value,PASS
+minimum_size,normal >=10 pooled real_ppp,pct_change,-33.8821118023682,-33.8821118023682,0.0,value,PASS
+minimum_size,normal >=10 single real_price,n_early,78.0,78.0,0.0,count,PASS
+minimum_size,normal >=10 single real_price,n_late,443.0,443.0,0.0,count,PASS
+minimum_size,normal >=10 single real_price,median_early,59.87163711853645,59.87163711853645,0.0,value,PASS
+minimum_size,normal >=10 single real_price,median_late,49.99,49.99,0.0,value,PASS
+minimum_size,normal >=10 single real_price,pct_change,-16.504705055872037,-16.504705055872037,0.0,value,PASS
+minimum_size,normal >=10 single real_ppp,n_early,78.0,78.0,0.0,count,PASS
+minimum_size,normal >=10 single real_ppp,n_late,443.0,443.0,0.0,count,PASS
+minimum_size,normal >=10 single real_ppp,median_early,0.1680679719616896,0.1680679719616896,0.0,value,PASS
+minimum_size,normal >=10 single real_ppp,median_late,0.10737470167064439,0.10737470167064439,0.0,value,PASS
+minimum_size,normal >=10 single real_ppp,pct_change,-36.112335730974365,-36.112335730974365,0.0,value,PASS
+minimum_size,excl_gear >=50 pooled real_price,n_early,365.0,365.0,0.0,count,PASS
+minimum_size,excl_gear >=50 pooled real_price,n_late,1242.0,1242.0,0.0,count,PASS
+minimum_size,excl_gear >=50 pooled real_price,median_early,46.56591800021221,46.56591800021221,0.0,value,PASS
+minimum_size,excl_gear >=50 pooled real_price,median_late,49.99,49.99,0.0,value,PASS
+minimum_size,excl_gear >=50 pooled real_price,pct_change,7.353193380128764,7.353193380128764,0.0,value,PASS
+minimum_size,excl_gear >=50 pooled real_ppp,n_early,365.0,365.0,0.0,count,PASS
+minimum_size,excl_gear >=50 pooled real_ppp,n_late,1242.0,1242.0,0.0,count,PASS
+minimum_size,excl_gear >=50 pooled real_ppp,median_early,0.1502064642007266,0.1502064642007266,0.0,value,PASS
+minimum_size,excl_gear >=50 pooled real_ppp,median_late,0.10601711593901392,0.10601711593901392,0.0,value,PASS
+minimum_size,excl_gear >=50 pooled real_ppp,pct_change,-29.419072272855573,-29.419072272855573,0.0,value,PASS
+minimum_size,excl_gear >=50 single real_price,n_early,63.0,63.0,0.0,count,PASS
+minimum_size,excl_gear >=50 single real_price,n_late,447.0,447.0,0.0,count,PASS
+minimum_size,excl_gear >=50 single real_price,median_early,79.83417283423945,79.83417283423945,0.0,value,PASS
+minimum_size,excl_gear >=50 single real_price,median_late,49.99,49.99,0.0,value,PASS
+minimum_size,excl_gear >=50 single real_price,pct_change,-37.38270439177121,-37.38270439177121,0.0,value,PASS
+minimum_size,excl_gear >=50 single real_ppp,n_early,63.0,63.0,0.0,count,PASS
+minimum_size,excl_gear >=50 single real_ppp,n_late,447.0,447.0,0.0,count,PASS
+minimum_size,excl_gear >=50 single real_ppp,median_early,0.14494010780249816,0.14494010780249816,0.0,value,PASS
+minimum_size,excl_gear >=50 single real_ppp,median_late,0.10375471698113208,0.10375471698113208,0.0,value,PASS
+minimum_size,excl_gear >=50 single real_ppp,pct_change,-28.415454801156304,-28.415454801156304,0.0,value,PASS
+minimum_size,excl_gear >=10 pooled real_price,n_early,447.0,447.0,0.0,count,PASS
+minimum_size,excl_gear >=10 pooled real_price,n_late,1293.0,1293.0,0.0,count,PASS
+minimum_size,excl_gear >=10 pooled real_price,median_early,38.80234380877969,38.80234380877969,0.0,value,PASS
+minimum_size,excl_gear >=10 pooled real_price,median_late,47.53567607039009,47.53567607039009,0.0,value,PASS
+minimum_size,excl_gear >=10 pooled real_price,pct_change,22.507228698989913,22.507228698989913,0.0,value,PASS
+minimum_size,excl_gear >=10 pooled real_ppp,n_early,447.0,447.0,0.0,count,PASS
+minimum_size,excl_gear >=10 pooled real_ppp,n_late,1293.0,1293.0,0.0,count,PASS
+minimum_size,excl_gear >=10 pooled real_ppp,median_early,0.1636430487700142,0.1636430487700142,0.0,value,PASS
+minimum_size,excl_gear >=10 pooled real_ppp,median_late,0.10779663838610778,0.10779663838610778,0.0,value,PASS
+minimum_size,excl_gear >=10 pooled real_ppp,pct_change,-34.12696769197547,-34.12696769197547,0.0,value,PASS
+minimum_size,excl_gear >=10 single real_price,n_early,82.0,82.0,0.0,count,PASS
+minimum_size,excl_gear >=10 single real_price,n_late,464.0,464.0,0.0,count,PASS
+minimum_size,excl_gear >=10 single real_price,median_early,47.89411568911464,47.89411568911464,0.0,value,PASS
+minimum_size,excl_gear >=10 single real_price,median_late,49.99,49.99,0.0,value,PASS
+minimum_size,excl_gear >=10 single real_price,pct_change,4.376078941492412,4.376078941492412,0.0,value,PASS
+minimum_size,excl_gear >=10 single real_ppp,n_early,82.0,82.0,0.0,count,PASS
+minimum_size,excl_gear >=10 single real_ppp,n_late,464.0,464.0,0.0,count,PASS
+minimum_size,excl_gear >=10 single real_ppp,median_early,0.16448796108780667,0.16448796108780667,0.0,value,PASS
+minimum_size,excl_gear >=10 single real_ppp,median_late,0.1056938692177565,0.1056938692177565,0.0,value,PASS
+minimum_size,excl_gear >=10 single real_ppp,pct_change,-35.74370518135659,-35.74370518135659,0.0,value,PASS
+size_mix,all pooled real_price,n_early,481.0,481.0,0.0,count,PASS
+size_mix,all pooled real_price,n_late,1299.0,1299.0,0.0,count,PASS
+size_mix,all pooled real_price,excluded_no_pieces_early,235.0,235.0,0.0,count,PASS
+size_mix,all pooled real_price,excluded_no_pieces_late,372.0,372.0,0.0,count,PASS
+size_mix,all pooled real_price,median_early,38.80234380877969,38.80234380877969,0.0,value,PASS
+size_mix,all pooled real_price,median_late_unweighted,47.53567607039009,47.53567607039009,0.0,value,PASS
+size_mix,all pooled real_price,median_late_weighted,30.779117437972,30.779117437972,0.0,value,PASS
+size_mix,all pooled real_price,pct_change_unweighted,22.507228698989913,22.507228698989913,0.0,value,PASS
+size_mix,all pooled real_price,pct_change_weighted,-20.677169426534224,-20.677169426534224,0.0,value,PASS
+size_mix,all pooled real_ppp,n_early,481.0,481.0,0.0,count,PASS
+size_mix,all pooled real_ppp,n_late,1299.0,1299.0,0.0,count,PASS
+size_mix,all pooled real_ppp,excluded_no_pieces_early,235.0,235.0,0.0,count,PASS
+size_mix,all pooled real_ppp,excluded_no_pieces_late,372.0,372.0,0.0,count,PASS
+size_mix,all pooled real_ppp,median_early,0.16834206046901942,0.16834206046901942,0.0,value,PASS
+size_mix,all pooled real_ppp,median_late_unweighted,0.10802309308852681,0.10802309308852681,0.0,value,PASS
+size_mix,all pooled real_ppp,median_late_weighted,0.1286672794117647,0.1286672794117647,0.0,value,PASS
+size_mix,all pooled real_ppp,pct_change_unweighted,-35.83119228340045,-35.83119228340045,0.0,value,PASS
+size_mix,all pooled real_ppp,pct_change_weighted,-23.56795499990699,-23.56795499990699,0.0,value,PASS
+size_mix,all single real_price,n_early,97.0,97.0,0.0,count,PASS
+size_mix,all single real_price,n_late,466.0,466.0,0.0,count,PASS
+size_mix,all single real_price,excluded_no_pieces_early,42.0,42.0,0.0,count,PASS
+size_mix,all single real_price,excluded_no_pieces_late,165.0,165.0,0.0,count,PASS
+size_mix,all single real_price,median_early,47.89411568911464,47.89411568911464,0.0,value,PASS
+size_mix,all single real_price,median_late_unweighted,49.99,49.99,0.0,value,PASS
+size_mix,all single real_price,median_late_weighted,29.990000000000002,29.990000000000002,0.0,value,PASS
+size_mix,all single real_price,pct_change_unweighted,4.376078941492412,4.376078941492412,0.0,value,PASS
+size_mix,all single real_price,pct_change_weighted,-37.382704391771206,-37.382704391771206,0.0,value,PASS
+size_mix,all single real_ppp,n_early,97.0,97.0,0.0,count,PASS
+size_mix,all single real_ppp,n_late,466.0,466.0,0.0,count,PASS
+size_mix,all single real_ppp,excluded_no_pieces_early,42.0,42.0,0.0,count,PASS
+size_mix,all single real_ppp,excluded_no_pieces_late,165.0,165.0,0.0,count,PASS
+size_mix,all single real_ppp,median_early,0.188962921906907,0.188962921906907,0.0,value,PASS
+size_mix,all single real_ppp,median_late_unweighted,0.10599507750314202,0.10599507750314202,0.0,value,PASS
+size_mix,all single real_ppp,median_late_weighted,0.1437166324435318,0.1437166324435318,0.0,value,PASS
+size_mix,all single real_ppp,pct_change_unweighted,-43.90694405362724,-43.90694405362724,0.0,value,PASS
+size_mix,all single real_ppp,pct_change_weighted,-23.944533142679635,-23.944533142679635,0.0,value,PASS
+size_mix,normal pooled real_price,n_early,465.0,465.0,0.0,count,PASS
+size_mix,normal pooled real_price,n_late,1266.0,1266.0,0.0,count,PASS
+size_mix,normal pooled real_price,excluded_no_pieces_early,0.0,0.0,0.0,count,PASS
+size_mix,normal pooled real_price,excluded_no_pieces_late,0.0,0.0,0.0,count,PASS
+size_mix,normal pooled real_price,median_early,38.80234380877969,38.80234380877969,0.0,value,PASS
+size_mix,normal pooled real_price,median_late_unweighted,46.173807720385476,46.173807720385476,0.0,value,PASS
+size_mix,normal pooled real_price,median_late_weighted,30.779117437972,30.779117437972,0.0,value,PASS
+size_mix,normal pooled real_price,pct_change_unweighted,18.997470740254265,18.997470740254265,0.0,value,PASS
+size_mix,normal pooled real_price,pct_change_weighted,-20.677169426534224,-20.677169426534224,0.0,value,PASS
+size_mix,normal pooled real_ppp,n_early,465.0,465.0,0.0,count,PASS
+size_mix,normal pooled real_ppp,n_late,1266.0,1266.0,0.0,count,PASS
+size_mix,normal pooled real_ppp,excluded_no_pieces_early,0.0,0.0,0.0,count,PASS
+size_mix,normal pooled real_ppp,excluded_no_pieces_late,0.0,0.0,0.0,count,PASS
+size_mix,normal pooled real_ppp,median_early,0.16795545345979704,0.16795545345979704,0.0,value,PASS
+size_mix,normal pooled real_ppp,median_late_unweighted,0.10861534678442761,0.10861534678442761,0.0,value,PASS
+size_mix,normal pooled real_ppp,median_late_weighted,0.12645569620253164,0.12645569620253164,0.0,value,PASS
+size_mix,normal pooled real_ppp,pct_change_unweighted,-35.33086032813664,-35.33086032813664,0.0,value,PASS
+size_mix,normal pooled real_ppp,pct_change_weighted,-24.70878819495972,-24.70878819495972,0.0,value,PASS
+size_mix,normal single real_price,n_early,92.0,92.0,0.0,count,PASS
+size_mix,normal single real_price,n_late,445.0,445.0,0.0,count,PASS
+size_mix,normal single real_price,excluded_no_pieces_early,0.0,0.0,0.0,count,PASS
+size_mix,normal single real_price,excluded_no_pieces_late,0.0,0.0,0.0,count,PASS
+size_mix,normal single real_price,median_early,47.89411568911464,47.89411568911464,0.0,value,PASS
+size_mix,normal single real_price,median_late_unweighted,49.99,49.99,0.0,value,PASS
+size_mix,normal single real_price,median_late_weighted,34.99,34.99,0.0,value,PASS
+size_mix,normal single real_price,pct_change_unweighted,4.376078941492412,4.376078941492412,0.0,value,PASS
+size_mix,normal single real_price,pct_change_weighted,-26.943008558455293,-26.943008558455293,0.0,value,PASS
+size_mix,normal single real_ppp,n_early,92.0,92.0,0.0,count,PASS
+size_mix,normal single real_ppp,n_late,445.0,445.0,0.0,count,PASS
+size_mix,normal single real_ppp,excluded_no_pieces_early,0.0,0.0,0.0,count,PASS
+size_mix,normal single real_ppp,excluded_no_pieces_late,0.0,0.0,0.0,count,PASS
+size_mix,normal single real_ppp,median_early,0.19897645157418575,0.19897645157418575,0.0,value,PASS
+size_mix,normal single real_ppp,median_late_unweighted,0.10740064446831364,0.10740064446831364,0.0,value,PASS
+size_mix,normal single real_ppp,median_late_weighted,0.14082494969818912,0.14082494969818912,0.0,value,PASS
+size_mix,normal single real_ppp,pct_change_unweighted,-46.02343964895227,-46.02343964895227,0.0,value,PASS
+size_mix,normal single real_ppp,pct_change_weighted,-29.225318582141668,-29.225318582141668,0.0,value,PASS
+size_mix,excl_gear pooled real_price,n_early,481.0,481.0,0.0,count,PASS
+size_mix,excl_gear pooled real_price,n_late,1299.0,1299.0,0.0,count,PASS
+size_mix,excl_gear pooled real_price,excluded_no_pieces_early,0.0,0.0,0.0,count,PASS
+size_mix,excl_gear pooled real_price,excluded_no_pieces_late,33.0,33.0,0.0,count,PASS
+size_mix,excl_gear pooled real_price,median_early,38.80234380877969,38.80234380877969,0.0,value,PASS
+size_mix,excl_gear pooled real_price,median_late_unweighted,47.53567607039009,47.53567607039009,0.0,value,PASS
+size_mix,excl_gear pooled real_price,median_late_weighted,30.779117437972,30.779117437972,0.0,value,PASS
+size_mix,excl_gear pooled real_price,pct_change_unweighted,22.507228698989913,22.507228698989913,0.0,value,PASS
+size_mix,excl_gear pooled real_price,pct_change_weighted,-20.677169426534224,-20.677169426534224,0.0,value,PASS
+size_mix,excl_gear pooled real_ppp,n_early,481.0,481.0,0.0,count,PASS
+size_mix,excl_gear pooled real_ppp,n_late,1299.0,1299.0,0.0,count,PASS
+size_mix,excl_gear pooled real_ppp,excluded_no_pieces_early,0.0,0.0,0.0,count,PASS
+size_mix,excl_gear pooled real_ppp,excluded_no_pieces_late,33.0,33.0,0.0,count,PASS
+size_mix,excl_gear pooled real_ppp,median_early,0.16834206046901942,0.16834206046901942,0.0,value,PASS
+size_mix,excl_gear pooled real_ppp,median_late_unweighted,0.10802309308852681,0.10802309308852681,0.0,value,PASS
+size_mix,excl_gear pooled real_ppp,median_late_weighted,0.1286672794117647,0.1286672794117647,0.0,value,PASS
+size_mix,excl_gear pooled real_ppp,pct_change_unweighted,-35.83119228340045,-35.83119228340045,0.0,value,PASS
+size_mix,excl_gear pooled real_ppp,pct_change_weighted,-23.56795499990699,-23.56795499990699,0.0,value,PASS
+size_mix,excl_gear single real_price,n_early,97.0,97.0,0.0,count,PASS
+size_mix,excl_gear single real_price,n_late,466.0,466.0,0.0,count,PASS
+size_mix,excl_gear single real_price,excluded_no_pieces_early,0.0,0.0,0.0,count,PASS
+size_mix,excl_gear single real_price,excluded_no_pieces_late,9.0,9.0,0.0,count,PASS
+size_mix,excl_gear single real_price,median_early,47.89411568911464,47.89411568911464,0.0,value,PASS
+size_mix,excl_gear single real_price,median_late_unweighted,49.99,49.99,0.0,value,PASS
+size_mix,excl_gear single real_price,median_late_weighted,29.990000000000002,29.990000000000002,0.0,value,PASS
+size_mix,excl_gear single real_price,pct_change_unweighted,4.376078941492412,4.376078941492412,0.0,value,PASS
+size_mix,excl_gear single real_price,pct_change_weighted,-37.382704391771206,-37.382704391771206,0.0,value,PASS
+size_mix,excl_gear single real_ppp,n_early,97.0,97.0,0.0,count,PASS
+size_mix,excl_gear single real_ppp,n_late,466.0,466.0,0.0,count,PASS
+size_mix,excl_gear single real_ppp,excluded_no_pieces_early,0.0,0.0,0.0,count,PASS
+size_mix,excl_gear single real_ppp,excluded_no_pieces_late,9.0,9.0,0.0,count,PASS
+size_mix,excl_gear single real_ppp,median_early,0.188962921906907,0.188962921906907,0.0,value,PASS
+size_mix,excl_gear single real_ppp,median_late_unweighted,0.10599507750314202,0.10599507750314202,0.0,value,PASS
+size_mix,excl_gear single real_ppp,median_late_weighted,0.1437166324435318,0.1437166324435318,0.0,value,PASS
+size_mix,excl_gear single real_ppp,pct_change_unweighted,-43.90694405362724,-43.90694405362724,0.0,value,PASS
+size_mix,excl_gear single real_ppp,pct_change_weighted,-23.944533142679635,-23.944533142679635,0.0,value,PASS
+fixed_theme_mix,all real_price,n_continuing_themes,10.0,10.0,0.0,count,PASS
+fixed_theme_mix,all real_price,n_early_all,716.0,716.0,0.0,count,PASS
+fixed_theme_mix,all real_price,n_late_all,1671.0,1671.0,0.0,count,PASS
+fixed_theme_mix,all real_price,n_early_continuing,448.0,448.0,0.0,count,PASS
+fixed_theme_mix,all real_price,n_late_continuing,790.0,790.0,0.0,count,PASS
+fixed_theme_mix,all real_price,median_early_continuing,25.40518046659823,25.40518046659823,0.0,value,PASS
+fixed_theme_mix,all real_price,median_late_continuing,33.42402774722735,33.42402774722735,0.0,value,PASS
+fixed_theme_mix,all real_price,median_late_reweighted,30.779117437972,30.779117437972,0.0,value,PASS
+fixed_theme_mix,all real_price,pct_change_reweighted,21.152917919395286,21.152917919395286,0.0,value,PASS
+fixed_theme_mix,normal real_price,n_continuing_themes,8.0,8.0,0.0,count,PASS
+fixed_theme_mix,normal real_price,n_early_all,465.0,465.0,0.0,count,PASS
+fixed_theme_mix,normal real_price,n_late_all,1266.0,1266.0,0.0,count,PASS
+fixed_theme_mix,normal real_price,n_early_continuing,210.0,210.0,0.0,count,PASS
+fixed_theme_mix,normal real_price,n_late_continuing,433.0,433.0,0.0,count,PASS
+fixed_theme_mix,normal real_price,median_early_continuing,45.705012036989004,45.705012036989004,0.0,value,PASS
+fixed_theme_mix,normal real_price,median_late_continuing,49.99,49.99,0.0,value,PASS
+fixed_theme_mix,normal real_price,median_late_reweighted,42.25276030350966,42.25276030350966,0.0,value,PASS
+fixed_theme_mix,normal real_price,pct_change_reweighted,-7.553332948879743,-7.553332948879743,0.0,value,PASS
+fixed_theme_mix,excl_gear real_price,n_continuing_themes,9.0,9.0,0.0,count,PASS
+fixed_theme_mix,excl_gear real_price,n_early_all,481.0,481.0,0.0,count,PASS
+fixed_theme_mix,excl_gear real_price,n_late_all,1332.0,1332.0,0.0,count,PASS
+fixed_theme_mix,excl_gear real_price,n_early_continuing,213.0,213.0,0.0,count,PASS
+fixed_theme_mix,excl_gear real_price,n_late_continuing,451.0,451.0,0.0,count,PASS
+fixed_theme_mix,excl_gear real_price,median_early_continuing,44.84410607376581,44.84410607376581,0.0,value,PASS
+fixed_theme_mix,excl_gear real_price,median_late_continuing,49.99,49.99,0.0,value,PASS
+fixed_theme_mix,excl_gear real_price,median_late_reweighted,42.25276030350966,42.25276030350966,0.0,value,PASS
+fixed_theme_mix,excl_gear real_price,pct_change_reweighted,-5.778564893218164,-5.778564893218164,0.0,value,PASS
+rolling_windows,all real_price 2006-2008 vs 2021-2023,n_early,716.0,716.0,0.0,count,PASS
+rolling_windows,all real_price 2006-2008 vs 2021-2023,n_late,1561.0,1561.0,0.0,count,PASS
+rolling_windows,all real_price 2006-2008 vs 2021-2023,median_early,29.891086375944596,29.891086375944596,0.0,value,PASS
+rolling_windows,all real_price 2006-2008 vs 2021-2023,median_late,35.631511126692985,35.631511126692985,0.0,value,PASS
+rolling_windows,all real_price 2006-2008 vs 2021-2023,pct_change,19.204470117111903,19.204470117111903,0.0,value,PASS
+rolling_windows,all real_ppp 2006-2008 vs 2021-2023,n_early,481.0,481.0,0.0,count,PASS
+rolling_windows,all real_ppp 2006-2008 vs 2021-2023,n_late,1202.0,1202.0,0.0,count,PASS
+rolling_windows,all real_ppp 2006-2008 vs 2021-2023,median_early,0.16834206046901942,0.16834206046901942,0.0,value,PASS
+rolling_windows,all real_ppp 2006-2008 vs 2021-2023,median_late,0.12066139699416546,0.12066139699416546,0.0,value,PASS
+rolling_windows,all real_ppp 2006-2008 vs 2021-2023,pct_change,-28.323678195461323,-28.323678195461323,0.0,value,PASS
+rolling_windows,all real_price 2006-2008 vs 2022-2024,n_early,716.0,716.0,0.0,count,PASS
+rolling_windows,all real_price 2006-2008 vs 2022-2024,n_late,1594.0,1594.0,0.0,count,PASS
+rolling_windows,all real_price 2006-2008 vs 2022-2024,median_early,29.891086375944596,29.891086375944596,0.0,value,PASS
+rolling_windows,all real_price 2006-2008 vs 2022-2024,median_late,36.96984453662923,36.96984453662923,0.0,value,PASS
+rolling_windows,all real_price 2006-2008 vs 2022-2024,pct_change,23.681836356344,23.681836356344,0.0,value,PASS
+rolling_windows,all real_ppp 2006-2008 vs 2022-2024,n_early,481.0,481.0,0.0,count,PASS
+rolling_windows,all real_ppp 2006-2008 vs 2022-2024,n_late,1221.0,1221.0,0.0,count,PASS
+rolling_windows,all real_ppp 2006-2008 vs 2022-2024,median_early,0.16834206046901942,0.16834206046901942,0.0,value,PASS
+rolling_windows,all real_ppp 2006-2008 vs 2022-2024,median_late,0.11298392363442579,0.11298392363442579,0.0,value,PASS
+rolling_windows,all real_ppp 2006-2008 vs 2022-2024,pct_change,-32.88431701522472,-32.88431701522472,0.0,value,PASS
+rolling_windows,all real_price 2006-2008 vs 2023-2025,n_early,716.0,716.0,0.0,count,PASS
+rolling_windows,all real_price 2006-2008 vs 2023-2025,n_late,1671.0,1671.0,0.0,count,PASS
+rolling_windows,all real_price 2006-2008 vs 2023-2025,median_early,29.891086375944596,29.891086375944596,0.0,value,PASS
+rolling_windows,all real_price 2006-2008 vs 2023-2025,median_late,39.99,39.99,0.0,value,PASS
+rolling_windows,all real_price 2006-2008 vs 2023-2025,pct_change,33.78570285816942,33.78570285816942,0.0,value,PASS
+rolling_windows,all real_ppp 2006-2008 vs 2023-2025,n_early,481.0,481.0,0.0,count,PASS
+rolling_windows,all real_ppp 2006-2008 vs 2023-2025,n_late,1299.0,1299.0,0.0,count,PASS
+rolling_windows,all real_ppp 2006-2008 vs 2023-2025,median_early,0.16834206046901942,0.16834206046901942,0.0,value,PASS
+rolling_windows,all real_ppp 2006-2008 vs 2023-2025,median_late,0.10802309308852681,0.10802309308852681,0.0,value,PASS
+rolling_windows,all real_ppp 2006-2008 vs 2023-2025,pct_change,-35.83119228340045,-35.83119228340045,0.0,value,PASS
+rolling_windows,all real_price 2007-2009 vs 2021-2023,n_early,895.0,895.0,0.0,count,PASS
+rolling_windows,all real_price 2007-2009 vs 2021-2023,n_late,1561.0,1561.0,0.0,count,PASS
+rolling_windows,all real_price 2007-2009 vs 2021-2023,median_early,29.891086375944596,29.891086375944596,0.0,value,PASS
+rolling_windows,all real_price 2007-2009 vs 2021-2023,median_late,35.631511126692985,35.631511126692985,0.0,value,PASS
+rolling_windows,all real_price 2007-2009 vs 2021-2023,pct_change,19.204470117111903,19.204470117111903,0.0,value,PASS
+rolling_windows,all real_ppp 2007-2009 vs 2021-2023,n_early,608.0,608.0,0.0,count,PASS
+rolling_windows,all real_ppp 2007-2009 vs 2021-2023,n_late,1202.0,1202.0,0.0,count,PASS
+rolling_windows,all real_ppp 2007-2009 vs 2021-2023,median_early,0.1771725480088326,0.1771725480088326,0.0,value,PASS
+rolling_windows,all real_ppp 2007-2009 vs 2021-2023,median_late,0.12066139699416546,0.12066139699416546,0.0,value,PASS
+rolling_windows,all real_ppp 2007-2009 vs 2021-2023,pct_change,-31.896110119638777,-31.896110119638777,0.0,value,PASS
+rolling_windows,all real_price 2007-2009 vs 2022-2024,n_early,895.0,895.0,0.0,count,PASS
+rolling_windows,all real_price 2007-2009 vs 2022-2024,n_late,1594.0,1594.0,0.0,count,PASS
+rolling_windows,all real_price 2007-2009 vs 2022-2024,median_early,29.891086375944596,29.891086375944596,0.0,value,PASS
+rolling_windows,all real_price 2007-2009 vs 2022-2024,median_late,36.96984453662923,36.96984453662923,0.0,value,PASS
+rolling_windows,all real_price 2007-2009 vs 2022-2024,pct_change,23.681836356344,23.681836356344,0.0,value,PASS
+rolling_windows,all real_ppp 2007-2009 vs 2022-2024,n_early,608.0,608.0,0.0,count,PASS
+rolling_windows,all real_ppp 2007-2009 vs 2022-2024,n_late,1221.0,1221.0,0.0,count,PASS
+rolling_windows,all real_ppp 2007-2009 vs 2022-2024,median_early,0.1771725480088326,0.1771725480088326,0.0,value,PASS
+rolling_windows,all real_ppp 2007-2009 vs 2022-2024,median_late,0.11298392363442579,0.11298392363442579,0.0,value,PASS
+rolling_windows,all real_ppp 2007-2009 vs 2022-2024,pct_change,-36.22944135296107,-36.22944135296107,0.0,value,PASS
+rolling_windows,all real_price 2007-2009 vs 2023-2025,n_early,895.0,895.0,0.0,count,PASS
+rolling_windows,all real_price 2007-2009 vs 2023-2025,n_late,1671.0,1671.0,0.0,count,PASS
+rolling_windows,all real_price 2007-2009 vs 2023-2025,median_early,29.891086375944596,29.891086375944596,0.0,value,PASS
+rolling_windows,all real_price 2007-2009 vs 2023-2025,median_late,39.99,39.99,0.0,value,PASS
+rolling_windows,all real_price 2007-2009 vs 2023-2025,pct_change,33.78570285816942,33.78570285816942,0.0,value,PASS
+rolling_windows,all real_ppp 2007-2009 vs 2023-2025,n_early,608.0,608.0,0.0,count,PASS
+rolling_windows,all real_ppp 2007-2009 vs 2023-2025,n_late,1299.0,1299.0,0.0,count,PASS
+rolling_windows,all real_ppp 2007-2009 vs 2023-2025,median_early,0.1771725480088326,0.1771725480088326,0.0,value,PASS
+rolling_windows,all real_ppp 2007-2009 vs 2023-2025,median_late,0.10802309308852681,0.10802309308852681,0.0,value,PASS
+rolling_windows,all real_ppp 2007-2009 vs 2023-2025,pct_change,-39.029440902356086,-39.029440902356086,0.0,value,PASS
+rolling_windows,all real_price 2008-2010 vs 2021-2023,n_early,938.0,938.0,0.0,count,PASS
+rolling_windows,all real_price 2008-2010 vs 2021-2023,n_late,1561.0,1561.0,0.0,count,PASS
+rolling_windows,all real_price 2008-2010 vs 2021-2023,median_early,26.73067048865281,26.73067048865281,0.0,value,PASS
+rolling_windows,all real_price 2008-2010 vs 2021-2023,median_late,35.631511126692985,35.631511126692985,0.0,value,PASS
+rolling_windows,all real_price 2008-2010 vs 2021-2023,pct_change,33.29823186372594,33.29823186372594,0.0,value,PASS
+rolling_windows,all real_ppp 2008-2010 vs 2021-2023,n_early,687.0,687.0,0.0,count,PASS
+rolling_windows,all real_ppp 2008-2010 vs 2021-2023,n_late,1202.0,1202.0,0.0,count,PASS
+rolling_windows,all real_ppp 2008-2010 vs 2021-2023,median_early,0.19062751966487634,0.19062751966487634,0.0,value,PASS
+rolling_windows,all real_ppp 2008-2010 vs 2021-2023,median_late,0.12066139699416546,0.12066139699416546,0.0,value,PASS
+rolling_windows,all real_ppp 2008-2010 vs 2021-2023,pct_change,-36.70305462386098,-36.70305462386098,0.0,value,PASS
+rolling_windows,all real_price 2008-2010 vs 2022-2024,n_early,938.0,938.0,0.0,count,PASS
+rolling_windows,all real_price 2008-2010 vs 2022-2024,n_late,1594.0,1594.0,0.0,count,PASS
+rolling_windows,all real_price 2008-2010 vs 2022-2024,median_early,26.73067048865281,26.73067048865281,0.0,value,PASS
+rolling_windows,all real_price 2008-2010 vs 2022-2024,median_late,36.96984453662923,36.96984453662923,0.0,value,PASS
+rolling_windows,all real_price 2008-2010 vs 2022-2024,pct_change,38.30496527321663,38.30496527321663,0.0,value,PASS
+rolling_windows,all real_ppp 2008-2010 vs 2022-2024,n_early,687.0,687.0,0.0,count,PASS
+rolling_windows,all real_ppp 2008-2010 vs 2022-2024,n_late,1221.0,1221.0,0.0,count,PASS
+rolling_windows,all real_ppp 2008-2010 vs 2022-2024,median_early,0.19062751966487634,0.19062751966487634,0.0,value,PASS
+rolling_windows,all real_ppp 2008-2010 vs 2022-2024,median_late,0.11298392363442579,0.11298392363442579,0.0,value,PASS
+rolling_windows,all real_ppp 2008-2010 vs 2022-2024,pct_change,-40.7305283974466,-40.7305283974466,0.0,value,PASS
+rolling_windows,all real_price 2008-2010 vs 2023-2025,n_early,938.0,938.0,0.0,count,PASS
+rolling_windows,all real_price 2008-2010 vs 2023-2025,n_late,1671.0,1671.0,0.0,count,PASS
+rolling_windows,all real_price 2008-2010 vs 2023-2025,median_early,26.73067048865281,26.73067048865281,0.0,value,PASS
+rolling_windows,all real_price 2008-2010 vs 2023-2025,median_late,39.99,39.99,0.0,value,PASS
+rolling_windows,all real_price 2008-2010 vs 2023-2025,pct_change,49.60343032538517,49.60343032538517,0.0,value,PASS
+rolling_windows,all real_ppp 2008-2010 vs 2023-2025,n_early,687.0,687.0,0.0,count,PASS
+rolling_windows,all real_ppp 2008-2010 vs 2023-2025,n_late,1299.0,1299.0,0.0,count,PASS
+rolling_windows,all real_ppp 2008-2010 vs 2023-2025,median_early,0.19062751966487634,0.19062751966487634,0.0,value,PASS
+rolling_windows,all real_ppp 2008-2010 vs 2023-2025,median_late,0.10802309308852681,0.10802309308852681,0.0,value,PASS
+rolling_windows,all real_ppp 2008-2010 vs 2023-2025,pct_change,-43.3328969088872,-43.3328969088872,0.0,value,PASS
+rolling_windows,all real_price 2009-2011 vs 2021-2023,n_early,1065.0,1065.0,0.0,count,PASS
+rolling_windows,all real_price 2009-2011 vs 2021-2023,n_late,1561.0,1561.0,0.0,count,PASS
+rolling_windows,all real_price 2009-2011 vs 2021-2023,median_early,25.49588914732656,25.49588914732656,0.0,value,PASS
+rolling_windows,all real_price 2009-2011 vs 2021-2023,median_late,35.631511126692985,35.631511126692985,0.0,value,PASS
+rolling_windows,all real_price 2009-2011 vs 2021-2023,pct_change,39.75394590397809,39.75394590397809,0.0,value,PASS
+rolling_windows,all real_ppp 2009-2011 vs 2021-2023,n_early,783.0,783.0,0.0,count,PASS
+rolling_windows,all real_ppp 2009-2011 vs 2021-2023,n_late,1202.0,1202.0,0.0,count,PASS
+rolling_windows,all real_ppp 2009-2011 vs 2021-2023,median_early,0.2067446974127629,0.2067446974127629,0.0,value,PASS
+rolling_windows,all real_ppp 2009-2011 vs 2021-2023,median_late,0.12066139699416546,0.12066139699416546,0.0,value,PASS
+rolling_windows,all real_ppp 2009-2011 vs 2021-2023,pct_change,-41.63748889130314,-41.63748889130314,0.0,value,PASS
+rolling_windows,all real_price 2009-2011 vs 2022-2024,n_early,1065.0,1065.0,0.0,count,PASS
+rolling_windows,all real_price 2009-2011 vs 2022-2024,n_late,1594.0,1594.0,0.0,count,PASS
+rolling_windows,all real_price 2009-2011 vs 2022-2024,median_early,25.49588914732656,25.49588914732656,0.0,value,PASS
+rolling_windows,all real_price 2009-2011 vs 2022-2024,median_late,36.96984453662923,36.96984453662923,0.0,value,PASS
+rolling_windows,all real_price 2009-2011 vs 2022-2024,pct_change,45.003158442527976,45.003158442527976,0.0,value,PASS
+rolling_windows,all real_ppp 2009-2011 vs 2022-2024,n_early,783.0,783.0,0.0,count,PASS
+rolling_windows,all real_ppp 2009-2011 vs 2022-2024,n_late,1221.0,1221.0,0.0,count,PASS
+rolling_windows,all real_ppp 2009-2011 vs 2022-2024,median_early,0.2067446974127629,0.2067446974127629,0.0,value,PASS
+rolling_windows,all real_ppp 2009-2011 vs 2022-2024,median_late,0.11298392363442579,0.11298392363442579,0.0,value,PASS
+rolling_windows,all real_ppp 2009-2011 vs 2022-2024,pct_change,-45.35099325480887,-45.35099325480887,0.0,value,PASS
+rolling_windows,all real_price 2009-2011 vs 2023-2025,n_early,1065.0,1065.0,0.0,count,PASS
+rolling_windows,all real_price 2009-2011 vs 2023-2025,n_late,1671.0,1671.0,0.0,count,PASS
+rolling_windows,all real_price 2009-2011 vs 2023-2025,median_early,25.49588914732656,25.49588914732656,0.0,value,PASS
+rolling_windows,all real_price 2009-2011 vs 2023-2025,median_late,39.99,39.99,0.0,value,PASS
+rolling_windows,all real_price 2009-2011 vs 2023-2025,pct_change,56.848814994919515,56.848814994919515,0.0,value,PASS
+rolling_windows,all real_ppp 2009-2011 vs 2023-2025,n_early,783.0,783.0,0.0,count,PASS
+rolling_windows,all real_ppp 2009-2011 vs 2023-2025,n_late,1299.0,1299.0,0.0,count,PASS
+rolling_windows,all real_ppp 2009-2011 vs 2023-2025,median_early,0.2067446974127629,0.2067446974127629,0.0,value,PASS
+rolling_windows,all real_ppp 2009-2011 vs 2023-2025,median_late,0.10802309308852681,0.10802309308852681,0.0,value,PASS
+rolling_windows,all real_ppp 2009-2011 vs 2023-2025,pct_change,-47.75048915868434,-47.75048915868434,0.0,value,PASS
+rolling_windows,all real_price 2010-2012 vs 2021-2023,n_early,1125.0,1125.0,0.0,count,PASS
+rolling_windows,all real_price 2010-2012 vs 2021-2023,n_late,1561.0,1561.0,0.0,count,PASS
+rolling_windows,all real_price 2010-2012 vs 2021-2023,median_early,22.131588078291813,22.131588078291813,0.0,value,PASS
+rolling_windows,all real_price 2010-2012 vs 2021-2023,median_late,35.631511126692985,35.631511126692985,0.0,value,PASS
+rolling_windows,all real_price 2010-2012 vs 2021-2023,pct_change,60.99843807251604,60.99843807251604,0.0,value,PASS
+rolling_windows,all real_ppp 2010-2012 vs 2021-2023,n_early,836.0,836.0,0.0,count,PASS
+rolling_windows,all real_ppp 2010-2012 vs 2021-2023,n_late,1202.0,1202.0,0.0,count,PASS
+rolling_windows,all real_ppp 2010-2012 vs 2021-2023,median_early,0.2025018244704313,0.2025018244704313,0.0,value,PASS
+rolling_windows,all real_ppp 2010-2012 vs 2021-2023,median_late,0.12066139699416546,0.12066139699416546,0.0,value,PASS
+rolling_windows,all real_ppp 2010-2012 vs 2021-2023,pct_change,-40.41466178899338,-40.41466178899338,0.0,value,PASS
+rolling_windows,all real_price 2010-2012 vs 2022-2024,n_early,1125.0,1125.0,0.0,count,PASS
+rolling_windows,all real_price 2010-2012 vs 2022-2024,n_late,1594.0,1594.0,0.0,count,PASS
+rolling_windows,all real_price 2010-2012 vs 2022-2024,median_early,22.131588078291813,22.131588078291813,0.0,value,PASS
+rolling_windows,all real_price 2010-2012 vs 2022-2024,median_late,36.96984453662923,36.96984453662923,0.0,value,PASS
+rolling_windows,all real_price 2010-2012 vs 2022-2024,pct_change,67.04560199587215,67.04560199587215,0.0,value,PASS
+rolling_windows,all real_ppp 2010-2012 vs 2022-2024,n_early,836.0,836.0,0.0,count,PASS
+rolling_windows,all real_ppp 2010-2012 vs 2022-2024,n_late,1221.0,1221.0,0.0,count,PASS
+rolling_windows,all real_ppp 2010-2012 vs 2022-2024,median_early,0.2025018244704313,0.2025018244704313,0.0,value,PASS
+rolling_windows,all real_ppp 2010-2012 vs 2022-2024,median_late,0.11298392363442579,0.11298392363442579,0.0,value,PASS
+rolling_windows,all real_ppp 2010-2012 vs 2022-2024,pct_change,-44.205972499312786,-44.205972499312786,0.0,value,PASS
+rolling_windows,all real_price 2010-2012 vs 2023-2025,n_early,1125.0,1125.0,0.0,count,PASS
+rolling_windows,all real_price 2010-2012 vs 2023-2025,n_late,1671.0,1671.0,0.0,count,PASS
+rolling_windows,all real_price 2010-2012 vs 2023-2025,median_early,22.131588078291813,22.131588078291813,0.0,value,PASS
+rolling_windows,all real_price 2010-2012 vs 2023-2025,median_late,39.99,39.99,0.0,value,PASS
+rolling_windows,all real_price 2010-2012 vs 2023-2025,pct_change,80.69195874481755,80.69195874481755,0.0,value,PASS
+rolling_windows,all real_ppp 2010-2012 vs 2023-2025,n_early,836.0,836.0,0.0,count,PASS
+rolling_windows,all real_ppp 2010-2012 vs 2023-2025,n_late,1299.0,1299.0,0.0,count,PASS
+rolling_windows,all real_ppp 2010-2012 vs 2023-2025,median_early,0.2025018244704313,0.2025018244704313,0.0,value,PASS
+rolling_windows,all real_ppp 2010-2012 vs 2023-2025,median_late,0.10802309308852681,0.10802309308852681,0.0,value,PASS
+rolling_windows,all real_ppp 2010-2012 vs 2023-2025,pct_change,-46.65574328971045,-46.65574328971045,0.0,value,PASS
+rolling_windows,normal real_price 2006-2008 vs 2021-2023,n_early,465.0,465.0,0.0,count,PASS
+rolling_windows,normal real_price 2006-2008 vs 2021-2023,n_late,1196.0,1196.0,0.0,count,PASS
+rolling_windows,normal real_price 2006-2008 vs 2021-2023,median_early,38.80234380877969,38.80234380877969,0.0,value,PASS
+rolling_windows,normal real_price 2006-2008 vs 2021-2023,median_late,42.25276030350966,42.25276030350966,0.0,value,PASS
+rolling_windows,normal real_price 2006-2008 vs 2021-2023,pct_change,8.89228885691502,8.89228885691502,0.0,value,PASS
+rolling_windows,normal real_ppp 2006-2008 vs 2021-2023,n_early,465.0,465.0,0.0,count,PASS
+rolling_windows,normal real_ppp 2006-2008 vs 2021-2023,n_late,1196.0,1196.0,0.0,count,PASS
+rolling_windows,normal real_ppp 2006-2008 vs 2021-2023,median_early,0.16795545345979704,0.16795545345979704,0.0,value,PASS
+rolling_windows,normal real_ppp 2006-2008 vs 2021-2023,median_late,0.12066139699416546,0.12066139699416546,0.0,value,PASS
+rolling_windows,normal real_ppp 2006-2008 vs 2021-2023,pct_change,-28.158690588128,-28.158690588128,0.0,value,PASS
+rolling_windows,normal real_price 2006-2008 vs 2022-2024,n_early,465.0,465.0,0.0,count,PASS
+rolling_windows,normal real_price 2006-2008 vs 2022-2024,n_late,1208.0,1208.0,0.0,count,PASS
+rolling_windows,normal real_price 2006-2008 vs 2022-2024,median_early,38.80234380877969,38.80234380877969,0.0,value,PASS
+rolling_windows,normal real_price 2006-2008 vs 2022-2024,median_late,43.99207452461089,43.99207452461089,0.0,value,PASS
+rolling_windows,normal real_price 2006-2008 vs 2022-2024,pct_change,13.374786691769213,13.374786691769213,0.0,value,PASS
+rolling_windows,normal real_ppp 2006-2008 vs 2022-2024,n_early,465.0,465.0,0.0,count,PASS
+rolling_windows,normal real_ppp 2006-2008 vs 2022-2024,n_late,1208.0,1208.0,0.0,count,PASS
+rolling_windows,normal real_ppp 2006-2008 vs 2022-2024,median_early,0.16795545345979704,0.16795545345979704,0.0,value,PASS
+rolling_windows,normal real_ppp 2006-2008 vs 2022-2024,median_late,0.11333100217427089,0.11333100217427089,0.0,value,PASS
+rolling_windows,normal real_ppp 2006-2008 vs 2022-2024,pct_change,-32.523178116750714,-32.523178116750714,0.0,value,PASS
+rolling_windows,normal real_price 2006-2008 vs 2023-2025,n_early,465.0,465.0,0.0,count,PASS
+rolling_windows,normal real_price 2006-2008 vs 2023-2025,n_late,1266.0,1266.0,0.0,count,PASS
+rolling_windows,normal real_price 2006-2008 vs 2023-2025,median_early,38.80234380877969,38.80234380877969,0.0,value,PASS
+rolling_windows,normal real_price 2006-2008 vs 2023-2025,median_late,46.173807720385476,46.173807720385476,0.0,value,PASS
+rolling_windows,normal real_price 2006-2008 vs 2023-2025,pct_change,18.997470740254265,18.997470740254265,0.0,value,PASS
+rolling_windows,normal real_ppp 2006-2008 vs 2023-2025,n_early,465.0,465.0,0.0,count,PASS
+rolling_windows,normal real_ppp 2006-2008 vs 2023-2025,n_late,1266.0,1266.0,0.0,count,PASS
+rolling_windows,normal real_ppp 2006-2008 vs 2023-2025,median_early,0.16795545345979704,0.16795545345979704,0.0,value,PASS
+rolling_windows,normal real_ppp 2006-2008 vs 2023-2025,median_late,0.10861534678442761,0.10861534678442761,0.0,value,PASS
+rolling_windows,normal real_ppp 2006-2008 vs 2023-2025,pct_change,-35.33086032813664,-35.33086032813664,0.0,value,PASS
+rolling_windows,normal real_price 2007-2009 vs 2021-2023,n_early,589.0,589.0,0.0,count,PASS
+rolling_windows,normal real_price 2007-2009 vs 2021-2023,n_late,1196.0,1196.0,0.0,count,PASS
+rolling_windows,normal real_price 2007-2009 vs 2021-2023,median_early,37.3675962248552,37.3675962248552,0.0,value,PASS
+rolling_windows,normal real_price 2007-2009 vs 2021-2023,median_late,42.25276030350966,42.25276030350966,0.0,value,PASS
+rolling_windows,normal real_price 2007-2009 vs 2021-2023,pct_change,13.073262859239199,13.073262859239199,0.0,value,PASS
+rolling_windows,normal real_ppp 2007-2009 vs 2021-2023,n_early,589.0,589.0,0.0,count,PASS
+rolling_windows,normal real_ppp 2007-2009 vs 2021-2023,n_late,1196.0,1196.0,0.0,count,PASS
+rolling_windows,normal real_ppp 2007-2009 vs 2021-2023,median_early,0.17457888602615462,0.17457888602615462,0.0,value,PASS
+rolling_windows,normal real_ppp 2007-2009 vs 2021-2023,median_late,0.12066139699416546,0.12066139699416546,0.0,value,PASS
+rolling_windows,normal real_ppp 2007-2009 vs 2021-2023,pct_change,-30.884312679089664,-30.884312679089664,0.0,value,PASS
+rolling_windows,normal real_price 2007-2009 vs 2022-2024,n_early,589.0,589.0,0.0,count,PASS
+rolling_windows,normal real_price 2007-2009 vs 2022-2024,n_late,1208.0,1208.0,0.0,count,PASS
+rolling_windows,normal real_price 2007-2009 vs 2022-2024,median_early,37.3675962248552,37.3675962248552,0.0,value,PASS
+rolling_windows,normal real_price 2007-2009 vs 2022-2024,median_late,43.99207452461089,43.99207452461089,0.0,value,PASS
+rolling_windows,normal real_price 2007-2009 vs 2022-2024,pct_change,17.727868444878435,17.727868444878435,0.0,value,PASS
+rolling_windows,normal real_ppp 2007-2009 vs 2022-2024,n_early,589.0,589.0,0.0,count,PASS
+rolling_windows,normal real_ppp 2007-2009 vs 2022-2024,n_late,1208.0,1208.0,0.0,count,PASS
+rolling_windows,normal real_ppp 2007-2009 vs 2022-2024,median_early,0.17457888602615462,0.17457888602615462,0.0,value,PASS
+rolling_windows,normal real_ppp 2007-2009 vs 2022-2024,median_late,0.11333100217427089,0.11333100217427089,0.0,value,PASS
+rolling_windows,normal real_ppp 2007-2009 vs 2022-2024,pct_change,-35.08321381012126,-35.08321381012126,0.0,value,PASS
+rolling_windows,normal real_price 2007-2009 vs 2023-2025,n_early,589.0,589.0,0.0,count,PASS
+rolling_windows,normal real_price 2007-2009 vs 2023-2025,n_late,1266.0,1266.0,0.0,count,PASS
+rolling_windows,normal real_price 2007-2009 vs 2023-2025,median_early,37.3675962248552,37.3675962248552,0.0,value,PASS
+rolling_windows,normal real_price 2007-2009 vs 2023-2025,median_late,46.173807720385476,46.173807720385476,0.0,value,PASS
+rolling_windows,normal real_price 2007-2009 vs 2023-2025,pct_change,23.566438265228285,23.566438265228285,0.0,value,PASS
+rolling_windows,normal real_ppp 2007-2009 vs 2023-2025,n_early,589.0,589.0,0.0,count,PASS
+rolling_windows,normal real_ppp 2007-2009 vs 2023-2025,n_late,1266.0,1266.0,0.0,count,PASS
+rolling_windows,normal real_ppp 2007-2009 vs 2023-2025,median_early,0.17457888602615462,0.17457888602615462,0.0,value,PASS
+rolling_windows,normal real_ppp 2007-2009 vs 2023-2025,median_late,0.10861534678442761,0.10861534678442761,0.0,value,PASS
+rolling_windows,normal real_ppp 2007-2009 vs 2023-2025,pct_change,-37.784374011783214,-37.784374011783214,0.0,value,PASS
+rolling_windows,normal real_price 2008-2010 vs 2021-2023,n_early,671.0,671.0,0.0,count,PASS
+rolling_windows,normal real_price 2008-2010 vs 2021-2023,n_late,1196.0,1196.0,0.0,count,PASS
+rolling_windows,normal real_price 2008-2010 vs 2021-2023,median_early,29.99781189258729,29.99781189258729,0.0,value,PASS
+rolling_windows,normal real_price 2008-2010 vs 2021-2023,median_late,42.25276030350966,42.25276030350966,0.0,value,PASS
+rolling_windows,normal real_price 2008-2010 vs 2021-2023,pct_change,40.85280771412088,40.85280771412088,0.0,value,PASS
+rolling_windows,normal real_ppp 2008-2010 vs 2021-2023,n_early,671.0,671.0,0.0,count,PASS
+rolling_windows,normal real_ppp 2008-2010 vs 2021-2023,n_late,1196.0,1196.0,0.0,count,PASS
+rolling_windows,normal real_ppp 2008-2010 vs 2021-2023,median_early,0.18803240530861118,0.18803240530861118,0.0,value,PASS
+rolling_windows,normal real_ppp 2008-2010 vs 2021-2023,median_late,0.12066139699416546,0.12066139699416546,0.0,value,PASS
+rolling_windows,normal real_ppp 2008-2010 vs 2021-2023,pct_change,-35.82946684316034,-35.82946684316034,0.0,value,PASS
+rolling_windows,normal real_price 2008-2010 vs 2022-2024,n_early,671.0,671.0,0.0,count,PASS
+rolling_windows,normal real_price 2008-2010 vs 2022-2024,n_late,1208.0,1208.0,0.0,count,PASS
+rolling_windows,normal real_price 2008-2010 vs 2022-2024,median_early,29.99781189258729,29.99781189258729,0.0,value,PASS
+rolling_windows,normal real_price 2008-2010 vs 2022-2024,median_late,43.99207452461089,43.99207452461089,0.0,value,PASS
+rolling_windows,normal real_price 2008-2010 vs 2022-2024,pct_change,46.65094468267434,46.65094468267434,0.0,value,PASS
+rolling_windows,normal real_ppp 2008-2010 vs 2022-2024,n_early,671.0,671.0,0.0,count,PASS
+rolling_windows,normal real_ppp 2008-2010 vs 2022-2024,n_late,1208.0,1208.0,0.0,count,PASS
+rolling_windows,normal real_ppp 2008-2010 vs 2022-2024,median_early,0.18803240530861118,0.18803240530861118,0.0,value,PASS
+rolling_windows,normal real_ppp 2008-2010 vs 2022-2024,median_late,0.11333100217427089,0.11333100217427089,0.0,value,PASS
+rolling_windows,normal real_ppp 2008-2010 vs 2022-2024,pct_change,-39.72794104916938,-39.72794104916938,0.0,value,PASS
+rolling_windows,normal real_price 2008-2010 vs 2023-2025,n_early,671.0,671.0,0.0,count,PASS
+rolling_windows,normal real_price 2008-2010 vs 2023-2025,n_late,1266.0,1266.0,0.0,count,PASS
+rolling_windows,normal real_price 2008-2010 vs 2023-2025,median_early,29.99781189258729,29.99781189258729,0.0,value,PASS
+rolling_windows,normal real_price 2008-2010 vs 2023-2025,median_late,46.173807720385476,46.173807720385476,0.0,value,PASS
+rolling_windows,normal real_price 2008-2010 vs 2023-2025,pct_change,53.92391913690015,53.92391913690015,0.0,value,PASS
+rolling_windows,normal real_ppp 2008-2010 vs 2023-2025,n_early,671.0,671.0,0.0,count,PASS
+rolling_windows,normal real_ppp 2008-2010 vs 2023-2025,n_late,1266.0,1266.0,0.0,count,PASS
+rolling_windows,normal real_ppp 2008-2010 vs 2023-2025,median_early,0.18803240530861118,0.18803240530861118,0.0,value,PASS
+rolling_windows,normal real_ppp 2008-2010 vs 2023-2025,median_late,0.10861534678442761,0.10861534678442761,0.0,value,PASS
+rolling_windows,normal real_ppp 2008-2010 vs 2023-2025,pct_change,-42.235836101675694,-42.235836101675694,0.0,value,PASS
+rolling_windows,normal real_price 2009-2011 vs 2021-2023,n_early,753.0,753.0,0.0,count,PASS
+rolling_windows,normal real_price 2009-2011 vs 2021-2023,n_late,1196.0,1196.0,0.0,count,PASS
+rolling_windows,normal real_price 2009-2011 vs 2021-2023,median_early,29.51370551601423,29.51370551601423,0.0,value,PASS
+rolling_windows,normal real_price 2009-2011 vs 2021-2023,median_late,42.25276030350966,42.25276030350966,0.0,value,PASS
+rolling_windows,normal real_price 2009-2011 vs 2021-2023,pct_change,43.163183222056546,43.163183222056546,0.0,value,PASS
+rolling_windows,normal real_ppp 2009-2011 vs 2021-2023,n_early,753.0,753.0,0.0,count,PASS
+rolling_windows,normal real_ppp 2009-2011 vs 2021-2023,n_late,1196.0,1196.0,0.0,count,PASS
+rolling_windows,normal real_ppp 2009-2011 vs 2021-2023,median_early,0.2035427966621671,0.2035427966621671,0.0,value,PASS
+rolling_windows,normal real_ppp 2009-2011 vs 2021-2023,median_late,0.12066139699416546,0.12066139699416546,0.0,value,PASS
+rolling_windows,normal real_ppp 2009-2011 vs 2021-2023,pct_change,-40.71939711311187,-40.71939711311187,0.0,value,PASS
+rolling_windows,normal real_price 2009-2011 vs 2022-2024,n_early,753.0,753.0,0.0,count,PASS
+rolling_windows,normal real_price 2009-2011 vs 2022-2024,n_late,1208.0,1208.0,0.0,count,PASS
+rolling_windows,normal real_price 2009-2011 vs 2022-2024,median_early,29.51370551601423,29.51370551601423,0.0,value,PASS
+rolling_windows,normal real_price 2009-2011 vs 2022-2024,median_late,43.99207452461089,43.99207452461089,0.0,value,PASS
+rolling_windows,normal real_price 2009-2011 vs 2022-2024,pct_change,49.0564256688834,49.0564256688834,0.0,value,PASS
+rolling_windows,normal real_ppp 2009-2011 vs 2022-2024,n_early,753.0,753.0,0.0,count,PASS
+rolling_windows,normal real_ppp 2009-2011 vs 2022-2024,n_late,1208.0,1208.0,0.0,count,PASS
+rolling_windows,normal real_ppp 2009-2011 vs 2022-2024,median_early,0.2035427966621671,0.2035427966621671,0.0,value,PASS
+rolling_windows,normal real_ppp 2009-2011 vs 2022-2024,median_late,0.11333100217427089,0.11333100217427089,0.0,value,PASS
+rolling_windows,normal real_ppp 2009-2011 vs 2022-2024,pct_change,-44.3207993440448,-44.3207993440448,0.0,value,PASS
+rolling_windows,normal real_price 2009-2011 vs 2023-2025,n_early,753.0,753.0,0.0,count,PASS
+rolling_windows,normal real_price 2009-2011 vs 2023-2025,n_late,1266.0,1266.0,0.0,count,PASS
+rolling_windows,normal real_price 2009-2011 vs 2023-2025,median_early,29.51370551601423,29.51370551601423,0.0,value,PASS
+rolling_windows,normal real_price 2009-2011 vs 2023-2025,median_late,46.173807720385476,46.173807720385476,0.0,value,PASS
+rolling_windows,normal real_price 2009-2011 vs 2023-2025,pct_change,56.448697014108994,56.448697014108994,0.0,value,PASS
+rolling_windows,normal real_ppp 2009-2011 vs 2023-2025,n_early,753.0,753.0,0.0,count,PASS
+rolling_windows,normal real_ppp 2009-2011 vs 2023-2025,n_late,1266.0,1266.0,0.0,count,PASS
+rolling_windows,normal real_ppp 2009-2011 vs 2023-2025,median_early,0.2035427966621671,0.2035427966621671,0.0,value,PASS
+rolling_windows,normal real_ppp 2009-2011 vs 2023-2025,median_late,0.10861534678442761,0.10861534678442761,0.0,value,PASS
+rolling_windows,normal real_ppp 2009-2011 vs 2023-2025,pct_change,-46.637587492372234,-46.637587492372234,0.0,value,PASS
+rolling_windows,normal real_price 2010-2012 vs 2021-2023,n_early,805.0,805.0,0.0,count,PASS
+rolling_windows,normal real_price 2010-2012 vs 2021-2023,n_late,1196.0,1196.0,0.0,count,PASS
+rolling_windows,normal real_price 2010-2012 vs 2021-2023,median_early,28.03052592837792,28.03052592837792,0.0,value,PASS
+rolling_windows,normal real_price 2010-2012 vs 2021-2023,median_late,42.25276030350966,42.25276030350966,0.0,value,PASS
+rolling_windows,normal real_price 2010-2012 vs 2021-2023,pct_change,50.73837862147725,50.73837862147725,0.0,value,PASS
+rolling_windows,normal real_ppp 2010-2012 vs 2021-2023,n_early,805.0,805.0,0.0,count,PASS
+rolling_windows,normal real_ppp 2010-2012 vs 2021-2023,n_late,1196.0,1196.0,0.0,count,PASS
+rolling_windows,normal real_ppp 2010-2012 vs 2021-2023,median_early,0.19945968273815248,0.19945968273815248,0.0,value,PASS
+rolling_windows,normal real_ppp 2010-2012 vs 2021-2023,median_late,0.12066139699416546,0.12066139699416546,0.0,value,PASS
+rolling_windows,normal real_ppp 2010-2012 vs 2021-2023,pct_change,-39.50587139328411,-39.50587139328411,0.0,value,PASS
+rolling_windows,normal real_price 2010-2012 vs 2022-2024,n_early,805.0,805.0,0.0,count,PASS
+rolling_windows,normal real_price 2010-2012 vs 2022-2024,n_late,1208.0,1208.0,0.0,count,PASS
+rolling_windows,normal real_price 2010-2012 vs 2022-2024,median_early,28.03052592837792,28.03052592837792,0.0,value,PASS
+rolling_windows,normal real_price 2010-2012 vs 2022-2024,median_late,43.99207452461089,43.99207452461089,0.0,value,PASS
+rolling_windows,normal real_price 2010-2012 vs 2022-2024,pct_change,56.94345028351253,56.94345028351253,0.0,value,PASS
+rolling_windows,normal real_ppp 2010-2012 vs 2022-2024,n_early,805.0,805.0,0.0,count,PASS
+rolling_windows,normal real_ppp 2010-2012 vs 2022-2024,n_late,1208.0,1208.0,0.0,count,PASS
+rolling_windows,normal real_ppp 2010-2012 vs 2022-2024,median_early,0.19945968273815248,0.19945968273815248,0.0,value,PASS
+rolling_windows,normal real_ppp 2010-2012 vs 2022-2024,median_late,0.11333100217427089,0.11333100217427089,0.0,value,PASS
+rolling_windows,normal real_ppp 2010-2012 vs 2022-2024,pct_change,-43.18099747353452,-43.18099747353452,0.0,value,PASS
+rolling_windows,normal real_price 2010-2012 vs 2023-2025,n_early,805.0,805.0,0.0,count,PASS
+rolling_windows,normal real_price 2010-2012 vs 2023-2025,n_late,1266.0,1266.0,0.0,count,PASS
+rolling_windows,normal real_price 2010-2012 vs 2023-2025,median_early,28.03052592837792,28.03052592837792,0.0,value,PASS
+rolling_windows,normal real_price 2010-2012 vs 2023-2025,median_late,46.173807720385476,46.173807720385476,0.0,value,PASS
+rolling_windows,normal real_price 2010-2012 vs 2023-2025,pct_change,64.72686897979112,64.72686897979112,0.0,value,PASS
+rolling_windows,normal real_ppp 2010-2012 vs 2023-2025,n_early,805.0,805.0,0.0,count,PASS
+rolling_windows,normal real_ppp 2010-2012 vs 2023-2025,n_late,1266.0,1266.0,0.0,count,PASS
+rolling_windows,normal real_ppp 2010-2012 vs 2023-2025,median_early,0.19945968273815248,0.19945968273815248,0.0,value,PASS
+rolling_windows,normal real_ppp 2010-2012 vs 2023-2025,median_late,0.10861534678442761,0.10861534678442761,0.0,value,PASS
+rolling_windows,normal real_ppp 2010-2012 vs 2023-2025,pct_change,-45.54521229886036,-45.54521229886036,0.0,value,PASS
+models,all A_unadjusted window,n,6540.0,6540.0,0.0,count,PASS
+models,all A_unadjusted window,clusters,117.0,117.0,0.0,count,PASS
+models,all A_unadjusted window,effect_pct,23.42319473953023,23.42319473953023,0.0,value,PASS
+models,all A_unadjusted window,theme_low_pct,-0.9057920039408127,-0.9057920039408732,6.050715484207103e-14,value,PASS
+models,all A_unadjusted window,theme_high_pct,53.725281303199935,53.72528130320005,1.1368683772161603e-13,value,PASS
+models,all B_size window,n,6540.0,6540.0,0.0,count,PASS
+models,all B_size window,clusters,117.0,117.0,0.0,count,PASS
+models,all B_size window,effect_pct,-33.29981965520786,-33.299819655204445,3.417710559006082e-12,value,PASS
+models,all B_size window,theme_low_pct,-48.50101175383213,-48.501011753829225,2.9061197892588098e-12,value,PASS
+models,all B_size window,theme_high_pct,-13.611622100967264,-13.611622100963272,3.991473818132363e-12,value,PASS
+models,all D_size_theme window,n,6540.0,6540.0,0.0,count,PASS
+models,all D_size_theme window,clusters,117.0,117.0,0.0,count,PASS
+models,all D_size_theme window,effect_pct,-20.481705736477178,-20.481705736467433,9.745093620949774e-12,value,PASS
+models,all D_size_theme window,theme_low_pct,-27.087581720222026,-27.087581720213944,8.08242361927114e-12,value,PASS
+models,all D_size_theme window,theme_high_pct,-13.277336402187128,-13.277336402175505,1.1622702800195839e-11,value,PASS
+models,all D_pooled_small window,n,6540.0,6540.0,0.0,count,PASS
+models,all D_pooled_small window,clusters,117.0,117.0,0.0,count,PASS
+models,all D_pooled_small window,effect_pct,-15.573086877757053,-15.573086877752464,4.588329716170847e-12,value,PASS
+models,all D_pooled_small window,theme_low_pct,-27.015459653517244,-27.01545965351381,3.4354741274000844e-12,value,PASS
+models,all D_pooled_small window,theme_high_pct,-2.336801389552579,-2.336801389546567,6.012079722950148e-12,value,PASS
+models,normal A_unadjusted window,n,6351.0,6351.0,0.0,count,PASS
+models,normal A_unadjusted window,clusters,114.0,114.0,0.0,count,PASS
+models,normal A_unadjusted window,effect_pct,18.69356356485149,18.69356356485149,0.0,value,PASS
+models,normal A_unadjusted window,theme_low_pct,-3.672535875372422,-3.6725358753730264,6.044054146059352e-13,value,PASS
+models,normal A_unadjusted window,theme_high_pct,46.252807127739906,46.2528071277408,8.952838470577262e-13,value,PASS
+models,normal B_size window,n,6351.0,6351.0,0.0,count,PASS
+models,normal B_size window,clusters,114.0,114.0,0.0,count,PASS
+models,normal B_size window,effect_pct,-33.62585510710401,-33.62585510710634,2.3305801732931286e-12,value,PASS
+models,normal B_size window,theme_low_pct,-46.59930256620179,-46.59930256620396,2.1671553440683056e-12,value,PASS
+models,normal B_size window,theme_high_pct,-17.500569805764034,-17.50056980576647,2.4371615836571436e-12,value,PASS
+models,normal D_size_theme window,n,6351.0,6351.0,0.0,count,PASS
+models,normal D_size_theme window,clusters,114.0,114.0,0.0,count,PASS
+models,normal D_size_theme window,effect_pct,-18.962759279656282,-18.962759279660123,3.8404834867833415e-12,value,PASS
+models,normal D_size_theme window,theme_low_pct,-26.07825723520762,-26.078257235209822,2.2026824808563106e-12,value,PASS
+models,normal D_size_theme window,theme_high_pct,-11.162343608940228,-11.162343608946,5.771383371211414e-12,value,PASS
+models,normal D_pooled_small window,n,6351.0,6351.0,0.0,count,PASS
+models,normal D_pooled_small window,clusters,114.0,114.0,0.0,count,PASS
+models,normal D_pooled_small window,effect_pct,-25.827126162040386,-25.827126162043,2.6147972675971687e-12,value,PASS
+models,normal D_pooled_small window,theme_low_pct,-38.95471612853445,-38.954716128536724,2.2737367544323206e-12,value,PASS
+models,normal D_pooled_small window,theme_high_pct,-9.876490623487827,-9.876490623490804,2.9771740628348198e-12,value,PASS
+models,all D_size_theme linear year-clustered,effect_pct,-1.5977784866141553,-1.5977784866140308,1.2456702336294256e-13,value,PASS
+models,all D_size_theme linear year-clustered,year_low_pct,-2.118808788507061,-2.118808788506977,8.393286066166183e-14,value,PASS
+models,all D_size_theme linear year-clustered,year_high_pct,-1.0739746940012194,-1.0739746940010544,1.6497914145929826e-13,value,PASS
+models,all D_size_theme linear theme-clustered,effect_pct,-1.5977784866141553,-1.5977784866140308,1.2456702336294256e-13,value,PASS
+models,all D_size_theme linear theme-clustered,theme_low_pct,-1.969567447410506,-1.969567447410374,1.3211653993039363e-13,value,PASS
+models,all D_size_theme linear theme-clustered,theme_high_pct,-1.224579483775035,-1.224579483774919,1.1590728377086634e-13,value,PASS
+models,all D_size_theme linear two-way theme x year,effect_pct,-1.5977784866141553,-1.5977784866140308,1.2456702336294256e-13,value,PASS
+models,all D_size_theme linear two-way theme x year,twoway_low_pct,-2.100048394411638,-2.1000483944115516,8.659739592076221e-14,value,PASS
+models,all D_size_theme linear two-way theme x year,twoway_high_pct,-1.0929317127800553,-1.0929317127798932,1.6209256159527285e-13,value,PASS
+models,"all D_size_theme linear wild cluster bootstrap-t by year (Rademacher, 9,999, symmetric)",effect_pct,-1.5977784866140945,-1.5977784866140308,6.372680161348399e-14,value,PASS
+models,"all D_size_theme linear wild cluster bootstrap-t by year (Rademacher, 9,999, symmetric)",wild_low_pct,-2.137122138900708,-2.13712213890058,1.2789769243681803e-13,interval,PASS
+models,"all D_size_theme linear wild cluster bootstrap-t by year (Rademacher, 9,999, symmetric)",wild_high_pct,-1.0554623938922556,-1.0554623938923848,1.2922996006636822e-13,interval,PASS
+models,normal D_size_theme linear year-clustered,effect_pct,-1.396125716519193,-1.396125716519304,1.1102230246251565e-13,value,PASS
+models,normal D_size_theme linear year-clustered,year_low_pct,-1.9355647771900568,-1.935564777190157,1.0014211682118912e-13,value,PASS
+models,normal D_size_theme linear year-clustered,year_high_pct,-0.8537192752733396,-0.8537192752734615,1.219024881038422e-13,value,PASS
+models,normal D_size_theme linear theme-clustered,effect_pct,-1.396125716519193,-1.396125716519304,1.1102230246251565e-13,value,PASS
+models,normal D_size_theme linear theme-clustered,theme_low_pct,-1.7814870609243663,-1.7814870609244673,1.0103029524088925e-13,value,PASS
+models,normal D_size_theme linear theme-clustered,theme_high_pct,-1.0092524029208607,-1.0092524029209813,1.20570220474292e-13,value,PASS
+models,normal D_size_theme linear two-way theme x year,effect_pct,-1.396125716519193,-1.396125716519304,1.1102230246251565e-13,value,PASS
+models,normal D_size_theme linear two-way theme x year,twoway_low_pct,-1.9255539145966272,-1.925553914596712,8.482103908136196e-14,value,PASS
+models,normal D_size_theme linear two-way theme x year,twoway_high_pct,-0.8638395444423395,-0.8638395444424771,1.376676550535194e-13,value,PASS
+models,"normal D_size_theme linear wild cluster bootstrap-t by year (Rademacher, 9,999, symmetric)",effect_pct,-1.3961257165193415,-1.396125716519304,3.752553823233029e-14,value,PASS
+models,"normal D_size_theme linear wild cluster bootstrap-t by year (Rademacher, 9,999, symmetric)",wild_low_pct,-1.9418008955417299,-1.9418008955416215,1.0835776720341528e-13,interval,PASS
+models,"normal D_size_theme linear wild cluster bootstrap-t by year (Rademacher, 9,999, symmetric)",wild_high_pct,-0.8474139591820288,-0.8474139591821379,1.0913492332065289e-13,interval,PASS
+price_points,normal,n,6351.0,6351.0,0.0,count,PASS
+price_points,normal,pct_ending_99,99.0552668871044,99.0552668871044,0.0,value,PASS
+price_points,normal,top10_share_pct,65.70618800188947,65.70618800188947,0.0,value,PASS
+age,normal 18 excluding known 18+,n_early,465.0,465.0,0.0,count,PASS
+age,normal 18 excluding known 18+,n_late,1083.0,1083.0,0.0,count,PASS
+age,normal 18 excluding known 18+,median_early,38.80234380877969,38.80234380877969,0.0,value,PASS
+age,normal 18 excluding known 18+,median_late,39.99,39.99,0.0,value,PASS
+age,normal 18 excluding known 18+,pct_change,3.0607846708259556,3.0607846708259556,0.0,value,PASS
+age,normal 18 known age < 18 only,n_early,168.0,168.0,0.0,count,PASS
+age,normal 18 known age < 18 only,n_late,966.0,966.0,0.0,count,PASS
+age,normal 18 known age < 18 only,median_early,47.237780418854854,47.237780418854854,0.0,value,PASS
+age,normal 18 known age < 18 only,median_late,41.04224429291432,41.04224429291432,0.0,value,PASS
+age,normal 18 known age < 18 only,pct_change,-13.115637676040349,-13.115637676040349,0.0,value,PASS
+age,normal missing age,n_early,297.0,297.0,0.0,count,PASS
+age,normal missing age,n_late,117.0,117.0,0.0,count,PASS
+licensing,normal 2006-08,n,465.0,465.0,0.0,count,PASS
+licensing,normal 2006-08,licensed,71.0,71.0,0.0,count,PASS
+licensing,normal 2006-08,licensed_pct,15.268817204301074,15.268817204301074,0.0,value,PASS
+licensing,normal 2023-25,n,1266.0,1266.0,0.0,count,PASS
+licensing,normal 2023-25,licensed,565.0,565.0,0.0,count,PASS
+licensing,normal 2023-25,licensed_pct,44.62875197472354,44.62875197472354,0.0,value,PASS

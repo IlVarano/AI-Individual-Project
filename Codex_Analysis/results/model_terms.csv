@@ -1,0 +1,125 @@
+model,specification,term,coefficient,standard_error,n
+year only,log_price ~ t,Intercept,3.3138873043046515,0.09046767632125524,6540
+year only,log_price ~ t,t,0.025772336291350936,0.006645053259524817,6540
+size,log_price ~ t + log_pieces,Intercept,1.0214531252194863,0.14628963625537228,6540
+size,log_price ~ t + log_pieces,t,-0.017277803630910138,0.002164897211173732,6540
+size,log_price ~ t + log_pieces,log_pieces,0.525973570174188,0.024843276379742953,6540
+size and theme,log_price ~ t + log_pieces + C(theme),Intercept,0.13396161344532298,0.13783005642523066,6540
+size and theme,log_price ~ t + log_pieces + C(theme),C(theme)[T.Agents],-0.205601461166937,0.03886129705493383,6540
+size and theme,log_price ~ t + log_pieces + C(theme),C(theme)[T.Animal Crossing],-0.18401429559972027,0.05979972893652492,6540
+size and theme,log_price ~ t + log_pieces + C(theme),C(theme)[T.Aqua Raiders],-0.4588512675246097,0.041280869142245956,6540
+size and theme,log_price ~ t + log_pieces + C(theme),C(theme)[T.Architecture],-0.05582222543082693,0.05594811988445667,6540
+size and theme,log_price ~ t + log_pieces + C(theme),C(theme)[T.Art],-0.4173468629317729,0.10672810937043528,6540
+size and theme,log_price ~ t + log_pieces + C(theme),C(theme)[T.Atlantis],-0.2671238731095434,0.06909869937024915,6540
+size and theme,log_price ~ t + log_pieces + C(theme),C(theme)[T.Avatar],-0.012766743077877618,0.050760850038825474,6540
+size and theme,log_price ~ t + log_pieces + C(theme),C(theme)[T.Batman],-0.21826565924303135,0.04493540132468463,6540
+size and theme,log_price ~ t + log_pieces + C(theme),C(theme)[T.Belville],0.4263978990364794,0.08998650100305597,6540
+size and theme,log_price ~ t + log_pieces + C(theme),C(theme)[T.Ben 10: Alien Force],0.9876799380906756,0.08842857775199832,6540
+size and theme,log_price ~ t + log_pieces + C(theme),C(theme)[T.Bionicle],-0.03270618161502753,0.08571629018388895,6540
+size and theme,log_price ~ t + log_pieces + C(theme),C(theme)[T.Bluey],0.12944386276219433,0.06960971622002894,6540
+size and theme,log_price ~ t + log_pieces + C(theme),C(theme)[T.Books],1.4340105071449392,0.33033030440352856,6540
+size and theme,log_price ~ t + log_pieces + C(theme),C(theme)[T.Boost],0.7028367859729969,0.03055812199880764,6540
+size and theme,log_price ~ t + log_pieces + C(theme),C(theme)[T.Botanicals],-0.4060700869825222,0.13537141517163098,6540
+size and theme,log_price ~ t + log_pieces + C(theme),C(theme)[T.Brick Sketches],-0.4032931968257626,0.11145008586815826,6540
+size and theme,log_price ~ t + log_pieces + C(theme),C(theme)[T.BrickHeadz],-0.7156941008491842,0.07052001743234732,6540
+size and theme,log_price ~ t + log_pieces + C(theme),C(theme)[T.BrickLink],0.0672547638923704,0.04188021266882176,6540
+size and theme,log_price ~ t + log_pieces + C(theme),C(theme)[T.Bricks and More],-0.5328800071412284,0.06823262583698776,6540
+size and theme,log_price ~ t + log_pieces + C(theme),C(theme)[T.Bulk Bricks],-1.7018830039106945,0.058327657867717056,6540
+size and theme,log_price ~ t + log_pieces + C(theme),C(theme)[T.Cars],-0.2415514499030622,0.08246327499367091,6540
+size and theme,log_price ~ t + log_pieces + C(theme),C(theme)[T.Castle],-0.05417201674156269,0.07238500348009597,6540
+size and theme,log_price ~ t + log_pieces + C(theme),C(theme)[T.City],-0.03905790884099461,0.03874946897779912,6540
+size and theme,log_price ~ t + log_pieces + C(theme),C(theme)[T.Classic],-0.25576912873024343,0.16899321008329063,6540
+size and theme,log_price ~ t + log_pieces + C(theme),C(theme)[T.Collectable Minifigures],-0.05585598894411627,0.1648159266426156,6540
+size and theme,log_price ~ t + log_pieces + C(theme),C(theme)[T.Creator],-0.5229066371855038,0.05438916867709348,6540
+size and theme,log_price ~ t + log_pieces + C(theme),C(theme)[T.Creator Expert],0.13070907421955413,0.0412654144440865,6540
+size and theme,log_price ~ t + log_pieces + C(theme),C(theme)[T.DC Comics Super Heroes],-0.07830935000221936,0.056130453863600153,6540
+size and theme,log_price ~ t + log_pieces + C(theme),C(theme)[T.DC Super Hero Girls],-0.1258242294559741,0.048043578718842385,6540
+size and theme,log_price ~ t + log_pieces + C(theme),C(theme)[T.Despicable Me],-0.15540879700048926,0.06601325182136762,6540
+size and theme,log_price ~ t + log_pieces + C(theme),C(theme)[T.Dimensions],0.387519162182467,0.0837302800496803,6540
+size and theme,log_price ~ t + log_pieces + C(theme),C(theme)[T.Dino],0.05300408181205429,0.044452126160587815,6540
+size and theme,log_price ~ t + log_pieces + C(theme),C(theme)[T.Disney],-0.01533222852463162,0.039844006532248046,6540
+size and theme,log_price ~ t + log_pieces + C(theme),C(theme)[T.Dots],-0.8308102467983114,0.06491581904349483,6540
+size and theme,log_price ~ t + log_pieces + C(theme),C(theme)[T.Dreamzzz],-0.28022789912303653,0.06988194734631056,6540
+size and theme,log_price ~ t + log_pieces + C(theme),C(theme)[T.Duplo],1.152861469749871,0.0818575863749949,6540
+size and theme,log_price ~ t + log_pieces + C(theme),C(theme)[T.Education],2.0498055186805004,0.29594015290304054,6540
+size and theme,log_price ~ t + log_pieces + C(theme),C(theme)[T.Elves],-0.24463535700963468,0.05331019840396793,6540
+size and theme,log_price ~ t + log_pieces + C(theme),C(theme)[T.Exo-Force],-0.5313800416151955,0.10406031363131206,6540
+size and theme,log_price ~ t + log_pieces + C(theme),C(theme)[T.Factory],0.04220179644741498,0.024865666032474695,6540
+size and theme,log_price ~ t + log_pieces + C(theme),C(theme)[T.Fortnite],-0.2521947968476028,0.12650920707196875,6540
+size and theme,log_price ~ t + log_pieces + C(theme),C(theme)[T.Friends],-0.2625500282553247,0.053926353012044084,6540
+size and theme,log_price ~ t + log_pieces + C(theme),C(theme)[T.Fusion],0.05139865819229028,0.04742184086647388,6540
+size and theme,log_price ~ t + log_pieces + C(theme),C(theme)[T.Gabby's Dollhouse],0.1606196319441684,0.07846002552387846,6540
+size and theme,log_price ~ t + log_pieces + C(theme),C(theme)[T.Games],-0.3839017860999415,0.09669356080218024,6540
+size and theme,log_price ~ t + log_pieces + C(theme),C(theme)[T.Ghostbusters],0.16059005686517835,0.02096326246214034,6540
+size and theme,log_price ~ t + log_pieces + C(theme),C(theme)[T.HERO Factory],0.03451508772902995,0.06911376054639992,6540
+size and theme,log_price ~ t + log_pieces + C(theme),C(theme)[T.Harry Potter],-0.07219146725419144,0.04190224634146827,6540
+size and theme,log_price ~ t + log_pieces + C(theme),C(theme)[T.Hidden Side],-0.2192333595625322,0.05076393588268526,6540
+size and theme,log_price ~ t + log_pieces + C(theme),C(theme)[T.Horizon],-0.6447663805321544,0.04660514539005414,6540
+size and theme,log_price ~ t + log_pieces + C(theme),C(theme)[T.Icons],0.024337512728205613,0.04207642609237621,6540
+size and theme,log_price ~ t + log_pieces + C(theme),C(theme)[T.Ideas],-0.006465971659298603,0.041913170695123216,6540
+size and theme,log_price ~ t + log_pieces + C(theme),C(theme)[T.Indiana Jones],-0.22556023913613438,0.08338631458274354,6540
+size and theme,log_price ~ t + log_pieces + C(theme),C(theme)[T.Juniors],-0.0011975693856282055,0.0745565333015544,6540
+size and theme,log_price ~ t + log_pieces + C(theme),C(theme)[T.Jurassic World],0.07737977323565384,0.046752757798547394,6540
+size and theme,log_price ~ t + log_pieces + C(theme),C(theme)[T.Legends of Chima],-0.15543339860341449,0.06858425586334017,6540
+size and theme,log_price ~ t + log_pieces + C(theme),C(theme)[T.Life of George],0.23580581349066437,0.05311976804876059,6540
+size and theme,log_price ~ t + log_pieces + C(theme),C(theme)[T.Make and Create],-0.6317444632542997,0.05120466047312092,6540
+size and theme,log_price ~ t + log_pieces + C(theme),C(theme)[T.Marvel Super Heroes],-0.13150466287293328,0.0710276500507336,6540
+size and theme,log_price ~ t + log_pieces + C(theme),C(theme)[T.Master Builder Academy],0.15539419394540666,0.04003094099365618,6540
+size and theme,log_price ~ t + log_pieces + C(theme),C(theme)[T.Mindstorms],3.7513733520670334,0.2074858421617893,6540
+size and theme,log_price ~ t + log_pieces + C(theme),C(theme)[T.Minecraft],-0.20775055630095884,0.06280020334528785,6540
+size and theme,log_price ~ t + log_pieces + C(theme),C(theme)[T.Miscellaneous],-0.18201155892729692,0.13035395137364086,6540
+size and theme,log_price ~ t + log_pieces + C(theme),C(theme)[T.Mixels],-0.9428459813997453,0.07111702084119524,6540
+size and theme,log_price ~ t + log_pieces + C(theme),C(theme)[T.Monkie Kid],-0.027133309759483693,0.0474075616897445,6540
+size and theme,log_price ~ t + log_pieces + C(theme),C(theme)[T.Monster Fighters],-0.1768605064777756,0.03799643342253013,6540
+size and theme,log_price ~ t + log_pieces + C(theme),C(theme)[T.Nexo Knights],-0.22057201385248454,0.06256834233682129,6540
+size and theme,log_price ~ t + log_pieces + C(theme),C(theme)[T.Nike],-0.26026923103502586,0.04681110275960143,6540
+size and theme,log_price ~ t + log_pieces + C(theme),C(theme)[T.Ninjago],-0.10536981140515389,0.05845948968353379,6540
+size and theme,log_price ~ t + log_pieces + C(theme),C(theme)[T.One Piece],-0.08737734170337497,0.043820028036745264,6540
+size and theme,log_price ~ t + log_pieces + C(theme),C(theme)[T.Overwatch],-0.2388802763796103,0.04799216111342513,6540
+size and theme,log_price ~ t + log_pieces + C(theme),C(theme)[T.Pharaoh's Quest],-0.052060914742794465,0.053844092911710204,6540
+size and theme,log_price ~ t + log_pieces + C(theme),C(theme)[T.Pirates],-0.06461929089962155,0.0684071237831919,6540
+size and theme,log_price ~ t + log_pieces + C(theme),C(theme)[T.Pirates of the Caribbean],0.03703814230151152,0.05511605131095817,6540
+size and theme,log_price ~ t + log_pieces + C(theme),C(theme)[T.Power Functions],2.5170490782286943,0.16820813445477636,6540
+size and theme,log_price ~ t + log_pieces + C(theme),C(theme)[T.Power Miners],-0.09749340288121464,0.05108795163472614,6540
+size and theme,log_price ~ t + log_pieces + C(theme),C(theme)[T.Powered Up],3.6847185265154505,0.24827127240303362,6540
+size and theme,log_price ~ t + log_pieces + C(theme),C(theme)[T.Prince of Persia],-0.11256684467678738,0.042974531890564216,6540
+size and theme,log_price ~ t + log_pieces + C(theme),C(theme)[T.Promotional],-0.26272034356194507,0.17317046476839243,6540
+size and theme,log_price ~ t + log_pieces + C(theme),C(theme)[T.Quatro],0.6707808752933598,0.0867537882546442,6540
+size and theme,log_price ~ t + log_pieces + C(theme),C(theme)[T.Racers],-0.374011818501197,0.05256953509176826,6540
+size and theme,log_price ~ t + log_pieces + C(theme),C(theme)[T.Scooby-Doo],-0.09010898062625083,0.045996160372124985,6540
+size and theme,log_price ~ t + log_pieces + C(theme),C(theme)[T.Seasonal],-0.6198395151229205,0.08683842054604364,6540
+size and theme,log_price ~ t + log_pieces + C(theme),C(theme)[T.Serious Play],1.5118338815400683,0.023688154648403948,6540
+size and theme,log_price ~ t + log_pieces + C(theme),C(theme)[T.Sonic the Hedgehog],-0.1737015310677907,0.06594015168737452,6540
+size and theme,log_price ~ t + log_pieces + C(theme),C(theme)[T.Space],-0.21088755049259494,0.04720613434277681,6540
+size and theme,log_price ~ t + log_pieces + C(theme),C(theme)[T.Speed Champions],-0.4806265777445243,0.0685809442427934,6540
+size and theme,log_price ~ t + log_pieces + C(theme),C(theme)[T.Speed Racer],-0.301059357457661,0.03777484981073305,6540
+size and theme,log_price ~ t + log_pieces + C(theme),C(theme)[T.SpongeBob SquarePants],-0.25391838140603246,0.08077444654749025,6540
+size and theme,log_price ~ t + log_pieces + C(theme),C(theme)[T.Star Wars],-0.02055495771853985,0.04367311602520367,6540
+size and theme,log_price ~ t + log_pieces + C(theme),C(theme)[T.Stranger Things],0.2216099622599378,0.022147994995742087,6540
+size and theme,log_price ~ t + log_pieces + C(theme),C(theme)[T.Super Mario],-0.05272090261728585,0.07512599323338259,6540
+size and theme,log_price ~ t + log_pieces + C(theme),C(theme)[T.Technic],-0.06427268643793549,0.038596618034285164,6540
+size and theme,log_price ~ t + log_pieces + C(theme),C(theme)[T.Teenage Mutant Ninja Turtles],-0.12698961531984426,0.0588718243779126,6540
+size and theme,log_price ~ t + log_pieces + C(theme),C(theme)[T.The Angry Birds Movie],-0.10446560592832921,0.04588985865535386,6540
+size and theme,log_price ~ t + log_pieces + C(theme),C(theme)[T.The Hobbit],-0.09955060849247474,0.06727232491652858,6540
+size and theme,log_price ~ t + log_pieces + C(theme),C(theme)[T.The LEGO Batman Movie],-0.061520480877864436,0.050905340207251654,6540
+size and theme,log_price ~ t + log_pieces + C(theme),C(theme)[T.The LEGO Movie],-0.27263400367384094,0.07055410196362313,6540
+size and theme,log_price ~ t + log_pieces + C(theme),C(theme)[T.The LEGO Movie 2],-0.062282161390319946,0.05364854370448794,6540
+size and theme,log_price ~ t + log_pieces + C(theme),C(theme)[T.The LEGO Ninjago Movie],-0.21478780589589802,0.0384505108333164,6540
+size and theme,log_price ~ t + log_pieces + C(theme),C(theme)[T.The Legend of Zelda],0.44109251491765145,0.031114123007651484,6540
+size and theme,log_price ~ t + log_pieces + C(theme),C(theme)[T.The Lone Ranger],-0.059416322961833745,0.04207919395057701,6540
+size and theme,log_price ~ t + log_pieces + C(theme),C(theme)[T.The Lord of the Rings],-0.06325776935068067,0.03950168593303453,6540
+size and theme,log_price ~ t + log_pieces + C(theme),C(theme)[T.The Powerpuff Girls],-0.11241510491250728,0.057230511443844216,6540
+size and theme,log_price ~ t + log_pieces + C(theme),C(theme)[T.The Simpsons],0.2080884711234367,0.0498364716331065,6540
+size and theme,log_price ~ t + log_pieces + C(theme),C(theme)[T.Toy Story],0.017278299747974582,0.04511545036047691,6540
+size and theme,log_price ~ t + log_pieces + C(theme),C(theme)[T.Trains],1.679288122951253,0.15091850676008614,6540
+size and theme,log_price ~ t + log_pieces + C(theme),C(theme)[T.Trolls World Tour],-0.12250767200427348,0.05725924032186146,6540
+size and theme,log_price ~ t + log_pieces + C(theme),C(theme)[T.Ultra Agents],-0.17921632536603188,0.04195023490012569,6540
+size and theme,log_price ~ t + log_pieces + C(theme),C(theme)[T.Unikitty],-0.4211347386363957,0.06286308235967905,6540
+size and theme,log_price ~ t + log_pieces + C(theme),C(theme)[T.Vidiyo],0.06853991969847661,0.06362860136594968,6540
+size and theme,log_price ~ t + log_pieces + C(theme),C(theme)[T.Vikings],-0.3087435567510973,0.03240601251849672,6540
+size and theme,log_price ~ t + log_pieces + C(theme),C(theme)[T.Wednesday],-0.1840204903533389,0.0465125027692542,6540
+size and theme,log_price ~ t + log_pieces + C(theme),C(theme)[T.Wicked],-0.16024994696947426,0.047732881271636114,6540
+size and theme,log_price ~ t + log_pieces + C(theme),C(theme)[T.World Racers],-0.11703389009995954,0.040999926227594526,6540
+size and theme,log_price ~ t + log_pieces + C(theme),C(theme)[T.Xtra],-0.27838569359793675,0.14962965271810677,6540
+size and theme,log_price ~ t + log_pieces + C(theme),t,-0.016106805829178505,0.0025365076554233878,6540
+size and theme,log_price ~ t + log_pieces + C(theme),log_pieces,0.6958790850389971,0.018376674722810665,6540

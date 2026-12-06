@@ -1,0 +1,10 @@
+check,result,evidence
+Traced numbers re-derived from result tables,PASS,47 values re-read; mismatches: none
+Traced numbers appear on their slide,PASS,missing: none
+Chart series equal annual_summary_primary.csv,PASS,"2 native charts, 20 categories each (2006-2025)"
+No untraced numbers on slides,PASS,"unexplained numeric tokens: none (excluded: years, file and figure names, age labels, question numbers 1-3, '95% CI', '> 0', '>= 10 pieces')"
+Presentation opens and has 5-7 slides,PASS,7 slides read with python-pptx
+Required markdown reports exist and are non-trivial,PASS,missing: none
+All figures open,PASS,9 PNG figures read
+All result and derived CSVs open and are non-empty,PASS,40 CSV files read
+Numbered scripts present in run order,PASS,"01_clean.py, 02_describe.py, 03_models.py, 04_additional.py, 05_verify.py, 06_presentation.py, 07_final_checks.py"

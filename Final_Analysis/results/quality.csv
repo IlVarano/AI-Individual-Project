@@ -1,0 +1,18 @@
+check,value
+raw records,21546
+exact duplicate rows,0
+duplicate IDs,0
+duplicate number/variant beyond first,3
+US_retailPrice unparseable,0
+US_retailPrice nonfinite observed,0
+US_retailPrice nonpositive,0
+pieces unparseable,0
+pieces nonfinite observed,0
+pieces nonpositive,10
+minifigs unparseable,0
+minifigs nonfinite observed,0
+minifigs nonpositive,0
+agerange_min unparseable,0
+agerange_min nonfinite observed,0
+agerange_min nonpositive,0
+near duplicates among priced beyond first,57

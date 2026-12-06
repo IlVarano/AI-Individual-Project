@@ -1,0 +1,50 @@
+key,slide,displayed,value,table,selector,column,aggregation,format,script
+n_verif_pass,7,24,24,results/tables/verification_checks.csv,result=='PASS',check,count,{},src/05_verify.py
+n_raw,1,"21,546",21546,results/tables/sample_selection_01_clean.csv,step=='Drop exact duplicate rows',rows_before,,"{:,}",src/01_clean.py
+n_scope,1,"15,131",15131,results/tables/sample_selection_01_clean.csv,step=='Keep years 2006-2025',rows_after,,"{:,}",src/01_clean.py
+n_primary,1,"6,351",6351,results/tables/sample_selection_01_clean.csv,step=='Primary: category == Normal',rows_after,,"{:,}",src/01_clean.py
+cpi2025,1,321.943,321.943,results/tables/cpi_table.csv,year==2025,cpi,,{:.3f},src/01_clean.py
+n_priced,2,"8,578",8578,results/tables/sample_selection_01_clean.csv,step=='Plan-literal price sample: valid positive US price',rows_after,,"{:,}",src/01_clean.py
+n_gear,2,"1,973",1973,results/tables/priced_records_by_category_year.csv,year=='All',Gear,,"{:,}",src/01_clean.py
+n_excluded_nonnormal,2,"2,227",2227,results/tables/sample_selection_01_clean.csv,step=='Primary: category == Normal',rows_removed,,"{:,}",src/01_clean.py
+n_raw2,2,"21,546",21546,results/tables/sample_selection_01_clean.csv,step=='Drop exact duplicate rows',rows_before,,"{:,}",src/01_clean.py
+n_exact_dups,2,0,0,results/tables/sample_selection_01_clean.csv,step=='Drop exact duplicate rows',rows_removed,,"{:,}",src/01_clean.py
+n_scope2,2,"15,131",15131,results/tables/sample_selection_01_clean.csv,step=='Keep years 2006-2025',rows_after,,"{:,}",src/01_clean.py
+n_primary2,2,"6,351",6351,results/tables/sample_selection_01_clean.csv,step=='Primary: category == Normal',rows_after,,"{:,}",src/01_clean.py
+n2006,2,92,92,results/tables/annual_summary_primary.csv,year==2006,n_sets,,"{:,}",src/02_describe.py
+chart_slide3,3,line chart (20 years),median_real_price_2025; median_nominal_price,results/tables/annual_summary_primary.csv,(all rows),"median_real_price_2025, median_nominal_price",,,src/02_describe.py
+price_median_pct,3,+19%,18.9975,results/tables/period_comparison.csv,sample=='primary' and comparison=='2006-2008 vs 2023-2025' and variable=='real_price_2025',pct_change_median,,{:+.0f}%,src/02_describe.py
+price_median_ci_lo,3,+0.3%,0.3253,results/tables/period_comparison.csv,sample=='primary' and comparison=='2006-2008 vs 2023-2025' and variable=='real_price_2025',pct_ci_low,,{:+.1f}%,src/02_describe.py
+price_median_ci_hi,3,+57%,56.5902,results/tables/period_comparison.csv,sample=='primary' and comparison=='2006-2008 vs 2023-2025' and variable=='real_price_2025',pct_ci_high,,{:+.0f}%,src/02_describe.py
+price_median_start,3,$38.80,38.8023,results/tables/period_comparison.csv,sample=='primary' and comparison=='2006-2008 vs 2023-2025' and variable=='real_price_2025',median_start,,${:.2f},src/02_describe.py
+price_median_end,3,$46.17,46.1738,results/tables/period_comparison.csv,sample=='primary' and comparison=='2006-2008 vs 2023-2025' and variable=='real_price_2025',median_end,,${:.2f},src/02_describe.py
+price_adj_D,3,-26%,-25.82713,results/tables/model_period_contrast_primary.csv,outcome=='real_price' and model=='D_size_theme',pct_change,,{:.0f}%,src/03_models.py
+price_adj_D_lo,3,-39%,-38.82746,results/tables/model_period_contrast_primary.csv,outcome=='real_price' and model=='D_size_theme',pct_ci_low,,{:.0f}%,src/03_models.py
+price_adj_D_hi,3,-10%,-10.06397,results/tables/model_period_contrast_primary.csv,outcome=='real_price' and model=='D_size_theme',pct_ci_high,,{:.0f}%,src/03_models.py
+within_price_min,3,-19%,-19.0292,results/tables/add_within_theme_change.csv,(all rows),price_pct_change,min,{:.0f}%,src/04_additional.py
+within_price_max,3,-5%,-5.1708,results/tables/add_within_theme_change.csv,(all rows),price_pct_change,max,{:.0f}%,src/04_additional.py
+n_primary3,3,"6,351",6351,results/tables/annual_summary_primary.csv,(all rows),n_sets,sum,"{:,}",src/02_describe.py
+n_year_min,3,92,92,results/tables/annual_summary_primary.csv,(all rows),n_sets,min,"{:,}",src/02_describe.py
+n_year_max,3,445,445,results/tables/annual_summary_primary.csv,(all rows),n_sets,max,"{:,}",src/02_describe.py
+chart_slide4,4,line chart (20 years),median_real_ppp_2025,results/tables/annual_summary_primary.csv,(all rows),median_real_ppp_2025,,,src/02_describe.py
+ppp_median_pct,4,-35%,-35.3309,results/tables/period_comparison.csv,sample=='primary' and comparison=='2006-2008 vs 2023-2025' and variable=='real_ppp_2025',pct_change_median,,{:.0f}%,src/02_describe.py
+ppp_start,4,$0.168,0.168,results/tables/period_comparison.csv,sample=='primary' and comparison=='2006-2008 vs 2023-2025' and variable=='real_ppp_2025',median_start,,${:.3f},src/02_describe.py
+ppp_end,4,$0.109,0.1086,results/tables/period_comparison.csv,sample=='primary' and comparison=='2006-2008 vs 2023-2025' and variable=='real_ppp_2025',median_end,,${:.3f},src/02_describe.py
+pieces_pct,4,+107%,106.6489,results/tables/period_comparison.csv,sample=='primary' and comparison=='2006-2008 vs 2023-2025' and variable=='pieces',pct_change_median,,{:+.0f}%,src/02_describe.py
+pieces_start,4,188,188.0,results/tables/period_comparison.csv,sample=='primary' and comparison=='2006-2008 vs 2023-2025' and variable=='pieces',median_start,,{:.0f},src/02_describe.py
+pieces_end,4,388.5,388.5,results/tables/period_comparison.csv,sample=='primary' and comparison=='2006-2008 vs 2023-2025' and variable=='pieces',median_end,,{:.1f},src/02_describe.py
+sens_ppp_min,4,-18%,-18.027,results/tables/sensitivity_period_change.csv,outcome=='real_ppp',D_size_theme_pct,max,{:.0f}%,src/03_models.py
+sens_ppp_max,4,-46%,-45.63,results/tables/sensitivity_period_change.csv,outcome=='real_ppp',D_size_theme_pct,min,{:.0f}%,src/03_models.py
+sens_ppp_n,4,9,9,results/tables/sensitivity_period_change.csv,outcome=='real_ppp',median_pct_change,count,{},src/03_models.py
+lic06,5,15%,15.217,results/tables/add_composition_by_year.csv,year==2006,licensed_share_pct,,{:.0f}%,src/04_additional.py
+lic25,5,47%,46.742,results/tables/add_composition_by_year.csv,year==2025,licensed_share_pct,,{:.0f}%,src/04_additional.py
+age09,5,4%,3.738,results/tables/add_composition_by_year.csv,year==2009,age12plus_share_pct,,{:.0f}%,src/04_additional.py
+age25,5,21%,21.462,results/tables/add_composition_by_year.csv,year==2025,age12plus_share_pct,,{:.0f}%,src/04_additional.py
+excl18,5,+3%,3.061,results/tables/add_excluding_adult_sets.csv,sample=='Primary excluding 18+ sets',pct_change,,{:+.0f}%,src/04_additional.py
+lic_prem,5,-6%,-5.9068,results/tables/add_licensed_premium.csv,(all rows),licensed_premium_pct,,{:.0f}%,src/04_additional.py
+duplo_adj,6,+171%,170.9731,results/tables/add_theme_summary.csv,theme_grp=='Duplo',adj_ppp_vs_city_pct,,{:+.0f}%,src/04_additional.py
+brickheadz_adj,6,-50%,-49.647,results/tables/add_theme_summary.csv,theme_grp=='BrickHeadz',adj_ppp_vs_city_pct,,{:.0f}%,src/04_additional.py
+ppp_median_pct7,7,-35%,-35.3309,results/tables/period_comparison.csv,sample=='primary' and comparison=='2006-2008 vs 2023-2025' and variable=='real_ppp_2025',pct_change_median,,{:.0f}%,src/02_describe.py
+coverage2006,7,36%,0.358,results/tables/coverage_by_year.csv,year==2006,share_normal_priced,,{:.0%},src/01_clean.py
+cov_min,7,64%,0.64,results/tables/coverage_by_year.csv,year>2006,share_normal_priced,min,{:.0%},src/01_clean.py
+cov_max,7,81%,0.811,results/tables/coverage_by_year.csv,year>2006,share_normal_priced,max,{:.0%},src/01_clean.py

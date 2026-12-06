@@ -1,0 +1,6 @@
+theme,n_early,n_late,median_price_early,median_price_late,median_ppp_early,median_ppp_late,median_pieces_early,median_pieces_late,price_pct_change,ppp_pct_change,pieces_pct_change
+Duplo,112,109,38.8023,35.6315,1.4751,0.9572,31.0,34.0,-8.1718,-35.1075,9.6774
+Technic,38,88,76.3186,62.49,0.1449,0.0965,550.0,803.5,-18.1196,-33.3737,46.0909
+Star Wars,78,135,73.8064,69.99,0.1637,0.1255,427.0,593.0,-5.1708,-23.3448,38.8759
+Creator,46,81,30.5183,24.99,0.1036,0.0819,299.0,327.0,-18.1147,-20.9389,9.3645
+City,91,196,45.0042,36.4403,0.1805,0.1427,249.0,262.5,-19.0292,-20.9375,5.4217

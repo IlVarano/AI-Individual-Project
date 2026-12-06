@@ -1,0 +1,18 @@
+Catalogue release year in study scope [filter]: 21,546 -> 15,131
+Join CPI by release year [merge]: 15,131 -> 15,131
+all catalogue [filter]: 15,131 -> 15,131
+all positive US price [filter]: 15,131 -> 8,578
+all also positive pieces [filter]: 8,578 -> 6,540
+normal catalogue [filter]: 15,131 -> 8,768
+normal positive US price [filter]: 8,768 -> 6,351
+normal also positive pieces [filter]: 6,351 -> 6,351
+excl_gear catalogue [filter]: 15,131 -> 12,067
+excl_gear positive US price [filter]: 12,067 -> 6,605
+excl_gear also positive pieces [filter]: 6,605 -> 6,540
+Inspect near-duplicate keys among priced [inspection]: 15,131 -> 8,578
+Inspect low real_price values [inspection]: 15,131 -> 5
+Inspect high real_price values [inspection]: 15,131 -> 5
+Inspect low real_ppp values [inspection]: 15,131 -> 5
+Inspect high real_ppp values [inspection]: 15,131 -> 5
+Inspect low pieces values [inspection]: 15,131 -> 5
+Inspect high pieces values [inspection]: 15,131 -> 5

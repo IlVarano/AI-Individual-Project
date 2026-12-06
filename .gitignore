@@ -1,0 +1,27 @@
+# --- Python environments and caches (rebuilt by `uv run` from uv.lock) ---
+.venv/
+**/.venv/
+.uv-cache/
+**/.uv-cache/
+.mpl-cache/
+**/.mpl-cache/
+__pycache__/
+**/__pycache__/
+*.py[oc]
+
+# --- Operating-system and Office clutter ---
+desktop.ini
+Thumbs.db
+.DS_Store
+~$*
+
+# --- Secrets (none exist today; kept as a safeguard) ---
+.env
+.env.*
+
+# --- Working files that are not part of the submission ---
+_submission_prep/
+*.zip
+Error_Analysis_V1.docx
+Error_Analysis_V2.docx
+Individual-AI-Project-Brief*.pdf

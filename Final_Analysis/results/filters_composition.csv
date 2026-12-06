@@ -1,0 +1,204 @@
+reason,before,after,kind
+Normal population,15131,8768,filter
+Exclude Gear only,15131,12067,filter
+all priced,15131,8578,filter
+all priced with positive pieces,8578,6540,filter
+Early 2006-2008,8578,716,filter
+Late 2023-2025,8578,1671,filter
+Early 2006-2008,8578,716,filter
+Late 2023-2025,8578,1671,filter
+Early 2006-2008,6540,481,filter
+Late 2023-2025,6540,1299,filter
+Early 2006-2008,6540,481,filter
+Late 2023-2025,6540,1299,filter
+Early common band support,481,481,filter
+Late common band support,1299,1299,filter
+Early 2006-2006,8578,139,filter
+Late 2025-2025,8578,631,filter
+Early 2006-2006,6540,97,filter
+Late 2025-2025,6540,466,filter
+Early 2006-2006,6540,97,filter
+Late 2025-2025,6540,466,filter
+Early common band support,97,97,filter
+Late common band support,466,466,filter
+Early 2006-2008,8578,716,filter
+Late 2023-2025,8578,1671,filter
+Early common theme support,716,448,filter
+Late common theme support,1671,790,filter
+Early 2006-2008,8578,716,filter
+Late 2023-2025,8578,1671,filter
+Early 2006-2008,6540,481,filter
+Late 2023-2025,6540,1299,filter
+Early 2006-2008,6540,481,filter
+Late 2023-2025,6540,1299,filter
+Early common band support,481,481,filter
+Late common band support,1299,1299,filter
+Early 2006-2006,8578,139,filter
+Late 2025-2025,8578,631,filter
+Early 2006-2006,6540,97,filter
+Late 2025-2025,6540,466,filter
+Early 2006-2006,6540,97,filter
+Late 2025-2025,6540,466,filter
+Early common band support,97,97,filter
+Late common band support,466,466,filter
+Early 2006-2008,6540,481,filter
+Late 2023-2025,6540,1299,filter
+Early common theme support,481,213,filter
+Late common theme support,1299,449,filter
+Early 2006-2008,6540,481,filter
+Late 2023-2025,6540,1299,filter
+Early 2006-2006,6540,97,filter
+Late 2025-2025,6540,466,filter
+Join continuing theme summaries,32,10,merge
+"all minimum age below 12, retain_missing",8578,8023,filter
+Early 2006-2008,8023,704,filter
+Late 2023-2025,8023,1424,filter
+"all minimum age below 12, known_only",8578,5669,filter
+Early 2006-2008,5669,169,filter
+Late 2023-2025,5669,1040,filter
+"all minimum age below 18, retain_missing",8578,8253,filter
+Early 2006-2008,8253,716,filter
+Late 2023-2025,8253,1460,filter
+"all minimum age below 18, known_only",8578,5899,filter
+Early 2006-2008,5899,181,filter
+Late 2023-2025,5899,1076,filter
+Early 2006-2008,15131,1366,filter
+Late 2023-2025,15131,2957,filter
+"all early price recorded=False, known positive size",650,386,filter
+"all early price recorded=True, known positive size",716,481,filter
+"all late price recorded=False, known positive size",1286,935,filter
+"all late price recorded=True, known positive size",1671,1299,filter
+normal priced,8768,6351,filter
+normal priced with positive pieces,6351,6351,filter
+Early 2006-2008,6351,465,filter
+Late 2023-2025,6351,1266,filter
+Early 2006-2008,6351,465,filter
+Late 2023-2025,6351,1266,filter
+Early 2006-2008,6351,465,filter
+Late 2023-2025,6351,1266,filter
+Early 2006-2008,6351,465,filter
+Late 2023-2025,6351,1266,filter
+Early common band support,465,465,filter
+Late common band support,1266,1266,filter
+Early 2006-2006,6351,92,filter
+Late 2025-2025,6351,445,filter
+Early 2006-2006,6351,92,filter
+Late 2025-2025,6351,445,filter
+Early 2006-2006,6351,92,filter
+Late 2025-2025,6351,445,filter
+Early common band support,92,92,filter
+Late common band support,445,445,filter
+Early 2006-2008,6351,465,filter
+Late 2023-2025,6351,1266,filter
+Early common theme support,465,210,filter
+Late common theme support,1266,433,filter
+Early 2006-2008,6351,465,filter
+Late 2023-2025,6351,1266,filter
+Early 2006-2008,6351,465,filter
+Late 2023-2025,6351,1266,filter
+Early 2006-2008,6351,465,filter
+Late 2023-2025,6351,1266,filter
+Early common band support,465,465,filter
+Late common band support,1266,1266,filter
+Early 2006-2006,6351,92,filter
+Late 2025-2025,6351,445,filter
+Early 2006-2006,6351,92,filter
+Late 2025-2025,6351,445,filter
+Early 2006-2006,6351,92,filter
+Late 2025-2025,6351,445,filter
+Early common band support,92,92,filter
+Late common band support,445,445,filter
+Early 2006-2008,6351,465,filter
+Late 2023-2025,6351,1266,filter
+Early common theme support,465,210,filter
+Late common theme support,1266,433,filter
+Early 2006-2008,6351,465,filter
+Late 2023-2025,6351,1266,filter
+Early 2006-2006,6351,92,filter
+Late 2025-2025,6351,445,filter
+Join continuing theme summaries,29,8,merge
+"normal minimum age below 12, retain_missing",6351,5831,filter
+Early 2006-2008,5831,453,filter
+Late 2023-2025,5831,1047,filter
+"normal minimum age below 12, known_only",6351,5122,filter
+Early 2006-2008,5122,156,filter
+Late 2023-2025,5122,930,filter
+"normal minimum age below 18, retain_missing",6351,6054,filter
+Early 2006-2008,6054,465,filter
+Late 2023-2025,6054,1083,filter
+"normal minimum age below 18, known_only",6351,5345,filter
+Early 2006-2008,5345,168,filter
+Late 2023-2025,5345,966,filter
+Early 2006-2008,8768,747,filter
+Late 2023-2025,8768,1621,filter
+"normal early price recorded=False, known positive size",282,273,filter
+"normal early price recorded=True, known positive size",465,465,filter
+"normal late price recorded=False, known positive size",355,347,filter
+"normal late price recorded=True, known positive size",1266,1266,filter
+excl_gear priced,12067,6605,filter
+excl_gear priced with positive pieces,6605,6540,filter
+Early 2006-2008,6605,481,filter
+Late 2023-2025,6605,1332,filter
+Early 2006-2008,6605,481,filter
+Late 2023-2025,6605,1332,filter
+Early 2006-2008,6540,481,filter
+Late 2023-2025,6540,1299,filter
+Early 2006-2008,6540,481,filter
+Late 2023-2025,6540,1299,filter
+Early common band support,481,481,filter
+Late common band support,1299,1299,filter
+Early 2006-2006,6605,97,filter
+Late 2025-2025,6605,475,filter
+Early 2006-2006,6540,97,filter
+Late 2025-2025,6540,466,filter
+Early 2006-2006,6540,97,filter
+Late 2025-2025,6540,466,filter
+Early common band support,97,97,filter
+Late common band support,466,466,filter
+Early 2006-2008,6605,481,filter
+Late 2023-2025,6605,1332,filter
+Early common theme support,481,213,filter
+Late common theme support,1332,451,filter
+Early 2006-2008,6605,481,filter
+Late 2023-2025,6605,1332,filter
+Early 2006-2008,6540,481,filter
+Late 2023-2025,6540,1299,filter
+Early 2006-2008,6540,481,filter
+Late 2023-2025,6540,1299,filter
+Early common band support,481,481,filter
+Late common band support,1299,1299,filter
+Early 2006-2006,6605,97,filter
+Late 2025-2025,6605,475,filter
+Early 2006-2006,6540,97,filter
+Late 2025-2025,6540,466,filter
+Early 2006-2006,6540,97,filter
+Late 2025-2025,6540,466,filter
+Early common band support,97,97,filter
+Late common band support,466,466,filter
+Early 2006-2008,6540,481,filter
+Late 2023-2025,6540,1299,filter
+Early common theme support,481,213,filter
+Late common theme support,1299,449,filter
+Early 2006-2008,6540,481,filter
+Late 2023-2025,6540,1299,filter
+Early 2006-2006,6540,97,filter
+Late 2025-2025,6540,466,filter
+Join continuing theme summaries,31,9,merge
+"excl_gear minimum age below 12, retain_missing",6605,6058,filter
+Early 2006-2008,6058,469,filter
+Late 2023-2025,6058,1086,filter
+"excl_gear minimum age below 12, known_only",6605,5293,filter
+Early 2006-2008,5293,158,filter
+Late 2023-2025,5293,959,filter
+"excl_gear minimum age below 18, retain_missing",6605,6281,filter
+Early 2006-2008,6281,481,filter
+Late 2023-2025,6281,1122,filter
+"excl_gear minimum age below 18, known_only",6605,5516,filter
+Early 2006-2008,5516,170,filter
+Late 2023-2025,5516,995,filter
+Early 2006-2008,12067,892,filter
+Late 2023-2025,12067,2413,filter
+"excl_gear early price recorded=False, known positive size",411,386,filter
+"excl_gear early price recorded=True, known positive size",481,481,filter
+"excl_gear late price recorded=False, known positive size",1081,935,filter
+"excl_gear late price recorded=True, known positive size",1332,1299,filter

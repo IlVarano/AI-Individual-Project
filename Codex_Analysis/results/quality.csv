@@ -1,0 +1,12 @@
+measure,value
+raw_rows,21546
+identical_rows_beyond_first,0
+duplicate_setID_beyond_first,0
+missing_setID,0
+duplicate_number_variant_beyond_first,3
+US_retailPrice_unparseable,0
+US_retailPrice_nonfinite_observed,0
+US_retailPrice_nonpositive,0
+pieces_unparseable,0
+pieces_nonfinite_observed,0
+pieces_nonpositive,10

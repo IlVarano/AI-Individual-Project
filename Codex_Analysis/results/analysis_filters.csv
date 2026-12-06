@@ -1,0 +1,45 @@
+reason,before,after
+all eligible prices,15131,8578
+eligible price and pieces,8578,6540
+Normal category for real_price,8578,6351
+Pooled tail sensitivity for real_price,8578,8440
+real_price all start through 2006,8578,139
+real_price all end from 2025,8578,631
+real_price all start through 2008,8578,716
+real_price all end from 2023,8578,1671
+real_price Normal start through 2006,6351,92
+real_price Normal end from 2025,6351,445
+real_price Normal start through 2008,6351,465
+real_price Normal end from 2023,6351,1266
+real_price pooled central 98% start through 2006,8440,138
+real_price pooled central 98% end from 2025,8440,625
+real_price pooled central 98% start through 2008,8440,709
+real_price pooled central 98% end from 2023,8440,1651
+Normal category for real_ppp,6540,6351
+Pooled tail sensitivity for real_ppp,6540,6408
+real_ppp all start through 2006,6540,97
+real_ppp all end from 2025,6540,466
+real_ppp all start through 2008,6540,481
+real_ppp all end from 2023,6540,1299
+real_ppp Normal start through 2006,6351,92
+real_ppp Normal end from 2025,6351,445
+real_ppp Normal start through 2008,6351,465
+real_ppp Normal end from 2023,6351,1266
+real_ppp pooled central 98% start through 2006,6408,83
+real_ppp pooled central 98% end from 2025,6408,464
+real_ppp pooled central 98% start through 2008,6408,457
+real_ppp pooled central 98% end from 2023,6408,1285
+Normal category for pieces,6540,6351
+Pooled tail sensitivity for pieces,6540,6474
+pieces all start through 2006,6540,97
+pieces all end from 2025,6540,466
+pieces all start through 2008,6540,481
+pieces all end from 2023,6540,1299
+pieces Normal start through 2006,6351,92
+pieces Normal end from 2025,6351,445
+pieces Normal start through 2008,6351,465
+pieces Normal end from 2023,6351,1266
+pieces pooled central 98% start through 2006,6474,97
+pieces pooled central 98% end from 2025,6474,461
+pieces pooled central 98% start through 2008,6474,478
+pieces pooled central 98% end from 2023,6474,1277

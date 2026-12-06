@@ -1,0 +1,3 @@
+reason,before,after,kind
+Models require positive real price and pieces,15131,6540,filter
+Normal models,6540,6351,filter

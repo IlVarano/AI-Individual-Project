@@ -1,0 +1,10 @@
+step,rows_before,rows_after,removed,reason
+raw rows,21546,21546,0,read
+release year 2006-2025,21546,15131,6415,plan period
+CPI merge by release year,15131,15131,0,"many-to-one, all matched"
+positive US price (plan price sample),15131,8578,6553,plan: valid positive US price
+and positive pieces (plan PPP sample),8578,6540,2038,plan: price per piece needs pieces > 0
+"Normal category, price sample",8578,6351,2227,standard sets (agreed side-by-side population)
+"Normal, price and pieces",6351,6351,0,price per piece
+"excluding Gear, price sample",8578,6605,1973,sensitivity: Gear excluded alone
+"excluding Gear, price and pieces",6605,6540,65,sensitivity

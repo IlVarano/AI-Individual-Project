@@ -1,0 +1,31 @@
+measure,tail,setID,name,year,category,theme,US_retailPrice,pieces,real_price,real_ppp
+real_price,low,6887,Gift Tag Stickers,2008,Gear,Gear,1.49,,2.2279999349753603,
+real_price,low,27896,Animal Free Builds - Make It Yours,2018,Normal,Miscellaneous,1.99,10.0,2.5513688188700434,0.25513688188700434
+real_price,low,7646,LEGO Minifigures - Series 1 {Random bag},2010,Random,Collectable Minifigures,1.99,,2.938082740213523,
+real_price,low,8002,Tribal Hunter,2010,Normal,Collectable Minifigures,1.99,9.0,2.938082740213523,0.32645363780150255
+real_price,low,8003,Cheerleader,2010,Normal,Collectable Minifigures,1.99,7.0,2.938082740213523,0.419726105744789
+real_price,high,26725,Millennium Falcon,2017,Normal,Star Wars,849.99,7541.0,1116.3851606152089,0.1480420581640643
+real_price,high,23136,Identity and Landscape Kit,2013,Normal,Serious Play,789.99,2631.0,1091.7540600625866,0.4149578335471633
+real_price,high,23137,Connections Kit,2013,Normal,Serious Play,754.99,2455.0,1043.384597028636,0.42500390917663383
+real_price,high,31235,AT-AT,2021,Normal,Star Wars,849.99,6785.0,1009.8842328302024,0.14884071228153314
+real_price,high,51002,Death Star,2025,Normal,Star Wars,999.99,9023.0,999.99,0.11082677601684585
+real_ppp,low,31457,Lots of DOTS,2021,Normal,Dots,19.99,1040.0,23.750380374211165,0.022836904205972276
+real_ppp,low,26831,Personalised Mosaic Portrait,2016,Normal,Miscellaneous,79.99,4502.0,107.29778952280557,0.023833360622568984
+real_ppp,low,31027,World Map,2021,Normal,Art,249.99,11695.0,297.0163876812931,0.025396869404129382
+real_ppp,low,31742,Character Pack Series 3 - Complete,2021,Collection,Super Mario,4.99,230.0,5.92868424548843,0.02577688802386274
+real_ppp,low,32340,Lots of DOTS - Lettering,2022,Normal,Dots,19.99,722.0,21.990536877893767,0.03045780731010217
+real_ppp,high,22855,EV3 Intelligent Brick,2013,Normal,Mindstorms,224.95,1.0,310.8774488424902,310.8774488424902
+real_ppp,high,5513,NXT Intelligent Brick,2006,Normal,Mindstorms,169.99,1.0,271.4745157049883,271.4745157049883
+real_ppp,high,7029,Intelligent NXT Brick (Black),2009,Normal,Mindstorms,169.99,1.0,255.0939491556235,255.0939491556235
+real_ppp,high,32017,Large Hub,2021,Normal,Powered Up,249.99,2.0,297.0163876812931,148.50819384064656
+real_ppp,high,31812,Small Hub,2021,Normal,Education,244.95,2.0,291.0282977820422,145.5141488910211
+pieces,low,5308,Large Red Building Plate,2006,Normal,Duplo,14.99,1.0,23.939072830271037,23.939072830271037
+pieces,low,5493,Rechargeable Battery,2006,Normal,Mindstorms,54.99,1.0,87.81918712052065,87.81918712052065
+pieces,low,5495,Transformer,2006,Normal,Mindstorms,23.99,1.0,38.3120985455772,38.3120985455772
+pieces,low,5513,NXT Intelligent Brick,2006,Normal,Mindstorms,169.99,1.0,271.4745157049883,271.4745157049883
+pieces,low,5511,Interactive Servo Motor,2006,Normal,Mindstorms,24.99,1.0,39.909101402833436,39.909101402833436
+pieces,high,31027,World Map,2021,Normal,Art,249.99,11695.0,297.0163876812931,0.025396869404129382
+pieces,high,32136,Eiffel Tower,2022,Normal,Icons,629.99,10001.0,693.0374351027662,0.06929681382889373
+pieces,high,31845,Titanic,2021,Normal,Icons,679.99,9090.0,807.9050100380115,0.08887843894807607
+pieces,high,30318,Colosseum,2020,Normal,Icons,549.99,9036.0,684.1495553512023,0.07571376221239512
+pieces,high,51002,Death Star,2025,Normal,Star Wars,999.99,9023.0,999.99,0.11082677601684585

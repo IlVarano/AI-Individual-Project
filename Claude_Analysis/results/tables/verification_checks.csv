@@ -1,0 +1,25 @@
+check,result,evidence
+Raw file unchanged: legosets_1970_2025_raw.csv,PASS,sha256 now df2a94a83643...
+Raw file unchanged: US_CPI_Index.csv,PASS,sha256 now c1f02da33640...
+Raw LEGO row count,PASS,"21,546 rows read with csv module"
+CPI covers 2006-2025 exactly,PASS,"years 2006-2025, 20 rows"
+CPI 2025 = 321.943,PASS,CPI_2025 = 321.943
+CPI 2006-2024 equal FRED annual averages,PASS,mismatching years: none
+CPI 2025 equals mean of the 11 published 2025 months,PASS,mean of 11 months = 321.9430 (October 2025 not published)
+Row count 2006-2025,PASS,"15,131"
+Row count valid positive US price,PASS,"8,578"
+Row count price & pieces > 0,PASS,"6,540"
+"Row count primary (Normal, price > 0)",PASS,"6,351"
+All primary sets have pieces > 0,PASS,no missing/zero piece counts among primary sets
+Derived files have expected rows,PASS,"all=15,131, primary=6,351, plan_ppp=6,540"
+Primary setIDs identical to independent selection,PASS,set equality of setID
+CPI merged correctly for every record,PASS,each record's cpi equals CPI of its release year
+Missing prices stay missing (not zero),PASS,"6,553 missing prices in raw = 6,553 NaN real prices; no zeros"
+Missing pieces stay missing (not zero),PASS,"3,989 missing piece counts preserved"
+"Real price = nominal x CPI2025/CPIyear (all 6,351 primary sets)",PASS,max abs difference 2.05e-13
+PPP recomputed for 12 random sets (seeded),PASS,max diff 8.07e-18
+"Annual n and medians (price, PPP) for all 20 years",PASS,20 years compared; mismatches: none
+"Headline period changes (median real price, median PPP)",PASS,"independent: price +19.00%, PPP -35.33%"
+Size-adjusted year effects identical for price and PPP,PASS,"models B and D; all models n = 6,351"
+Every year 2006-2025 present in every sample,PASS,3 samples x 20 years
+Row-count log consistent,PASS,17 logged filter/merge steps

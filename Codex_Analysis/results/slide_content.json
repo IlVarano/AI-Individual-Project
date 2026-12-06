@@ -1,0 +1,62 @@
+[
+  {
+    "title": "How did US LEGO launch prices change?",
+    "blocks": [
+      "2006–2025  /  US list prices in 2025 dollars",
+      "Did the typical listed product become more expensive? Did its price per recorded piece rise as well?",
+      "Brickset catalogue records and annual US CPI-U. Each priced record receives equal weight."
+    ],
+    "source": "annual.csv · 02_analyse.py",
+    "chart": null
+  },
+  {
+    "title": "Which products enter the comparison?",
+    "blocks": [
+      "15,131 catalogue records fall within the release years. 8,578 have a positive US price. Of those, 6,540 also have a positive piece count.",
+      "Multiply the listed US price by the 2025 CPI divided by the release-year CPI. For price per piece, divide each product's adjusted price by its recorded pieces.",
+      "Take the median across eligible records in each year. Keep gear, books and promotional items in the main analysis. Check standard sets separately."
+    ],
+    "source": "selection.csv · 01_clean.py   |   annual.csv and comparisons.csv · 02_analyse.py",
+    "chart": null
+  },
+  {
+    "title": "The typical listed product cost more",
+    "blocks": [
+      "The median rose from $31.92 to $39.99 in 2025 dollars, a 25.3% increase.",
+      "For Brickset's Normal category, the endpoint increase was only 4.4%.",
+      "Priced records: 139 in 2006 and 631 in 2025."
+    ],
+    "source": "annual.csv and comparisons.csv · 02_analyse.py   |   Chart · 03_report.py",
+    "chart": "total_price"
+  },
+  {
+    "title": "The typical price per piece fell",
+    "blocks": [
+      "The median fell from 18.90¢ to 10.60¢ per piece, a 43.9% decline.",
+      "Pooling the first and last three years also gives a decline (35.8%).",
+      "Eligible records: 97 in 2006 and 466 in 2025."
+    ],
+    "source": "annual.csv and comparisons.csv · 02_analyse.py   |   Chart · 03_report.py",
+    "chart": "price_per_piece"
+  },
+  {
+    "title": "Later sets contained more pieces",
+    "blocks": [
+      "The median piece count rose from 118 to 428.5 among records with both measures.",
+      "Across 6,540 eligible records, the unadjusted log-price model estimated annual growth of 2.61%.",
+      "At a fixed piece count and within the same theme, the fitted annual price change was -1.60% (95% interval -2.12% to -1.07%)."
+    ],
+    "source": "annual.csv and models.csv · 02_analyse.py   |   Chart · 03_report.py",
+    "chart": "set_size"
+  },
+  {
+    "title": "What the catalogue can tell us",
+    "blocks": [
+      "A typical priced listing cost more by the end of the period. Among listings with piece counts, sets grew larger and the median cost per piece fell.",
+      "US price coverage rose from 29.6% of records in 2006 to 58.5% in 2025. Missing prices, shifts in product mix and the absence of sales weights limit what these results say about buyers.",
+      "Checks cover record identity, annual CPI matches, independent price calculations and sensitivity to extreme observations. Adjusted trends describe associations."
+    ],
+    "source": "annual.csv, models.csv and comparisons.csv · 02_analyse.py   |   verification.md · 05_verify.py",
+    "chart": null
+  }
+]
